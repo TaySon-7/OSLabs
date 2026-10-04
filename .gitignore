@@ -1,0 +1,25 @@
+# CLion
+.idea/
+
+# CMake
+cmake-build-*/
+build/
+
+# Compiled files
+parent
+child
+*.o
+*.out
+*.dSYM/
+
+# Program output
+file1
+file2
+file1.txt
+file2.txt
+
+# Temporary files
+tmp/
+
+# macOS
+.DS_Store
