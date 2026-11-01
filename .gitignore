@@ -8,6 +8,7 @@ build/
 # Compiled files
 parent
 child
+bitonic_sort
 *.o
 *.out
 *.dSYM/
