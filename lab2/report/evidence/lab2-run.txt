@@ -1,0 +1,34 @@
+Laboratory 2, variant 21: two child processes
+Command: ./parent < "/Users/turevichmax/CLionProjects/OSLabs/build/lab2/evidence.sr1GRn/stdin.pipe"
+Input lines: hello | world | abc | 123
+
+Process snapshot: ps -p 32008,32010,32011 -o pid,ppid,stat,comm
+  PID  PPID STAT COMM
+32008 32002 S    ./parent
+32010 32008 S    child
+32011 32008 S    child
+
+Child log (stderr):
+[child PID=32011] "world
+" -> "dlrow"
+[child PID=32011] "123
+" -> "321"
+[child PID=32010] "hello
+" -> "olleh"
+[child PID=32010] "abc
+" -> "cba"
+
+Parent log (stdout):
+Enter the first file name: Enter the second file name: Child1 exit code: 0
+Child2 exit code: 0
+Parent exit status: 0
+
+odd.txt (input lines 1 and 3):
+olleh
+cba
+
+even.txt (input lines 2 and 4):
+dlrow
+321
+
+Verification: PASS (both output files match expected results)

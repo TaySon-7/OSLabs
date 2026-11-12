@@ -1,6 +1,7 @@
 #include <stdlib.h>
 #include <stdio.h>
 #include <sys/types.h>
+#include <unistd.h>
 
 int main(void) {
     char* line = NULL;
@@ -29,6 +30,13 @@ int main(void) {
 
         new_line[len - k] = '\0';
 
+        fprintf(
+            stderr,
+            "[child PID=%ld] \"%s\" -> \"%s\"\n",
+            (long)getpid(),
+            line,
+            new_line
+        );
         printf("%s", new_line);
 
         if (k > 0) {

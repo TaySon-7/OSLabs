@@ -1,0 +1,4 @@
+  PID  PPID STAT COMM
+32008 32002 S    ./parent
+32010 32008 S    child
+32011 32008 S    child
