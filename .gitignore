@@ -11,6 +11,9 @@ child
 bitonic_sort
 *.o
 *.out
+*.dylib
+*.so
+*.dll
 *.dSYM/
 
 # Program output
@@ -18,6 +21,15 @@ file1
 file2
 file1.txt
 file2.txt
+lab4/src/child1.txt
+lab4/src/child2.txt
+lab4/src/odd.txt
+lab4/src/even.txt
+lab4/src/shared_file*.txt
+lab5/abc
+lab5/abcd
+lab5/program1
+lab5/program2
 
 # Temporary files
 tmp/

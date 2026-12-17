@@ -9,6 +9,8 @@
 | [lab1](lab1/) | №1: заготовка | Пустые каталоги `src/` и `report/` для последующего заполнения |
 | [lab2](lab2/README.md) | №2, вариант 21: взаимодействие процессов | Два дочерних процесса, обмен через `pipe`, разворот строк и запись в два файла |
 | [lab3](lab3/README.md) | №3: битоническая сортировка | Многопоточная сортировка с POSIX Threads и ограничением числа потоков через `--threads N` |
+| [lab4](lab4/README.md) | №4: отображаемые файлы | Обмен между процессами через `mmap`, сигналы и `kqueue` |
+| [lab5](lab5/README.md) | №5: динамические библиотеки | Линковка и загрузка библиотек во время выполнения через `dlopen` |
 
 ## Структура
 
@@ -27,11 +29,27 @@ OSLabs/
 │   │   └── child.c
 │   └── report/
 │       └── evidence/
-└── lab3/
+├── lab3/
+│   ├── CMakeLists.txt
+│   ├── README.md
+│   ├── src/
+│   │   └── bitonic_sort.c
+│   └── report/
+├── lab4/
+│   ├── CMakeLists.txt
+│   ├── README.md
+│   ├── src/
+│   │   ├── parent.c
+│   │   ├── child.c
+│   │   └── shared.h
+│   └── report/
+└── lab5/
     ├── CMakeLists.txt
     ├── README.md
-    ├── src/
-    │   └── bitonic_sort.c
+    ├── program1.c
+    ├── program2.c
+    ├── lib1/
+    ├── lib2/
     └── report/
 ```
 
@@ -42,7 +60,9 @@ OSLabs/
 - macOS или Linux;
 - CMake 3.16 или новее;
 - компилятор C11;
-- POSIX API для лабораторной №2 и POSIX Threads для лабораторной №3.
+- POSIX API для лабораторной №2 и POSIX Threads для лабораторной №3;
+- macOS/BSD `kqueue` для лабораторной №4;
+- macOS `.dylib` и интерфейс `dlopen` для лабораторной №5.
 
 ## Сборка
 
@@ -58,6 +78,8 @@ cmake --build build
 ```bash
 cmake --build build --target parent
 cmake --build build --target bitonic_sort
+cmake --build build --target lab4_parent
+cmake --build build --target lab5_program1 lab5_program2
 ```
 
 Цель `parent` также собирает программу `child`, необходимую для её запуска.
@@ -75,6 +97,17 @@ cd build/lab2
 
 ```bash
 ./build/lab3/bitonic_sort --threads 4
+```
+
+Лабораторные №4 и №5 запускаются из своих каталогов сборки, поскольку используют относительные пути:
+
+```bash
+cd build/lab4
+./parent
+
+cd ../lab5
+./program1
+./program2
 ```
 
 Подробности ввода и примеры приведены в README каждой работы. Каталоги сборки и локальные результаты запуска исключены из Git через `.gitignore`.
