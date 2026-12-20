@@ -1,0 +1,44 @@
+name: Lab 2 on Linux with GCC 14.2
+
+on:
+  push:
+    paths:
+      - "lab2/**"
+      - ".github/workflows/lab2-linux-gcc-14.yml"
+  pull_request:
+    paths:
+      - "lab2/**"
+      - ".github/workflows/lab2-linux-gcc-14.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build-and-run:
+    runs-on: ubuntu-latest
+    container: gcc:14.2.0-bookworm
+
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Show compiler version
+        run: gcc --version
+
+      - name: Build with strict warnings
+        run: |
+          mkdir -p ci-run
+          gcc -std=gnu11 -Wall -Wextra -Wpedantic -Werror \
+            lab2/src/child.c -o ci-run/child
+          gcc -std=gnu11 -Wall -Wextra -Wpedantic -Werror \
+            lab2/src/parent.c -o ci-run/parent
+
+      - name: Run and verify output
+        working-directory: ci-run
+        run: |
+          printf 'odd.txt\neven.txt\nhello\nworld\nabc\n123\n' | ./parent
+          printf 'olleh\ncba\n' > expected-odd.txt
+          printf 'dlrow\n321\n' > expected-even.txt
+          diff -u expected-odd.txt odd.txt
+          diff -u expected-even.txt even.txt
