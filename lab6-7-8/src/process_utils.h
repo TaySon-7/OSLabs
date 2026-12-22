@@ -8,6 +8,8 @@
 int lab_monotonic_milliseconds(int64_t *value);
 int lab_monotonic_nanoseconds(int64_t *value);
 
+int lab_enable_child_subreaper(void);
+
 int lab_resolve_sibling_executable(
     const char *argv0,
     const char *sibling_name,

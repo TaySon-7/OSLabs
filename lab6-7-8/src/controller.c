@@ -1824,6 +1824,15 @@ int main(int argc, char *argv[])
         return EXIT_FAILURE;
     }
 
+    if (lab_enable_child_subreaper() == -1) {
+        fprintf(
+            stderr,
+            "controller: enable child subreaper failed: %s\n",
+            strerror(errno)
+        );
+        goto cleanup;
+    }
+
     if (lab_resolve_sibling_executable(
             argv[0],
             "calculation_node",
