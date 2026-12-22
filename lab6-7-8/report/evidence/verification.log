@@ -32,5 +32,10 @@ The demo scenario checked all returned child PIDs after remove/quit.
 An independent pgrep check for calculation_node from the test builds returned no matches (exit code 1).
 
 [Linux GCC 14.2]
-The repository contains .github/workflows/lab6-8-linux-gcc-14.yml using gcc:14.2.0-bookworm, strict warnings and the integration test.
-This local audit did not execute that job because the Docker daemon was not running and the workflow changes have not been pushed.
+Workflow: .github/workflows/lab6-8-linux-gcc-14.yml
+Container: gcc:14.2.0-bookworm
+Commit: c254d9d
+Run: https://github.com/TaySon-7/OSLabs/actions/runs/51086183874
+Result: completed successfully. Dependency installation, strict configuration, controller/node build and the integration test all passed.
+
+The first Linux run exposed an orphan-cleanup edge case after SIGKILL of an intermediate node. The controller now enables PR_SET_CHILD_SUBREAPER on Linux, so orphaned descendants are reparented to it and collected by waitpid(). The final workflow run above passed with this fix.
