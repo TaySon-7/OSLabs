@@ -1,0 +1,4 @@
+  PID  PPID STAT COMMAND
+24379 24279 S    ./parent
+24389 24379 S    child1 shared_file1.txt /var/folders/5h/_dcj0w1n0lv96gp8rkwfnttc0000gn/T/tmp.dOM4AMWtxs/odd.txt
+24390 24379 S    child2 shared_file2.txt /var/folders/5h/_dcj0w1n0lv96gp8rkwfnttc0000gn/T/tmp.dOM4AMWtxs/even.txt

@@ -1,0 +1,6 @@
+REGION TYPE                    START - END         [ VSIZE  RSDNT  DIRTY   SWAP] PRT/MAX SHRMOD PURGE    REGION DETAIL
+REGION TYPE                    START - END         [ VSIZE  RSDNT  DIRTY   SWAP] PRT/MAX SHRMOD PURGE    REGION DETAIL
+mapped file                 100ddc000-100de0000    [   16K    16K     0K     0K] rw-/rwx SM=ALI          /private/var/folders/5h/_dcj0w1n0lv96gp8rkwfnttc0000gn/T/tmp.dOM4AMWtxs/shared_file1.txt
+mapped file                 100de0000-100de4000    [   16K    16K     0K     0K] rw-/rwx SM=ALI          /private/var/folders/5h/_dcj0w1n0lv96gp8rkwfnttc0000gn/T/tmp.dOM4AMWtxs/shared_file2.txt
+REGION TYPE                        SIZE     SIZE     SIZE     SIZE     SIZE     SIZE     SIZE    COUNT (non-coalesced)
+mapped file                         32K      32K       0K       0K       0K       0K       0K        2

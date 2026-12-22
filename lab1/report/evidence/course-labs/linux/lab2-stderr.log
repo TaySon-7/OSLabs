@@ -1,0 +1,8 @@
+[child PID=1307] "hello
+" -> "olleh"
+[child PID=1308] "world
+" -> "dlrow"
+[child PID=1307] "abc
+" -> "cba"
+[child PID=1308] "123
+" -> "321"

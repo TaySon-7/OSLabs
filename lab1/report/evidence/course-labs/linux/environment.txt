@@ -1,0 +1,13 @@
+Profile date (UTC): 2026-12-22T15:29:58Z
+
+[uname]
+Linux 37112c2ac23e 6.10.14-linuxkit #1 SMP Wed Sep 10 06:47:45 UTC 2025 aarch64 GNU/Linux
+
+[compiler]
+cc (Debian 12.2.0-14+deb12u1) 12.2.0
+
+[strace]
+strace -- version 6.1
+
+[libzmq]
+4.3.4

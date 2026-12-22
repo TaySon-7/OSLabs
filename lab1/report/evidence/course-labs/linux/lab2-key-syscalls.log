@@ -1,0 +1,19 @@
+1306  15:29:58.429656 pipe2([5<pipe:[153881]>, 6<pipe:[153881]>], 0) = 0 <0.000014>
+1306  15:29:58.429722 pipe2([7<pipe:[153882]>, 8<pipe:[153882]>], 0) = 0 <0.000015>
+1306  15:29:58.429788 clone(child_stack=NULL, flags=CLONE_CHILD_CLEARTID|CLONE_CHILD_SETTID|SIGCHLD, child_tidptr=0xffff9eda4050) = 1307 <0.000060>
+1306  15:29:58.429905 clone(child_stack=NULL, flags=CLONE_CHILD_CLEARTID|CLONE_CHILD_SETTID|SIGCHLD <unfinished ...>
+1307  15:29:58.430067 dup3(5<pipe:[153881]>, 0</tmp/tmp.dOR2DoDoSB/lab2/input.txt>, 0 <unfinished ...>
+1307  15:29:58.430197 dup3(3</tmp/tmp.dOR2DoDoSB/lab2/odd.txt>, 1</workspace/lab1/report/evidence/course-labs/linux/lab2-stdout.log>, 0 <unfinished ...>
+1306  15:29:58.430303 write(6<pipe:[153881]>, "hello\n", 6 <unfinished ...>
+1308  15:29:58.430323 dup3(7<pipe:[153882]>, 0</tmp/tmp.dOR2DoDoSB/lab2/input.txt>, 0 <unfinished ...>
+1306  15:29:58.430384 write(8<pipe:[153882]>, "world\n", 6 <unfinished ...>
+1306  15:29:58.430461 write(6<pipe:[153881]>, "abc\n", 4 <unfinished ...>
+1308  15:29:58.430480 dup3(4</tmp/tmp.dOR2DoDoSB/lab2/even.txt>, 1</workspace/lab1/report/evidence/course-labs/linux/lab2-stdout.log>, 0 <unfinished ...>
+1306  15:29:58.430542 write(8<pipe:[153882]>, "123\n", 4 <unfinished ...>
+1306  15:29:58.431091 wait4(1307,  <unfinished ...>
+1307  15:29:58.431171 execve("./child", ["child"], 0xffffcfc92968 /* 8 vars */ <unfinished ...>
+1308  15:29:58.431321 execve("./child", ["child"], 0xffffcfc92968 /* 8 vars */ <unfinished ...>
+1307  15:29:58.435573 exit_group(0 <unfinished ...>
+1308  15:29:58.435606 exit_group(0 <unfinished ...>
+1306  15:29:58.435907 wait4(1308, [{WIFEXITED(s) && WEXITSTATUS(s) == 0}], 0, NULL) = 1308 <0.000029>
+1306  15:29:58.436141 exit_group(0)     = ?

@@ -1,0 +1,5 @@
+Laboratory work 3, variant 1
+PASS: bitonic sort produced 8 7 6 5 4 3 2 1.
+PASS: --threads 1 and --threads 4 produced identical output.
+Observed clone/clone3 calls: 3 (failed probes, if any, are included).
+PASS: trace shows thread creation and synchronization through clone and futex.

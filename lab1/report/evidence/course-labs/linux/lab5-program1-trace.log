@@ -1,0 +1,59 @@
+1360  15:29:58.546514 execve("./program1", ["./program1"], 0xffffc4879098 /* 8 vars */) = 0 <0.000091>
+1360  15:29:58.546719 brk(NULL)         = 0xaaaae9810000 <0.000022>
+1360  15:29:58.546819 mmap(NULL, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0xffff98768000 <0.000022>
+1360  15:29:58.546907 readlinkat(AT_FDCWD</tmp/tmp.dOR2DoDoSB/lab5>, "/proc/self/exe", "/tmp/tmp.dOR2DoDoSB/lab5/program1", 4096) = 33 <0.000025>
+1360  15:29:58.547040 faccessat(AT_FDCWD</tmp/tmp.dOR2DoDoSB/lab5>, "/etc/ld.so.preload", R_OK) = -1 ENOENT (No such file or directory) <0.000015>
+1360  15:29:58.547119 openat(AT_FDCWD</tmp/tmp.dOR2DoDoSB/lab5>, "/tmp/tmp.dOR2DoDoSB/lab5/lib1/tls/aarch64/atomics/lib1.dylib", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory) <0.000017>
+1360  15:29:58.547187 newfstatat(AT_FDCWD</tmp/tmp.dOR2DoDoSB/lab5>, "/tmp/tmp.dOR2DoDoSB/lab5/lib1/tls/aarch64/atomics", 0xffffcb2285f0, 0) = -1 ENOENT (No such file or directory) <0.000014>
+1360  15:29:58.547252 openat(AT_FDCWD</tmp/tmp.dOR2DoDoSB/lab5>, "/tmp/tmp.dOR2DoDoSB/lab5/lib1/tls/aarch64/lib1.dylib", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory) <0.000014>
+1360  15:29:58.547314 newfstatat(AT_FDCWD</tmp/tmp.dOR2DoDoSB/lab5>, "/tmp/tmp.dOR2DoDoSB/lab5/lib1/tls/aarch64", 0xffffcb2285f0, 0) = -1 ENOENT (No such file or directory) <0.000014>
+1360  15:29:58.547378 openat(AT_FDCWD</tmp/tmp.dOR2DoDoSB/lab5>, "/tmp/tmp.dOR2DoDoSB/lab5/lib1/tls/atomics/lib1.dylib", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory) <0.000015>
+1360  15:29:58.547442 newfstatat(AT_FDCWD</tmp/tmp.dOR2DoDoSB/lab5>, "/tmp/tmp.dOR2DoDoSB/lab5/lib1/tls/atomics", 0xffffcb2285f0, 0) = -1 ENOENT (No such file or directory) <0.000015>
+1360  15:29:58.547508 openat(AT_FDCWD</tmp/tmp.dOR2DoDoSB/lab5>, "/tmp/tmp.dOR2DoDoSB/lab5/lib1/tls/lib1.dylib", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory) <0.000013>
+1360  15:29:58.547567 newfstatat(AT_FDCWD</tmp/tmp.dOR2DoDoSB/lab5>, "/tmp/tmp.dOR2DoDoSB/lab5/lib1/tls", 0xffffcb2285f0, 0) = -1 ENOENT (No such file or directory) <0.000013>
+1360  15:29:58.547627 openat(AT_FDCWD</tmp/tmp.dOR2DoDoSB/lab5>, "/tmp/tmp.dOR2DoDoSB/lab5/lib1/aarch64/atomics/lib1.dylib", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory) <0.000015>
+1360  15:29:58.547688 newfstatat(AT_FDCWD</tmp/tmp.dOR2DoDoSB/lab5>, "/tmp/tmp.dOR2DoDoSB/lab5/lib1/aarch64/atomics", 0xffffcb2285f0, 0) = -1 ENOENT (No such file or directory) <0.000012>
+1360  15:29:58.547745 openat(AT_FDCWD</tmp/tmp.dOR2DoDoSB/lab5>, "/tmp/tmp.dOR2DoDoSB/lab5/lib1/aarch64/lib1.dylib", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory) <0.000033>
+1360  15:29:58.547835 newfstatat(AT_FDCWD</tmp/tmp.dOR2DoDoSB/lab5>, "/tmp/tmp.dOR2DoDoSB/lab5/lib1/aarch64", 0xffffcb2285f0, 0) = -1 ENOENT (No such file or directory) <0.000016>
+1360  15:29:58.547909 openat(AT_FDCWD</tmp/tmp.dOR2DoDoSB/lab5>, "/tmp/tmp.dOR2DoDoSB/lab5/lib1/atomics/lib1.dylib", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory) <0.000017>
+1360  15:29:58.547983 newfstatat(AT_FDCWD</tmp/tmp.dOR2DoDoSB/lab5>, "/tmp/tmp.dOR2DoDoSB/lab5/lib1/atomics", 0xffffcb2285f0, 0) = -1 ENOENT (No such file or directory) <0.000018>
+1360  15:29:58.548098 openat(AT_FDCWD</tmp/tmp.dOR2DoDoSB/lab5>, "/tmp/tmp.dOR2DoDoSB/lab5/lib1/lib1.dylib", O_RDONLY|O_CLOEXEC) = 3</tmp/tmp.dOR2DoDoSB/lab5/lib1/lib1.dylib> <0.000016>
+1360  15:29:58.548173 read(3</tmp/tmp.dOR2DoDoSB/lab5/lib1/lib1.dylib>, "\177ELF\2\1\1\0\0\0\0\0\0\0\0\0\3\0\267\0\1\0\0\0\0\0\0\0\0\0\0\0@\0\0\0\0\0\0\0\20\17\1\0\0\0\0\0\0\0\0\0@\08\0\7\0@\0\37\0\36\0\1\0\0\0\5\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\264\10\0\0\0\0\0\0\264\10\0\0\0\0\0\0\0\0\1\0\0\0\0\0\1\0\0\0\6\0\0\0000\376\0\0\0\0\0\0000\376\1\0\0\0\0\0000\376\1\0\0\0\0\0\350\1\0\0\0\0\0\0\360\1\0\0\0\0\0\0\0\0\1\0\0\0\0\0\2\0\0\0\6\0\0\0@\376\0\0\0\0\0\0@\376\1\0\0\0\0\0@\376\1\0\0\0\0\0\200\1\0\0\0\0\0\0\200\1\0\0\0\0\0\0\10\0\0\0\0\0\0\0\4\0\0\0\4\0\0\0\310\1\0\0\0\0\0\0\310\1\0\0\0\0\0\0"..., 832) = 832 <0.000015>
+1360  15:29:58.548242 newfstatat(3</tmp/tmp.dOR2DoDoSB/lab5/lib1/lib1.dylib>, "", {st_mode=S_IFREG|0755, st_size=71376, ...}, AT_EMPTY_PATH) = 0 <0.000015>
+1360  15:29:58.548333 mmap(NULL, 196640, PROT_NONE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0xffff986fe000 <0.000016>
+1360  15:29:58.548399 mmap(0xffff98700000, 131104, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</tmp/tmp.dOR2DoDoSB/lab5/lib1/lib1.dylib>, 0) = 0xffff98700000 <0.000018>
+1360  15:29:58.548467 munmap(0xffff986fe000, 8192) = 0 <0.000015>
+1360  15:29:58.548532 munmap(0xffff98721000, 53280) = 0 <0.000015>
+1360  15:29:58.548613 mprotect(0xffff98701000, 122880, PROT_NONE) = 0 <0.000016>
+1360  15:29:58.548680 mmap(0xffff9871f000, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</tmp/tmp.dOR2DoDoSB/lab5/lib1/lib1.dylib>, 0xf000) = 0xffff9871f000 <0.000016>
+1360  15:29:58.548754 close(3</tmp/tmp.dOR2DoDoSB/lab5/lib1/lib1.dylib>) = 0 <0.000025>
+1360  15:29:58.548836 openat(AT_FDCWD</tmp/tmp.dOR2DoDoSB/lab5>, "/tmp/tmp.dOR2DoDoSB/lab5/lib1/libc.so.6", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory) <0.000018>
+1360  15:29:58.548916 openat(AT_FDCWD</tmp/tmp.dOR2DoDoSB/lab5>, "/etc/ld.so.cache", O_RDONLY|O_CLOEXEC) = 3</etc/ld.so.cache> <0.000015>
+1360  15:29:58.548988 newfstatat(3</etc/ld.so.cache>, "", {st_mode=S_IFREG|0644, st_size=10087, ...}, AT_EMPTY_PATH) = 0 <0.000015>
+1360  15:29:58.549060 mmap(NULL, 10087, PROT_READ, MAP_PRIVATE, 3</etc/ld.so.cache>, 0) = 0xffff98765000 <0.000016>
+1360  15:29:58.549128 close(3</etc/ld.so.cache>) = 0 <0.000015>
+1360  15:29:58.549199 openat(AT_FDCWD</tmp/tmp.dOR2DoDoSB/lab5>, "/lib/aarch64-linux-gnu/libc.so.6", O_RDONLY|O_CLOEXEC) = 3</usr/lib/aarch64-linux-gnu/libc.so.6> <0.000016>
+1360  15:29:58.549271 read(3</usr/lib/aarch64-linux-gnu/libc.so.6>, "\177ELF\2\1\1\3\0\0\0\0\0\0\0\0\3\0\267\0\1\0\0\0000y\2\0\0\0\0\0@\0\0\0\0\0\0\0\20#\31\0\0\0\0\0\0\0\0\0@\08\0\n\0@\0?\0>\0\6\0\0\0\4\0\0\0@\0\0\0\0\0\0\0@\0\0\0\0\0\0\0@\0\0\0\0\0\0\0000\2\0\0\0\0\0\0000\2\0\0\0\0\0\0\10\0\0\0\0\0\0\0\3\0\0\0\4\0\0\0\250\317\25\0\0\0\0\0\250\317\25\0\0\0\0\0\250\317\25\0\0\0\0\0\33\0\0\0\0\0\0\0\33\0\0\0\0\0\0\0\10\0\0\0\0\0\0\0\1\0\0\0\5\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0$\261\30\0\0\0\0\0$\261\30\0\0\0\0\0\0\0\1\0\0\0\0\0\1\0\0\0\6\0\0\0\300\315\30\0\0\0\0\0\300\315\31\0\0\0\0\0"..., 832) = 832 <0.000015>
+1360  15:29:58.549339 newfstatat(3</usr/lib/aarch64-linux-gnu/libc.so.6>, "", {st_mode=S_IFREG|0755, st_size=1651408, ...}, AT_EMPTY_PATH) = 0 <0.000015>
+1360  15:29:58.549406 mmap(NULL, 1826912, PROT_NONE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0xffff98541000 <0.000016>
+1360  15:29:58.549474 mmap(0xffff98550000, 1761376, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/aarch64-linux-gnu/libc.so.6>, 0) = 0xffff98550000 <0.000016>
+1360  15:29:58.549543 munmap(0xffff98541000, 61440) = 0 <0.000015>
+1360  15:29:58.549607 munmap(0xffff986ff000, 96) = 0 <0.000015>
+1360  15:29:58.549675 mprotect(0xffff986dc000, 65536, PROT_NONE) = 0 <0.000016>
+1360  15:29:58.549741 mmap(0xffff986ec000, 24576, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/aarch64-linux-gnu/libc.so.6>, 0x18c000) = 0xffff986ec000 <0.000016>
+1360  15:29:58.549812 mmap(0xffff986f2000, 49248, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_ANONYMOUS, -1, 0) = 0xffff986f2000 <0.000023>
+1360  15:29:58.549903 close(3</usr/lib/aarch64-linux-gnu/libc.so.6>) = 0 <0.000016>
+1360  15:29:58.549976 mmap(NULL, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0xffff98763000 <0.000016>
+1360  15:29:58.550145 mprotect(0xffff986ec000, 16384, PROT_READ) = 0 <0.000015>
+1360  15:29:58.550208 mprotect(0xffff9871f000, 4096, PROT_READ) = 0 <0.000015>
+1360  15:29:58.550269 mprotect(0xaaaac97af000, 4096, PROT_READ) = 0 <0.000014>
+1360  15:29:58.550331 mprotect(0xffff9876d000, 8192, PROT_READ) = 0 <0.000014>
+1360  15:29:58.550421 munmap(0xffff98765000, 10087) = 0 <0.000015>
+1360  15:29:58.550487 newfstatat(0</tmp/tmp.dOR2DoDoSB/lab5/program1-input.txt>, "", {st_mode=S_IFREG|0644, st_size=23, ...}, AT_EMPTY_PATH) = 0 <0.000014>
+1360  15:29:58.550579 brk(NULL)         = 0xaaaae9810000 <0.000013>
+1360  15:29:58.550658 brk(0xaaaae9831000) = 0xaaaae9831000 <0.000014>
+1360  15:29:58.550718 read(0</tmp/tmp.dOR2DoDoSB/lab5/program1-input.txt>, "1 1 10\n2 6 5 2 9 1 5 6\n", 4096) = 23 <0.000015>
+1360  15:29:58.550784 newfstatat(1</workspace/lab1/report/evidence/course-labs/linux/lab5-program1-output.log>, "", {st_mode=S_IFREG|0644, st_size=0, ...}, AT_EMPTY_PATH) = 0 <0.000014>
+1360  15:29:58.550894 read(0</tmp/tmp.dOR2DoDoSB/lab5/program1-input.txt>, "", 4096) = 0 <0.000014>
+1360  15:29:58.550957 write(1</workspace/lab1/report/evidence/course-labs/linux/lab5-program1-output.log>, "PrimeCount(1, 10) = 4\n1 2 5 5 6 9 \n", 35) = 35 <0.000057>
+1360  15:29:58.551089 exit_group(0)     = ?

@@ -1,0 +1,49 @@
+name: Lab 1 Linux strace profile
+
+on:
+  push:
+    paths:
+      - "lab1/**"
+      - ".github/workflows/lab1-linux-strace.yml"
+  pull_request:
+    paths:
+      - "lab1/**"
+      - ".github/workflows/lab1-linux-strace.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  profile-system-calls:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Install diagnostics
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends \
+            build-essential pkg-config libzmq3-dev curl python3 strace
+
+      - name: Build curl system-call profile
+        run: ./lab1/scripts/profile_curl.sh
+
+      - name: Profile course laboratories
+        run: ./lab1/scripts/profile_course_labs_linux.sh
+
+      - name: Show verification and syscall summaries
+        run: |
+          cat lab1/report/evidence/verification.txt
+          cat lab1/report/evidence/curl-summary.txt
+          find lab1/report/evidence/course-labs/linux \
+            -name '*verification*.txt' -print -exec cat {} \;
+
+      - name: Upload trace evidence
+        uses: actions/upload-artifact@v4
+        with:
+          name: lab1-strace-evidence
+          path: lab1/report/evidence/
+          if-no-files-found: error

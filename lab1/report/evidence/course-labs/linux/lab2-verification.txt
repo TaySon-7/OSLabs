@@ -1,0 +1,5 @@
+Laboratory work 2, variant 21
+PASS: parent created two child processes.
+PASS: odd lines were sent to child 1 and reversed: hello -> olleh; abc -> cba.
+PASS: even lines were sent to child 2 and reversed: world -> dlrow; 123 -> 321.
+PASS: trace contains pipe, process creation, descriptor redirection, exec and wait.

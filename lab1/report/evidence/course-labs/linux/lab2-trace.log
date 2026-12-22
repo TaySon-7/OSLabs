@@ -1,0 +1,221 @@
+1306  15:29:58.426661 execve("./parent", ["./parent"], 0xffffd3d37088 /* 8 vars */) = 0 <0.000207>
+1306  15:29:58.427022 brk(NULL)         = 0xaaaab5122000 <0.000022>
+1306  15:29:58.427115 mmap(NULL, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0xffff9eda3000 <0.000023>
+1306  15:29:58.427208 faccessat(AT_FDCWD</tmp/tmp.dOR2DoDoSB/lab2>, "/etc/ld.so.preload", R_OK) = -1 ENOENT (No such file or directory) <0.000020>
+1306  15:29:58.427326 openat(AT_FDCWD</tmp/tmp.dOR2DoDoSB/lab2>, "/etc/ld.so.cache", O_RDONLY|O_CLOEXEC) = 3</etc/ld.so.cache> <0.000022>
+1306  15:29:58.427419 newfstatat(3</etc/ld.so.cache>, "", {st_mode=S_IFREG|0644, st_size=10087, ...}, AT_EMPTY_PATH) = 0 <0.000019>
+1306  15:29:58.427510 mmap(NULL, 10087, PROT_READ, MAP_PRIVATE, 3</etc/ld.so.cache>, 0) = 0xffff9eda0000 <0.000022>
+1306  15:29:58.427592 close(3</etc/ld.so.cache>) = 0 <0.000019>
+1306  15:29:58.427674 openat(AT_FDCWD</tmp/tmp.dOR2DoDoSB/lab2>, "/lib/aarch64-linux-gnu/libc.so.6", O_RDONLY|O_CLOEXEC) = 3</usr/lib/aarch64-linux-gnu/libc.so.6> <0.000022>
+1306  15:29:58.427758 read(3</usr/lib/aarch64-linux-gnu/libc.so.6>, "\177ELF\2\1\1\3\0\0\0\0\0\0\0\0\3\0\267\0\1\0\0\0000y\2\0\0\0\0\0@\0\0\0\0\0\0\0\20#\31\0\0\0\0\0\0\0\0\0@\08\0\n\0@\0?\0>\0\6\0\0\0\4\0\0\0@\0\0\0\0\0\0\0@\0\0\0\0\0\0\0@\0\0\0\0\0\0\0000\2\0\0\0\0\0\0000\2\0\0\0\0\0\0\10\0\0\0\0\0\0\0\3\0\0\0\4\0\0\0\250\317\25\0\0\0\0\0\250\317\25\0\0\0\0\0\250\317\25\0\0\0\0\0\33\0\0\0\0\0\0\0\33\0\0\0\0\0\0\0\10\0\0\0\0\0\0\0\1\0\0\0\5\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0$\261\30\0\0\0\0\0$\261\30\0\0\0\0\0\0\0\1\0\0\0\0\0\1\0\0\0\6\0\0\0\300\315\30\0\0\0\0\0\300\315\31\0\0\0\0\0"..., 832) = 832 <0.000024>
+1306  15:29:58.427869 newfstatat(3</usr/lib/aarch64-linux-gnu/libc.so.6>, "", {st_mode=S_IFREG|0755, st_size=1651408, ...}, AT_EMPTY_PATH) = 0 <0.000022>
+1306  15:29:58.427967 mmap(NULL, 1826912, PROT_NONE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0xffff9ebab000 <0.000024>
+1306  15:29:58.428079 mmap(0xffff9ebb0000, 1761376, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/aarch64-linux-gnu/libc.so.6>, 0) = 0xffff9ebb0000 <0.000026>
+1306  15:29:58.428174 munmap(0xffff9ebab000, 20480) = 0 <0.000020>
+1306  15:29:58.428272 munmap(0xffff9ed5f000, 41056) = 0 <0.000022>
+1306  15:29:58.428355 mprotect(0xffff9ed3c000, 65536, PROT_NONE) = 0 <0.000023>
+1306  15:29:58.428438 mmap(0xffff9ed4c000, 24576, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/aarch64-linux-gnu/libc.so.6>, 0x18c000) = 0xffff9ed4c000 <0.000024>
+1306  15:29:58.428520 mmap(0xffff9ed52000, 49248, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_ANONYMOUS, -1, 0) = 0xffff9ed52000 <0.000033>
+1306  15:29:58.428638 close(3</usr/lib/aarch64-linux-gnu/libc.so.6>) = 0 <0.000022>
+1306  15:29:58.428810 mprotect(0xffff9ed4c000, 16384, PROT_READ) = 0 <0.000013>
+1306  15:29:58.428867 mprotect(0xaaaaaee9f000, 4096, PROT_READ) = 0 <0.000014>
+1306  15:29:58.428924 mprotect(0xffff9eda8000, 8192, PROT_READ) = 0 <0.000013>
+1306  15:29:58.429016 munmap(0xffff9eda0000, 10087) = 0 <0.000026>
+1306  15:29:58.429100 newfstatat(1</workspace/lab1/report/evidence/course-labs/linux/lab2-stdout.log>, "", {st_mode=S_IFREG|0644, st_size=0, ...}, AT_EMPTY_PATH) = 0 <0.000015>
+1306  15:29:58.429239 brk(NULL)         = 0xaaaab5122000 <0.000013>
+1306  15:29:58.429299 brk(0xaaaab5143000) = 0xaaaab5143000 <0.000014>
+1306  15:29:58.429363 newfstatat(0</tmp/tmp.dOR2DoDoSB/lab2/input.txt>, "", {st_mode=S_IFREG|0644, st_size=87, ...}, AT_EMPTY_PATH) = 0 <0.000014>
+1306  15:29:58.429429 read(0</tmp/tmp.dOR2DoDoSB/lab2/input.txt>, "/tmp/tmp.dOR2DoDoSB/lab2/odd.txt\n/tmp/tmp.dOR2DoDoSB/lab2/even.txt\nhello\nworld\nabc\n123\n", 4096) = 87 <0.000015>
+1306  15:29:58.429493 openat(AT_FDCWD</tmp/tmp.dOR2DoDoSB/lab2>, "/tmp/tmp.dOR2DoDoSB/lab2/odd.txt", O_WRONLY|O_CREAT|O_TRUNC, 0644) = 3</tmp/tmp.dOR2DoDoSB/lab2/odd.txt> <0.000021>
+1306  15:29:58.429566 openat(AT_FDCWD</tmp/tmp.dOR2DoDoSB/lab2>, "/tmp/tmp.dOR2DoDoSB/lab2/even.txt", O_WRONLY|O_CREAT|O_TRUNC, 0644) = 4</tmp/tmp.dOR2DoDoSB/lab2/even.txt> <0.000019>
+1306  15:29:58.429656 pipe2([5<pipe:[153881]>, 6<pipe:[153881]>], 0) = 0 <0.000014>
+1306  15:29:58.429722 pipe2([7<pipe:[153882]>, 8<pipe:[153882]>], 0) = 0 <0.000015>
+1306  15:29:58.429788 clone(child_stack=NULL, flags=CLONE_CHILD_CLEARTID|CLONE_CHILD_SETTID|SIGCHLD, child_tidptr=0xffff9eda4050) = 1307 <0.000060>
+1306  15:29:58.429905 clone(child_stack=NULL, flags=CLONE_CHILD_CLEARTID|CLONE_CHILD_SETTID|SIGCHLD <unfinished ...>
+1307  15:29:58.429959 close(6<pipe:[153881]> <unfinished ...>
+1306  15:29:58.429993 <... clone resumed>, child_tidptr=0xffff9eda4050) = 1308 <0.000067>
+1307  15:29:58.430016 <... close resumed>) = 0 <0.000028>
+1306  15:29:58.430042 close(5<pipe:[153881]> <unfinished ...>
+1307  15:29:58.430067 dup3(5<pipe:[153881]>, 0</tmp/tmp.dOR2DoDoSB/lab2/input.txt>, 0 <unfinished ...>
+1306  15:29:58.430093 <... close resumed>) = 0 <0.000031>
+1307  15:29:58.430115 <... dup3 resumed>) = 0<pipe:[153881]> <0.000026>
+1306  15:29:58.430136 close(7<pipe:[153882]> <unfinished ...>
+1308  15:29:58.430156 close(8<pipe:[153882]> <unfinished ...>
+1306  15:29:58.430178 <... close resumed>) = 0 <0.000025>
+1307  15:29:58.430197 dup3(3</tmp/tmp.dOR2DoDoSB/lab2/odd.txt>, 1</workspace/lab1/report/evidence/course-labs/linux/lab2-stdout.log>, 0 <unfinished ...>
+1306  15:29:58.430221 rt_sigaction(SIGPIPE, {sa_handler=SIG_IGN, sa_mask=[PIPE], sa_flags=SA_RESTART},  <unfinished ...>
+1308  15:29:58.430243 <... close resumed>) = 0 <0.000067>
+1306  15:29:58.430262 <... rt_sigaction resumed>{sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0 <0.000021>
+1307  15:29:58.430282 <... dup3 resumed>) = 1</tmp/tmp.dOR2DoDoSB/lab2/odd.txt> <0.000064>
+1306  15:29:58.430303 write(6<pipe:[153881]>, "hello\n", 6 <unfinished ...>
+1308  15:29:58.430323 dup3(7<pipe:[153882]>, 0</tmp/tmp.dOR2DoDoSB/lab2/input.txt>, 0 <unfinished ...>
+1306  15:29:58.430346 <... write resumed>) = 6 <0.000025>
+1307  15:29:58.430364 close(5<pipe:[153881]> <unfinished ...>
+1306  15:29:58.430384 write(8<pipe:[153882]>, "world\n", 6 <unfinished ...>
+1308  15:29:58.430404 <... dup3 resumed>) = 0<pipe:[153882]> <0.000061>
+1306  15:29:58.430424 <... write resumed>) = 6 <0.000022>
+1307  15:29:58.430442 <... close resumed>) = 0 <0.000061>
+1306  15:29:58.430461 write(6<pipe:[153881]>, "abc\n", 4 <unfinished ...>
+1308  15:29:58.430480 dup3(4</tmp/tmp.dOR2DoDoSB/lab2/even.txt>, 1</workspace/lab1/report/evidence/course-labs/linux/lab2-stdout.log>, 0 <unfinished ...>
+1306  15:29:58.430503 <... write resumed>) = 4 <0.000025>
+1307  15:29:58.430522 close(3</tmp/tmp.dOR2DoDoSB/lab2/odd.txt> <unfinished ...>
+1306  15:29:58.430542 write(8<pipe:[153882]>, "123\n", 4 <unfinished ...>
+1308  15:29:58.430562 <... dup3 resumed>) = 1</tmp/tmp.dOR2DoDoSB/lab2/even.txt> <0.000061>
+1306  15:29:58.430582 <... write resumed>) = 4 <0.000022>
+1307  15:29:58.430601 <... close resumed>) = 0 <0.000061>
+1306  15:29:58.430620 read(0</tmp/tmp.dOR2DoDoSB/lab2/input.txt>,  <unfinished ...>
+1308  15:29:58.430640 close(7<pipe:[153882]> <unfinished ...>
+1306  15:29:58.430661 <... read resumed>"", 4096) = 0 <0.000024>
+1307  15:29:58.430681 close(7<pipe:[153882]> <unfinished ...>
+1306  15:29:58.430701 close(3</tmp/tmp.dOR2DoDoSB/lab2/odd.txt> <unfinished ...>
+1308  15:29:58.430721 <... close resumed>) = 0 <0.000063>
+1306  15:29:58.430740 <... close resumed>) = 0 <0.000021>
+1307  15:29:58.430758 <... close resumed>) = 0 <0.000060>
+1306  15:29:58.430777 close(4</tmp/tmp.dOR2DoDoSB/lab2/even.txt> <unfinished ...>
+1308  15:29:58.430798 close(5<pipe:[153881]> <unfinished ...>
+1306  15:29:58.430829 <... close resumed>) = 0 <0.000033>
+1307  15:29:58.430880 close(8<pipe:[153882]> <unfinished ...>
+1306  15:29:58.430905 close(6<pipe:[153881]> <unfinished ...>
+1308  15:29:58.430926 <... close resumed>) = 0 <0.000102>
+1306  15:29:58.430948 <... close resumed>) = 0 <0.000024>
+1307  15:29:58.430968 <... close resumed>) = 0 <0.000066>
+1306  15:29:58.430988 close(8<pipe:[153882]> <unfinished ...>
+1308  15:29:58.431008 close(6<pipe:[153881]> <unfinished ...>
+1306  15:29:58.431029 <... close resumed>) = 0 <0.000023>
+1307  15:29:58.431047 close(4</tmp/tmp.dOR2DoDoSB/lab2/even.txt> <unfinished ...>
+1306  15:29:58.431091 wait4(1307,  <unfinished ...>
+1308  15:29:58.431111 <... close resumed>) = 0 <0.000085>
+1307  15:29:58.431131 <... close resumed>) = 0 <0.000042>
+1308  15:29:58.431150 close(3</tmp/tmp.dOR2DoDoSB/lab2/odd.txt> <unfinished ...>
+1307  15:29:58.431171 execve("./child", ["child"], 0xffffcfc92968 /* 8 vars */ <unfinished ...>
+1308  15:29:58.431193 <... close resumed>) = 0 <0.000024>
+1308  15:29:58.431228 close(4</tmp/tmp.dOR2DoDoSB/lab2/even.txt>) = 0 <0.000022>
+1307  15:29:58.431297 <... execve resumed>) = 0 <0.000106>
+1308  15:29:58.431321 execve("./child", ["child"], 0xffffcfc92968 /* 8 vars */ <unfinished ...>
+1307  15:29:58.431347 brk(NULL)         = 0xaaab0326f000 <0.000015>
+1307  15:29:58.431416 mmap(NULL, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0 <unfinished ...>
+1308  15:29:58.431438 <... execve resumed>) = 0 <0.000094>
+1307  15:29:58.431461 <... mmap resumed>) = 0xffff86123000 <0.000025>
+1308  15:29:58.431483 brk(NULL <unfinished ...>
+1307  15:29:58.431504 faccessat(AT_FDCWD</tmp/tmp.dOR2DoDoSB/lab2>, "/etc/ld.so.preload", R_OK <unfinished ...>
+1308  15:29:58.431528 <... brk resumed>) = 0xaaaae8f07000 <0.000027>
+1307  15:29:58.431552 <... faccessat resumed>) = -1 ENOENT (No such file or directory) <0.000026>
+1308  15:29:58.431576 mmap(NULL, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0 <unfinished ...>
+1307  15:29:58.431598 openat(AT_FDCWD</tmp/tmp.dOR2DoDoSB/lab2>, "/etc/ld.so.cache", O_RDONLY|O_CLOEXEC <unfinished ...>
+1308  15:29:58.431620 <... mmap resumed>) = 0xffff868dc000 <0.000024>
+1307  15:29:58.431641 <... openat resumed>) = 3</etc/ld.so.cache> <0.000024>
+1308  15:29:58.431663 faccessat(AT_FDCWD</tmp/tmp.dOR2DoDoSB/lab2>, "/etc/ld.so.preload", R_OK <unfinished ...>
+1307  15:29:58.431685 newfstatat(3</etc/ld.so.cache>, "",  <unfinished ...>
+1308  15:29:58.431707 <... faccessat resumed>) = -1 ENOENT (No such file or directory) <0.000024>
+1307  15:29:58.431727 <... newfstatat resumed>{st_mode=S_IFREG|0644, st_size=10087, ...}, AT_EMPTY_PATH) = 0 <0.000022>
+1308  15:29:58.431748 openat(AT_FDCWD</tmp/tmp.dOR2DoDoSB/lab2>, "/etc/ld.so.cache", O_RDONLY|O_CLOEXEC <unfinished ...>
+1307  15:29:58.431769 mmap(NULL, 10087, PROT_READ, MAP_PRIVATE, 3</etc/ld.so.cache>, 0 <unfinished ...>
+1308  15:29:58.431798 <... openat resumed>) = 3</etc/ld.so.cache> <0.000031>
+1307  15:29:58.431828 <... mmap resumed>) = 0xffff86120000 <0.000032>
+1308  15:29:58.431850 newfstatat(3</etc/ld.so.cache>, "",  <unfinished ...>
+1307  15:29:58.431874 close(3</etc/ld.so.cache> <unfinished ...>
+1308  15:29:58.431896 <... newfstatat resumed>{st_mode=S_IFREG|0644, st_size=10087, ...}, AT_EMPTY_PATH) = 0 <0.000025>
+1307  15:29:58.431918 <... close resumed>) = 0 <0.000025>
+1308  15:29:58.431940 mmap(NULL, 10087, PROT_READ, MAP_PRIVATE, 3</etc/ld.so.cache>, 0 <unfinished ...>
+1307  15:29:58.431962 openat(AT_FDCWD</tmp/tmp.dOR2DoDoSB/lab2>, "/lib/aarch64-linux-gnu/libc.so.6", O_RDONLY|O_CLOEXEC <unfinished ...>
+1308  15:29:58.431986 <... mmap resumed>) = 0xffff868d9000 <0.000027>
+1307  15:29:58.432007 <... openat resumed>) = 3</usr/lib/aarch64-linux-gnu/libc.so.6> <0.000024>
+1308  15:29:58.432029 close(3</etc/ld.so.cache> <unfinished ...>
+1307  15:29:58.432050 read(3</usr/lib/aarch64-linux-gnu/libc.so.6>,  <unfinished ...>
+1308  15:29:58.432072 <... close resumed>) = 0 <0.000024>
+1307  15:29:58.432093 <... read resumed>"\177ELF\2\1\1\3\0\0\0\0\0\0\0\0\3\0\267\0\1\0\0\0000y\2\0\0\0\0\0@\0\0\0\0\0\0\0\20#\31\0\0\0\0\0\0\0\0\0@\08\0\n\0@\0?\0>\0\6\0\0\0\4\0\0\0@\0\0\0\0\0\0\0@\0\0\0\0\0\0\0@\0\0\0\0\0\0\0000\2\0\0\0\0\0\0000\2\0\0\0\0\0\0\10\0\0\0\0\0\0\0\3\0\0\0\4\0\0\0\250\317\25\0\0\0\0\0\250\317\25\0\0\0\0\0\250\317\25\0\0\0\0\0\33\0\0\0\0\0\0\0\33\0\0\0\0\0\0\0\10\0\0\0\0\0\0\0\1\0\0\0\5\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0$\261\30\0\0\0\0\0$\261\30\0\0\0\0\0\0\0\1\0\0\0\0\0\1\0\0\0\6\0\0\0\300\315\30\0\0\0\0\0\300\315\31\0\0\0\0\0"..., 832) = 832 <0.000024>
+1308  15:29:58.432116 openat(AT_FDCWD</tmp/tmp.dOR2DoDoSB/lab2>, "/lib/aarch64-linux-gnu/libc.so.6", O_RDONLY|O_CLOEXEC <unfinished ...>
+1307  15:29:58.432160 newfstatat(3</usr/lib/aarch64-linux-gnu/libc.so.6>, "",  <unfinished ...>
+1308  15:29:58.432183 <... openat resumed>) = 3</usr/lib/aarch64-linux-gnu/libc.so.6> <0.000026>
+1307  15:29:58.432205 <... newfstatat resumed>{st_mode=S_IFREG|0755, st_size=1651408, ...}, AT_EMPTY_PATH) = 0 <0.000025>
+1308  15:29:58.432226 read(3</usr/lib/aarch64-linux-gnu/libc.so.6>,  <unfinished ...>
+1307  15:29:58.432246 mmap(NULL, 1826912, PROT_NONE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0 <unfinished ...>
+1308  15:29:58.432266 <... read resumed>"\177ELF\2\1\1\3\0\0\0\0\0\0\0\0\3\0\267\0\1\0\0\0000y\2\0\0\0\0\0@\0\0\0\0\0\0\0\20#\31\0\0\0\0\0\0\0\0\0@\08\0\n\0@\0?\0>\0\6\0\0\0\4\0\0\0@\0\0\0\0\0\0\0@\0\0\0\0\0\0\0@\0\0\0\0\0\0\0000\2\0\0\0\0\0\0000\2\0\0\0\0\0\0\10\0\0\0\0\0\0\0\3\0\0\0\4\0\0\0\250\317\25\0\0\0\0\0\250\317\25\0\0\0\0\0\250\317\25\0\0\0\0\0\33\0\0\0\0\0\0\0\33\0\0\0\0\0\0\0\10\0\0\0\0\0\0\0\1\0\0\0\5\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0$\261\30\0\0\0\0\0$\261\30\0\0\0\0\0\0\0\1\0\0\0\0\0\1\0\0\0\6\0\0\0\300\315\30\0\0\0\0\0\300\315\31\0\0\0\0\0"..., 832) = 832 <0.000022>
+1307  15:29:58.432287 <... mmap resumed>) = 0xffff85f2b000 <0.000024>
+1308  15:29:58.432306 newfstatat(3</usr/lib/aarch64-linux-gnu/libc.so.6>, "",  <unfinished ...>
+1307  15:29:58.432327 mmap(0xffff85f30000, 1761376, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/aarch64-linux-gnu/libc.so.6>, 0 <unfinished ...>
+1308  15:29:58.432348 <... newfstatat resumed>{st_mode=S_IFREG|0755, st_size=1651408, ...}, AT_EMPTY_PATH) = 0 <0.000024>
+1307  15:29:58.432368 <... mmap resumed>) = 0xffff85f30000 <0.000023>
+1308  15:29:58.432387 mmap(NULL, 1826912, PROT_NONE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0 <unfinished ...>
+1307  15:29:58.432407 munmap(0xffff85f2b000, 20480 <unfinished ...>
+1308  15:29:58.432430 <... mmap resumed>) = 0xffff866e4000 <0.000026>
+1307  15:29:58.432452 <... munmap resumed>) = 0 <0.000025>
+1308  15:29:58.432471 mmap(0xffff866f0000, 1761376, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/aarch64-linux-gnu/libc.so.6>, 0 <unfinished ...>
+1307  15:29:58.432492 munmap(0xffff860df000, 41056 <unfinished ...>
+1308  15:29:58.432511 <... mmap resumed>) = 0xffff866f0000 <0.000021>
+1307  15:29:58.432535 <... munmap resumed>) = 0 <0.000026>
+1308  15:29:58.432556 munmap(0xffff866e4000, 49152 <unfinished ...>
+1307  15:29:58.432576 mprotect(0xffff860bc000, 65536, PROT_NONE <unfinished ...>
+1308  15:29:58.432596 <... munmap resumed>) = 0 <0.000022>
+1307  15:29:58.432616 <... mprotect resumed>) = 0 <0.000022>
+1308  15:29:58.432636 munmap(0xffff8689f000, 12384 <unfinished ...>
+1307  15:29:58.432655 mmap(0xffff860cc000, 24576, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/aarch64-linux-gnu/libc.so.6>, 0x18c000 <unfinished ...>
+1308  15:29:58.432680 <... munmap resumed>) = 0 <0.000028>
+1307  15:29:58.432707 <... mmap resumed>) = 0xffff860cc000 <0.000029>
+1308  15:29:58.432732 mprotect(0xffff8687c000, 65536, PROT_NONE <unfinished ...>
+1307  15:29:58.432765 mmap(0xffff860d2000, 49248, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_ANONYMOUS, -1, 0 <unfinished ...>
+1308  15:29:58.432800 <... mprotect resumed>) = 0 <0.000039>
+1307  15:29:58.432832 <... mmap resumed>) = 0xffff860d2000 <0.000034>
+1308  15:29:58.432864 mmap(0xffff8688c000, 24576, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/aarch64-linux-gnu/libc.so.6>, 0x18c000 <unfinished ...>
+1307  15:29:58.432895 close(3</usr/lib/aarch64-linux-gnu/libc.so.6> <unfinished ...>
+1308  15:29:58.432928 <... mmap resumed>) = 0xffff8688c000 <0.000036>
+1307  15:29:58.432961 <... close resumed>) = 0 <0.000036>
+1308  15:29:58.432995 mmap(0xffff86892000, 49248, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_ANONYMOUS, -1, 0) = 0xffff86892000 <0.000023>
+1308  15:29:58.433100 close(3</usr/lib/aarch64-linux-gnu/libc.so.6>) = 0 <0.000029>
+1307  15:29:58.433284 mprotect(0xffff860cc000, 16384, PROT_READ) = 0 <0.000036>
+1307  15:29:58.433409 mprotect(0xaaaacf39f000, 4096, PROT_READ <unfinished ...>
+1308  15:29:58.433457 mprotect(0xffff8688c000, 16384, PROT_READ <unfinished ...>
+1307  15:29:58.433489 <... mprotect resumed>) = 0 <0.000034>
+1308  15:29:58.433521 <... mprotect resumed>) = 0 <0.000036>
+1307  15:29:58.433556 mprotect(0xffff86128000, 8192, PROT_READ <unfinished ...>
+1308  15:29:58.433590 mprotect(0xaaaadf64f000, 4096, PROT_READ <unfinished ...>
+1307  15:29:58.433623 <... mprotect resumed>) = 0 <0.000036>
+1308  15:29:58.433655 <... mprotect resumed>) = 0 <0.000036>
+1308  15:29:58.433717 mprotect(0xffff868e1000, 8192, PROT_READ) = 0 <0.000031>
+1307  15:29:58.433798 munmap(0xffff86120000, 10087) = 0 <0.000034>
+1308  15:29:58.433890 munmap(0xffff868d9000, 10087) = 0 <0.000034>
+1307  15:29:58.434025 brk(NULL <unfinished ...>
+1308  15:29:58.434083 brk(NULL <unfinished ...>
+1307  15:29:58.434110 <... brk resumed>) = 0xaaab0326f000 <0.000053>
+1308  15:29:58.434135 <... brk resumed>) = 0xaaaae8f07000 <0.000027>
+1307  15:29:58.434167 brk(0xaaab03290000 <unfinished ...>
+1308  15:29:58.434200 brk(0xaaaae8f28000 <unfinished ...>
+1307  15:29:58.434233 <... brk resumed>) = 0xaaab03290000 <0.000036>
+1308  15:29:58.434267 <... brk resumed>) = 0xaaaae8f28000 <0.000037>
+1307  15:29:58.434301 newfstatat(0<pipe:[153881]>, "",  <unfinished ...>
+1308  15:29:58.434338 newfstatat(0<pipe:[153882]>, "",  <unfinished ...>
+1307  15:29:58.434372 <... newfstatat resumed>{st_mode=S_IFIFO|0600, st_size=0, ...}, AT_EMPTY_PATH) = 0 <0.000038>
+1308  15:29:58.434408 <... newfstatat resumed>{st_mode=S_IFIFO|0600, st_size=0, ...}, AT_EMPTY_PATH) = 0 <0.000039>
+1307  15:29:58.434441 read(0<pipe:[153881]>,  <unfinished ...>
+1308  15:29:58.434476 read(0<pipe:[153882]>,  <unfinished ...>
+1307  15:29:58.434508 <... read resumed>"hello\nabc\n", 4096) = 10 <0.000036>
+1308  15:29:58.434543 <... read resumed>"world\n123\n", 4096) = 10 <0.000038>
+1307  15:29:58.434639 write(2</workspace/lab1/report/evidence/course-labs/linux/lab2-stderr.log>, "[child PID=1307] \"hello\n\" -> \"olleh\"\n", 37 <unfinished ...>
+1308  15:29:58.434722 write(2</workspace/lab1/report/evidence/course-labs/linux/lab2-stderr.log>, "[child PID=1308] \"world\n\" -> \"dlrow\"\n", 37 <unfinished ...>
+1307  15:29:58.434798 <... write resumed>) = 37 <0.000079>
+1308  15:29:58.434842 <... write resumed>) = 37 <0.000071>
+1307  15:29:58.434877 newfstatat(1</tmp/tmp.dOR2DoDoSB/lab2/odd.txt>, "",  <unfinished ...>
+1308  15:29:58.434915 newfstatat(1</tmp/tmp.dOR2DoDoSB/lab2/even.txt>, "",  <unfinished ...>
+1307  15:29:58.434954 <... newfstatat resumed>{st_mode=S_IFREG|0644, st_size=0, ...}, AT_EMPTY_PATH) = 0 <0.000043>
+1308  15:29:58.434991 <... newfstatat resumed>{st_mode=S_IFREG|0644, st_size=0, ...}, AT_EMPTY_PATH) = 0 <0.000041>
+1307  15:29:58.435092 write(2</workspace/lab1/report/evidence/course-labs/linux/lab2-stderr.log>, "[child PID=1307] \"abc\n\" -> \"cba\"\n", 33 <unfinished ...>
+1308  15:29:58.435150 write(2</workspace/lab1/report/evidence/course-labs/linux/lab2-stderr.log>, "[child PID=1308] \"123\n\" -> \"321\"\n", 33 <unfinished ...>
+1307  15:29:58.435225 <... write resumed>) = 33 <0.000069>
+1308  15:29:58.435262 <... write resumed>) = 33 <0.000072>
+1307  15:29:58.435303 read(0<pipe:[153881]>,  <unfinished ...>
+1308  15:29:58.435335 read(0<pipe:[153882]>,  <unfinished ...>
+1307  15:29:58.435370 <... read resumed>"", 4096) = 0 <0.000038>
+1308  15:29:58.435403 <... read resumed>"", 4096) = 0 <0.000037>
+1307  15:29:58.435436 write(1</tmp/tmp.dOR2DoDoSB/lab2/odd.txt>, "olleh\ncba\n", 10 <unfinished ...>
+1308  15:29:58.435471 write(1</tmp/tmp.dOR2DoDoSB/lab2/even.txt>, "dlrow\n321\n", 10 <unfinished ...>
+1307  15:29:58.435507 <... write resumed>) = 10 <0.000038>
+1308  15:29:58.435540 <... write resumed>) = 10 <0.000037>
+1307  15:29:58.435573 exit_group(0 <unfinished ...>
+1308  15:29:58.435606 exit_group(0 <unfinished ...>
+1307  15:29:58.435663 <... exit_group resumed>) = ?
+1308  15:29:58.435685 <... exit_group resumed>) = ?
+1306  15:29:58.435775 <... wait4 resumed>[{WIFEXITED(s) && WEXITSTATUS(s) == 0}], 0, NULL) = 1307 <0.004665>
+1306  15:29:58.435861 --- SIGCHLD {si_signo=SIGCHLD, si_code=CLD_EXITED, si_pid=1307, si_uid=0, si_status=0, si_utime=0, si_stime=0} ---
+1306  15:29:58.435907 wait4(1308, [{WIFEXITED(s) && WEXITSTATUS(s) == 0}], 0, NULL) = 1308 <0.000029>
+1306  15:29:58.436017 write(1</workspace/lab1/report/evidence/course-labs/linux/lab2-stdout.log>, "Enter the first file name: Enter the second file name: Child1 exit code: 0\nChild2 exit code: 0\n", 95) = 95 <0.000054>
+1306  15:29:58.436141 exit_group(0)     = ?

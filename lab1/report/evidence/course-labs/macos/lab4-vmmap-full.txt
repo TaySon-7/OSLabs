@@ -1,0 +1,336 @@
+Process:         parent [24379]
+Path:            /private/var/folders/*/parent
+Load Address:    0x100d80000
+Identifier:      parent
+Version:         0
+Code Type:       ARM64
+Platform:        macOS
+Parent Process:  bash [24279]
+Target Type:     live task
+
+Date/Time:       2026-12-22 18:24:11.435 +0300
+Launch Time:     2026-12-22 18:24:11.105 +0300
+OS Version:      macOS 15.6.1 (24G90)
+Report Version:  7
+Analysis Tool:   /usr/bin/vmmap
+
+Physical footprint:         768K
+Physical footprint (peak):  800K
+Idle exit:                  untracked
+----
+
+Virtual Memory Map of process 24379 (parent)
+Output report format:  2.4  -- 64-bit process
+VM page size:  16384 bytes
+Collected with PhysFootprint mode enabled
+
+==== Non-writable regions for process 24379
+REGION TYPE                    START - END         [ VSIZE  RSDNT  DIRTY   SWAP] PRT/MAX SHRMOD PURGE    REGION DETAIL
+__TEXT                      100d80000-100d84000    [   16K    16K     0K     0K] r-x/r-x SM=COW          /var/folders/5h/_dcj0w1n0lv96gp8rkwfnttc0000gn/T/tmp.dOM4AMWtxs/parent
+__DATA_CONST                100d84000-100d88000    [   16K    16K     0K     0K] r--/rw- SM=COW          /var/folders/5h/_dcj0w1n0lv96gp8rkwfnttc0000gn/T/tmp.dOM4AMWtxs/parent
+__LINKEDIT                  100d8c000-100d90000    [   16K    16K     0K     0K] r--/r-- SM=COW          /var/folders/5h/_dcj0w1n0lv96gp8rkwfnttc0000gn/T/tmp.dOM4AMWtxs/parent
+shared memory               100d98000-100da0000    [   32K    32K    32K     0K] r--/r-- SM=SHM
+MALLOC metadata             100da0000-100da4000    [   16K    16K    16K     0K] r--/rwx SM=SHM          DefaultMallocZone_0x100da0000 zone structure
+MALLOC guard page           100da8000-100dac000    [   16K     0K     0K     0K] ---/rwx SM=SHM
+MALLOC guard page           100db4000-100db8000    [   16K     0K     0K     0K] ---/rwx SM=SHM
+MALLOC guard page           100db8000-100dbc000    [   16K     0K     0K     0K] ---/rwx SM=SHM
+MALLOC guard page           100dc4000-100dc8000    [   16K     0K     0K     0K] ---/rwx SM=SHM
+MALLOC guard page           100dc8000-100dcc000    [   16K     0K     0K     0K] ---/rwx SM=SHM
+MALLOC guard page           100dd4000-100dd8000    [   16K     0K     0K     0K] ---/rwx SM=SHM
+MALLOC metadata             100dd8000-100ddc000    [   16K    16K    16K     0K] r--/rwx SM=PRV
+STACK GUARD                 16b080000-16e884000    [ 56.0M     0K     0K     0K] ---/rwx SM=NUL          stack guard for thread 0
+__TEXT                      190c9c000-190cf0000    [  336K   336K     0K     0K] r-x/r-x SM=COW          /usr/lib/libobjc.A.dylib
+__TEXT                      190cf0000-190d8c000    [  624K   624K     0K     0K] r-x/r-x SM=COW          /usr/lib/dyld
+__TEXT                      190d8c000-190d90000    [   16K    16K     0K     0K] r-x/r-x SM=COW          /usr/lib/system/libsystem_blocks.dylib
+__TEXT                      190d90000-190ddb000    [  300K   300K     0K     0K] r-x/r-x SM=COW          /usr/lib/system/libxpc.dylib
+__TEXT                      190ddb000-190df7000    [  112K   112K     0K     0K] r-x/r-x SM=COW          /usr/lib/system/libsystem_trace.dylib
+__TEXT                      190df7000-190e96000    [  636K   620K     0K     0K] r-x/r-x SM=COW          /usr/lib/system/libcorecrypto.dylib
+__TEXT                      190e96000-190ede000    [  288K   288K     0K     0K] r-x/r-x SM=COW          /usr/lib/system/libsystem_malloc.dylib
+__TEXT                      190ede000-190f25000    [  284K   284K     0K     0K] r-x/r-x SM=COW          /usr/lib/system/libdispatch.dylib
+__TEXT                      190f25000-190f28000    [   12K    12K     0K     0K] r-x/r-x SM=COW          /usr/lib/system/libsystem_featureflags.dylib
+__TEXT                      190f28000-190faa000    [  520K   488K     0K     0K] r-x/r-x SM=COW          /usr/lib/system/libsystem_c.dylib
+__TEXT                      190faa000-191037000    [  564K   468K     0K     0K] r-x/r-x SM=COW          /usr/lib/libc++.1.dylib
+__TEXT                      191037000-191055000    [  120K    56K     0K     0K] r-x/r-x SM=COW          /usr/lib/libc++abi.dylib
+__TEXT                      191055000-191091000    [  240K   224K     0K     0K] r-x/r-x SM=COW          /usr/lib/system/libsystem_kernel.dylib
+__TEXT                      191091000-19109e000    [   52K    52K     0K     0K] r-x/r-x SM=COW          /usr/lib/system/libsystem_pthread.dylib
+__TEXT                      19109e000-1910ce000    [  192K   128K     0K     0K] r-x/r-x SM=COW          /usr/lib/system/libdyld.dylib
+__TEXT                      1910ce000-1910d6000    [   32K    32K     0K     0K] r-x/r-x SM=COW          /usr/lib/system/libsystem_platform.dylib
+__TEXT                      1910d6000-191106000    [  192K   192K     0K     0K] r-x/r-x SM=COW          /usr/lib/system/libsystem_info.dylib
+__TEXT                      194b9c000-194ba7000    [   44K    44K     0K     0K] r-x/r-x SM=COW          /usr/lib/system/libsystem_darwin.dylib
+__TEXT                      194ffe000-195010000    [   72K    72K     0K     0K] r-x/r-x SM=COW          /usr/lib/system/libsystem_notify.dylib
+__TEXT                      197001000-19701c000    [  108K    92K     0K     0K] r-x/r-x SM=COW          /usr/lib/system/libsystem_networkextension.dylib
+__TEXT                      197098000-1970b0000    [   96K    96K     0K     0K] r-x/r-x SM=COW          /usr/lib/system/libsystem_asl.dylib
+__TEXT                      198bf5000-198bfe000    [   36K    36K     0K     0K] r-x/r-x SM=COW          /usr/lib/system/libsystem_symptoms.dylib
+__TEXT                      19c442000-19c473000    [  196K   164K     0K     0K] r-x/r-x SM=COW          /usr/lib/system/libsystem_containermanager.dylib
+__TEXT                      19d6a7000-19d6ac000    [   20K    20K     0K     0K] r-x/r-x SM=COW          /usr/lib/system/libsystem_configuration.dylib
+__TEXT                      19d6ac000-19d6b3000    [   28K    28K     0K     0K] r-x/r-x SM=COW          /usr/lib/system/libsystem_sandbox.dylib
+__TEXT                      19e6b7000-19e6ba000    [   12K    12K     0K     0K] r-x/r-x SM=COW          /usr/lib/system/libquarantine.dylib
+__TEXT                      19edcd000-19edd5000    [   32K    32K     0K     0K] r-x/r-x SM=COW          /usr/lib/system/libsystem_coreservices.dylib
+__TEXT                      19f24c000-19f28a000    [  248K   168K     0K     0K] r-x/r-x SM=COW          /usr/lib/system/libsystem_m.dylib
+__TEXT                      19f28b000-19f28f000    [   16K    16K     0K     0K] r-x/r-x SM=COW          /usr/lib/system/libmacho.dylib
+__TEXT                      19f2a8000-19f2b6000    [   56K    56K     0K     0K] r-x/r-x SM=COW          /usr/lib/system/libcommonCrypto.dylib
+__TEXT                      19f2b6000-19f2c0000    [   40K    40K     0K     0K] r-x/r-x SM=COW          /usr/lib/system/libunwind.dylib
+__TEXT                      19f2c8000-19f2d3000    [   44K    44K     0K     0K] r-x/r-x SM=COW          /usr/lib/system/libcopyfile.dylib
+__TEXT                      19f2d3000-19f2d7000    [   16K    16K     0K     0K] r-x/r-x SM=COW          /usr/lib/system/libcompiler_rt.dylib
+__TEXT                      19f2d7000-19f2dc000    [   20K    20K     0K     0K] r-x/r-x SM=COW          /usr/lib/system/libsystem_collections.dylib
+__TEXT                      19f2dc000-19f2e0000    [   16K    16K     0K     0K] r-x/r-x SM=COW          /usr/lib/system/libsystem_secinit.dylib
+__TEXT                      19f2e0000-19f2e3000    [   12K    12K     0K     0K] r-x/r-x SM=COW          /usr/lib/system/libremovefile.dylib
+__TEXT                      19f2e3000-19f2e4000    [    4K     4K     0K     0K] r-x/r-x SM=COW          /usr/lib/system/libkeymgr.dylib
+__TEXT                      19f2e4000-19f2ed000    [   36K    36K     0K     0K] r-x/r-x SM=COW          /usr/lib/system/libsystem_dnssd.dylib
+__TEXT                      19f2ed000-19f2f3000    [   24K    24K     0K     0K] r-x/r-x SM=COW          /usr/lib/system/libcache.dylib
+__TEXT                      19f2f3000-19f2f5000    [    8K     8K     0K     0K] r-x/r-x SM=COW          /usr/lib/libSystem.B.dylib
+__DATA_CONST                1f8c00da0-1f8c018f8    [  2904   2904     0K     0K] r--/rw- SM=COW          /usr/lib/libobjc.A.dylib
+__DATA_CONST                1f8c018f8-1f8c019a8    [   176    176     0K     0K] r--/rw- SM=COW          /usr/lib/system/libsystem_blocks.dylib
+__DATA_CONST                1f8c019b0-1f8c03088    [    6K     6K     0K     0K] r--/rw- SM=COW          /usr/lib/system/libxpc.dylib
+__DATA_CONST                1f8c03088-1f8c036c8    [  1600   1600     0K     0K] r--/rw- SM=COW          /usr/lib/system/libsystem_trace.dylib
+__DATA_CONST                1f8c036c8-1f8c04608    [  3904   3904     0K     0K] r--/rw- SM=COW          /usr/lib/system/libcorecrypto.dylib
+__DATA_CONST                1f8c04608-1f8c04df0    [  2024   2024     0K     0K] r--/rw- SM=COW          /usr/lib/system/libsystem_malloc.dylib
+__DATA_CONST                1f8c04e00-1f8c05b30    [  3376   3376     0K     0K] r--/rw- SM=COW          /usr/lib/system/libdispatch.dylib
+__DATA_CONST                1f8c05b30-1f8c05b70    [    64     64     0K     0K] r--/rw- SM=COW          /usr/lib/system/libsystem_featureflags.dylib
+__DATA_CONST                1f8c05b70-1f8c073c8    [    6K     6K     0K     0K] r--/rw- SM=COW          /usr/lib/system/libsystem_c.dylib
+__DATA_CONST                1f8c073c8-1f8c07d58    [  2448   2448     0K     0K] r--/rw- SM=COW          /usr/lib/libc++.1.dylib
+__DATA_CONST                1f8c07d58-1f8c081a8    [  1104   1104     0K     0K] r--/rw- SM=COW          /usr/lib/libc++abi.dylib
+__DATA_CONST                1f8c081a8-1f8c0a528    [    9K     9K     0K     0K] r--/rw- SM=COW          /usr/lib/system/libsystem_kernel.dylib
+__DATA_CONST                1f8c0a528-1f8c0a560    [    56     56     0K     0K] r--/rw- SM=COW          /usr/lib/system/libsystem_pthread.dylib
+__DATA_CONST                1f8c0a560-1f8c0a580    [    32     32     0K     0K] r--/rw- SM=COW          /usr/lib/system/libsystem_platform.dylib
+__DATA_CONST                1f8c0a580-1f8c0ab08    [  1416   1416     0K     0K] r--/rw- SM=COW          /usr/lib/system/libsystem_info.dylib
+__DATA_CONST                1f8cc1a48-1f8cc43d0    [   10K    10K     0K     0K] r--/rw- SM=COW          /usr/lib/system/libsystem_darwin.dylib
+__DATA_CONST                1f8cdd900-1f8cddae8    [   488    488     0K     0K] r--/rw- SM=COW          /usr/lib/system/libsystem_notify.dylib
+__DATA_CONST                1f8d8af60-1f8d8b618    [  1720   1720     0K     0K] r--/rw- SM=COW          /usr/lib/system/libsystem_networkextension.dylib
+__DATA_CONST                1f8d8c9c8-1f8d8cfe8    [  1568   1568     0K     0K] r--/rw- SM=COW          /usr/lib/system/libsystem_asl.dylib
+__DATA_CONST                1f8dfaec8-1f8dfb068    [   416    416     0K     0K] r--/rw- SM=COW          /usr/lib/system/libsystem_symptoms.dylib
+__DATA_CONST                1f908b168-1f908bd58    [  3056   3056     0K     0K] r--/rw- SM=COW          /usr/lib/system/libsystem_containermanager.dylib
+__DATA_CONST                1f90f4ba8-1f90f4d80    [   472    472     0K     0K] r--/rw- SM=COW          /usr/lib/system/libsystem_configuration.dylib
+__DATA_CONST                1f90f4d80-1f90f4e40    [   192    192     0K     0K] r--/rw- SM=COW          /usr/lib/system/libsystem_sandbox.dylib
+__DATA_CONST                1f910bbb8-1f910bc08    [    80     80     0K     0K] r--/rw- SM=COW          /usr/lib/system/libquarantine.dylib
+__DATA_CONST                1f91a7670-1f91a7f78    [  2312   2312     0K     0K] r--/rw- SM=COW          /usr/lib/system/libsystem_coreservices.dylib
+__DATA_CONST                1f91c4aa8-1f91c51f0    [  1864   1864     0K     0K] r--/rw- SM=COW          /usr/lib/system/libmacho.dylib
+__DATA_CONST                1f91c5228-1f91c59c8    [  1952   1952     0K     0K] r--/rw- SM=COW          /usr/lib/system/libcommonCrypto.dylib
+__DATA_CONST                1f91c59c8-1f91c5ce8    [   800    800     0K     0K] r--/rw- SM=COW          /usr/lib/system/libunwind.dylib
+__DATA_CONST                1f91c5d20-1f91c6100    [   992    992     0K     0K] r--/rw- SM=COW          /usr/lib/system/libcopyfile.dylib
+__DATA_CONST                1f91c6100-1f91c6108    [     8      8     0K     0K] r--/rw- SM=COW          /usr/lib/system/libsystem_collections.dylib
+__DATA_CONST                1f91c6108-1f91c6198    [   144    144     0K     0K] r--/rw- SM=COW          /usr/lib/system/libsystem_secinit.dylib
+__DATA_CONST                1f91c6198-1f91c61a8    [    16     16     0K     0K] r--/rw- SM=COW          /usr/lib/system/libremovefile.dylib
+__DATA_CONST                1f91c61a8-1f91c61b8    [    16     16     0K     0K] r--/rw- SM=COW          /usr/lib/system/libkeymgr.dylib
+__DATA_CONST                1f91c61b8-1f91c6230    [   120    120     0K     0K] r--/rw- SM=COW          /usr/lib/system/libsystem_dnssd.dylib
+__DATA_CONST                1f91c6230-1f91c62d8    [   168    168     0K     0K] r--/rw- SM=COW          /usr/lib/system/libcache.dylib
+__DATA_CONST                1f91c62d8-1f91c62e8    [    16     16     0K     0K] r--/rw- SM=COW          /usr/lib/libSystem.B.dylib
+__TPRO_CONST                1fedac000-1fedac010    [    16     16     16     0K] r--/rw- SM=COW          /usr/lib/system/libdyld.dylib
+__TPRO_CONST                1fedac010-1fedcc0f0    [  128K    48K    48K     0K] r--/rw- SM=COW          /usr/lib/dyld
+__AUTH_CONST                20009c150-20009cfd8    [  3720   3720     0K     0K] r--/rw- SM=COW          /usr/lib/libobjc.A.dylib
+__DATA_CONST                20009cfd8-2000a4738    [   30K    30K     0K     0K] r--/rw- SM=COW          /usr/lib/dyld
+__AUTH_CONST                2000a4738-2000a4bc8    [  1168   1168     0K     0K] r--/rw- SM=COW          /usr/lib/system/libsystem_blocks.dylib
+__AUTH_CONST                2000a4bd0-2000a9b38    [   20K    20K     0K     0K] r--/rw- SM=COW          /usr/lib/system/libxpc.dylib
+__AUTH_CONST                2000a9b38-2000aac38    [    4K     4K     0K     0K] r--/rw- SM=COW          /usr/lib/system/libsystem_trace.dylib
+__AUTH_CONST                2000aac38-2000ac9b0    [    7K     7K     0K     0K] r--/rw- SM=COW          /usr/lib/system/libcorecrypto.dylib
+__AUTH_CONST                2000ac9b0-2000ad440    [  2704   2704     0K     0K] r--/rw- SM=COW          /usr/lib/system/libsystem_malloc.dylib
+__AUTH_CONST                2000ad440-2000c0c78    [   78K    46K     0K     0K] r--/rw- SM=COW          /usr/lib/system/libdispatch.dylib
+__AUTH_CONST                2000c0c78-2000c0df8    [   384    384     0K     0K] r--/rw- SM=COW          /usr/lib/system/libsystem_featureflags.dylib
+__AUTH_CONST                2000c0df8-2000c1778    [  2432   2432     0K     0K] r--/rw- SM=COW          /usr/lib/system/libsystem_c.dylib
+__AUTH_CONST                2000c1778-2000c6028    [   18K    18K     0K     0K] r--/rw- SM=COW          /usr/lib/libc++.1.dylib
+__AUTH_CONST                2000c6028-2000c97d8    [   14K    14K     0K     0K] r--/rw- SM=COW          /usr/lib/libc++abi.dylib
+__AUTH_CONST                2000c97d8-2000c98f8    [   288    288     0K     0K] r--/rw- SM=COW          /usr/lib/system/libsystem_kernel.dylib
+__AUTH_CONST                2000c98f8-2000c9b28    [   560    560     0K     0K] r--/rw- SM=COW          /usr/lib/system/libsystem_pthread.dylib
+__DATA_CONST                2000c9b28-2000ca2f8    [  2000   2000     0K     0K] r--/rw- SM=COW          /usr/lib/system/libdyld.dylib
+__AUTH_CONST                2000ca2f8-2000cce50    [   11K    11K     0K     0K] r--/rw- SM=COW          /usr/lib/system/libdyld.dylib
+__AUTH_CONST                2000cce50-2000cd070    [   544    544     0K     0K] r--/rw- SM=COW          /usr/lib/system/libsystem_platform.dylib
+__AUTH_CONST                2000cd070-2000ce798    [    6K     6K     0K     0K] r--/rw- SM=COW          /usr/lib/system/libsystem_info.dylib
+__AUTH_CONST                20079b788-20079bbd0    [  1096   1096     0K     0K] r--/rw- SM=COW          /usr/lib/system/libsystem_darwin.dylib
+__AUTH_CONST                2007b8dc8-2007b9280    [  1208   1208     0K     0K] r--/rw- SM=COW          /usr/lib/system/libsystem_notify.dylib
+__AUTH_CONST                200a4d180-200a4ddd0    [  3152   3152     0K     0K] r--/rw- SM=COW          /usr/lib/system/libsystem_networkextension.dylib
+__AUTH_CONST                200ab9cd0-200aba720    [  2640   2640     0K     0K] r--/rw- SM=COW          /usr/lib/system/libsystem_asl.dylib
+__AUTH_CONST                200c018b8-200c01b80    [   712    712     0K     0K] r--/rw- SM=COW          /usr/lib/system/libsystem_symptoms.dylib
+__AUTH_CONST                200e5ff60-200e618d0    [    6K     6K     0K     0K] r--/rw- SM=COW          /usr/lib/system/libsystem_containermanager.dylib
+__AUTH_CONST                200ff47e8-200ff4b10    [   808    808     0K     0K] r--/rw- SM=COW          /usr/lib/system/libsystem_configuration.dylib
+__AUTH_CONST                200ff4b10-200ff4da0    [   656    656     0K     0K] r--/rw- SM=COW          /usr/lib/system/libsystem_sandbox.dylib
+__AUTH_CONST                20105cf60-20105d088    [   296    296     0K     0K] r--/rw- SM=COW          /usr/lib/system/libquarantine.dylib
+__AUTH_CONST                201126008-201126330    [   808    808     0K     0K] r--/rw- SM=COW          /usr/lib/system/libsystem_coreservices.dylib
+__AUTH_CONST                2011a1058-2011a1080    [    40     40     0K     0K] r--/rw- SM=COW          /usr/lib/system/libsystem_m.dylib
+__AUTH_CONST                2011a1130-2011a11a0    [   112    112     0K     0K] r--/rw- SM=COW          /usr/lib/system/libmacho.dylib
+__AUTH_CONST                2011a12b8-2011a2140    [  3720   3720     0K     0K] r--/rw- SM=COW          /usr/lib/system/libcommonCrypto.dylib
+__AUTH_CONST                2011a2140-2011a2260    [   288    288     0K     0K] r--/rw- SM=COW          /usr/lib/system/libunwind.dylib
+__AUTH_CONST                2011a25c8-2011a2a38    [  1136   1136     0K     0K] r--/rw- SM=COW          /usr/lib/system/libcopyfile.dylib
+__AUTH_CONST                2011a2a38-2011a2aa0    [   104    104     0K     0K] r--/rw- SM=COW          /usr/lib/system/libcompiler_rt.dylib
+__AUTH_CONST                2011a2aa0-2011a2bf0    [   336    336     0K     0K] r--/rw- SM=COW          /usr/lib/system/libsystem_collections.dylib
+__AUTH_CONST                2011a2bf0-2011a2f08    [   792    792     0K     0K] r--/rw- SM=COW          /usr/lib/system/libsystem_secinit.dylib
+__AUTH_CONST                2011a2f08-2011a3098    [   400    400     0K     0K] r--/rw- SM=COW          /usr/lib/system/libremovefile.dylib
+__AUTH_CONST                2011a3098-2011a3118    [   128    128     0K     0K] r--/rw- SM=COW          /usr/lib/system/libkeymgr.dylib
+__AUTH_CONST                2011a3118-2011a3310    [   504    504     0K     0K] r--/rw- SM=COW          /usr/lib/system/libsystem_dnssd.dylib
+__AUTH_CONST                2011a3310-2011a33e8    [   216    216     0K     0K] r--/rw- SM=COW          /usr/lib/system/libcache.dylib
+__AUTH_CONST                2011a33e8-2011a36c8    [   736    736     0K     0K] r--/rw- SM=COW          /usr/lib/libSystem.B.dylib
+__OBJC_RO                   20bc0b238-20f96e9b8    [ 61.4M  25.4M     0K     0K] r--/r-- SM=COW          /usr/lib/libobjc.A.dylib
+__LINKEDIT                  20f970000-236230000    [616.8M  11.0M     0K     0K] r--/r-- SM=COW          dyld shared cache combined __LINKEDIT
+__TEXT                      2787d4000-2787dc000    [   32K    32K     0K     0K] r-x/r-x SM=COW          /usr/lib/libRosetta.dylib
+__TEXT                      279bff000-279c03000    [   16K    16K     0K     0K] r-x/r-x SM=COW          /usr/lib/system/libsystem_darwindirectory.dylib
+__TEXT                      279c03000-279c0b000    [   32K    32K     0K     0K] r-x/r-x SM=COW          /usr/lib/system/libsystem_eligibility.dylib
+__TEXT                      279c0b000-279c11000    [   24K    24K     0K     0K] r-x/r-x SM=COW          /usr/lib/system/libsystem_sanitizers.dylib
+__DATA_CONST                28c794f80-28c794fb8    [    56     56     0K     0K] r--/rw- SM=COW          /usr/lib/libRosetta.dylib
+__DATA_CONST                28c84bb60-28c84bcf0    [   400    400     0K     0K] r--/rw- SM=COW          /usr/lib/system/libsystem_darwindirectory.dylib
+__DATA_CONST                28c84bcf0-28c84c160    [  1136   1136     0K     0K] r--/rw- SM=COW          /usr/lib/system/libsystem_eligibility.dylib
+__DATA_CONST                28c84c160-28c84c220    [   192    192     0K     0K] r--/rw- SM=COW          /usr/lib/system/libsystem_sanitizers.dylib
+__AUTH_CONST                2966f30b0-2966f3418    [   872    872     0K     0K] r--/rw- SM=COW          /usr/lib/libRosetta.dylib
+__AUTH_CONST                296793c30-296793f78    [   840     0K     0K     0K] r--/rw- SM=COW          /usr/lib/system/libsystem_darwindirectory.dylib
+__AUTH_CONST                296793f78-296794138    [   448     0K     0K     0K] r--/rw- SM=COW          /usr/lib/system/libsystem_eligibility.dylib
+__AUTH_CONST                296794138-2967942b8    [   384     0K     0K     0K] r--/rw- SM=COW          /usr/lib/system/libsystem_sanitizers.dylib
+unused __TEXT               2bd380000-2bd384000    [   16K    16K    16K     0K] r--/r-- SM=COW          on dirty page  unused system shared lib __DATA
+
+==== Writable regions for process 24379
+REGION TYPE                    START - END         [ VSIZE  RSDNT  DIRTY   SWAP] PRT/MAX SHRMOD PURGE    REGION DETAIL
+__DATA                      100d88000-100d8c000    [   16K    16K     0K     0K] rw-/rw- SM=COW          /var/folders/5h/_dcj0w1n0lv96gp8rkwfnttc0000gn/T/tmp.dOM4AMWtxs/parent
+Kernel Alloc Once           100d90000-100d98000    [   32K    16K    16K     0K] rw-/rwx SM=PRV
+MALLOC metadata             100da4000-100da8000    [   16K    16K    16K     0K] rw-/rwx SM=SHM
+MALLOC metadata             100dac000-100db4000    [   32K    32K    32K     0K] rw-/rwx SM=SHM
+MALLOC metadata             100dbc000-100dc4000    [   32K    32K    32K     0K] rw-/rwx SM=SHM
+MALLOC metadata             100dcc000-100dd4000    [   32K    32K    32K     0K] rw-/rwx SM=SHM
+mapped file                 100ddc000-100de0000    [   16K    16K     0K     0K] rw-/rwx SM=ALI          /private/var/folders/5h/_dcj0w1n0lv96gp8rkwfnttc0000gn/T/tmp.dOM4AMWtxs/shared_file1.txt
+mapped file                 100de0000-100de4000    [   16K    16K     0K     0K] rw-/rwx SM=ALI          /private/var/folders/5h/_dcj0w1n0lv96gp8rkwfnttc0000gn/T/tmp.dOM4AMWtxs/shared_file2.txt
+MALLOC_TINY                 13c600000-13c700000    [ 1024K    32K    32K     0K] rw-/rwx SM=PRV          DefaultMallocZone_0x100da0000
+MALLOC_SMALL                13c800000-13d000000    [ 8192K    32K    32K     0K] rw-/rwx SM=PRV          DefaultMallocZone_0x100da0000
+Stack                       16e884000-16f080000    [ 8176K    48K    48K     0K] rw-/rwx SM=COW          thread 0
+__DATA                      1fca10000-1fca135c0    [   13K    13K    13K     0K] rw-/rw- SM=COW          /usr/lib/libobjc.A.dylib
+__DATA                      1fca135c0-1fca135d8    [    24     24     24     0K] rw-/rw- SM=COW          /usr/lib/system/libsystem_blocks.dylib
+__DATA                      1fca135d8-1fca14280    [  3240   3240   3240     0K] rw-/rw- SM=COW          /usr/lib/system/libxpc.dylib
+__DATA                      1fca14280-1fca14468    [   488    488    488     0K] rw-/rw- SM=COW          /usr/lib/system/libsystem_trace.dylib
+unused __DATA               1fca14468-1fca14470    [     8      8      8     0K] rw-/rw- SM=COW          on dirty page  unused system shared lib __DATA
+__DATA                      1fca14470-1fca1c3c0    [   32K    32K    32K     0K] rw-/rw- SM=COW          /usr/lib/system/libcorecrypto.dylib
+__DATA                      1fca1c3c0-1fca1e6f0    [    9K     9K     9K     0K] rw-/rw- SM=COW          /usr/lib/system/libsystem_malloc.dylib
+unused __DATA               1fca1e6f0-1fca1e700    [    16     16     16     0K] rw-/rw- SM=COW          on dirty page  unused system shared lib __DATA
+__DATA                      1fca1e700-1fca1f980    [    5K     5K     5K     0K] rw-/rw- SM=COW          /usr/lib/system/libdispatch.dylib
+__DATA                      1fca1f980-1fca1f9d0    [    80     80     80     0K] rw-/rw- SM=COW          /usr/lib/system/libsystem_featureflags.dylib
+__DATA                      1fca1f9d0-1fca21be0    [    9K     9K     9K     0K] rw-/rw- SM=COW          /usr/lib/system/libsystem_c.dylib
+unused __DATA               1fca21be0-1fca21c00    [    32     32     32     0K] rw-/rw- SM=COW          on dirty page  unused system shared lib __DATA
+__DATA                      1fca21c00-1fca276d8    [   23K    23K     9K     0K] rw-/rw- SM=COW          /usr/lib/libc++.1.dylib
+__DATA                      1fca276d8-1fca27950    [   632    632     0K     0K] rw-/rw- SM=COW          /usr/lib/system/libsystem_kernel.dylib
+__DATA                      1fca28000-1fca30000    [   32K    32K     0K     0K] rw-/rw- SM=COW          /usr/lib/system/libsystem_pthread.dylib
+__DATA                      1fca30000-1fca34000    [   16K    16K     0K     0K] rw-/rw- SM=COW          /usr/lib/system/libsystem_pthread.dylib
+__DATA                      1fca34000-1fca34050    [    80     80     80     0K] rw-/rw- SM=COW          /usr/lib/system/libsystem_pthread.dylib
+__DATA                      1fca34050-1fca35248    [    4K     4K     4K     0K] rw-/rw- SM=COW          /usr/lib/system/libdyld.dylib
+__DATA                      1fca35248-1fca35288    [    64     64     64     0K] rw-/rw- SM=COW          /usr/lib/system/libsystem_platform.dylib
+__DATA                      1fca35288-1fca35e50    [  3016   3016   3016     0K] rw-/rw- SM=COW          /usr/lib/system/libsystem_info.dylib
+unused __DATA               1fca35e50-1fca38000    [    8K     8K     8K     0K] rw-/rw- SM=COW          on dirty page  unused /System/Library/Frameworks/CoreServices.framework/Versions/A/Frameworks/LaunchServices.framework/Versions/A/LaunchServices
+__DATA                      1fcb0a710-1fcb0a720    [    16     16     0K     0K] rw-/rw- SM=COW          /usr/lib/system/libsystem_darwin.dylib
+__DATA                      1fcb14000-1fcb14090    [   144    144     0K     0K] rw-/rw- SM=COW          /usr/lib/system/libsystem_notify.dylib
+__DATA                      1fcb73608-1fcb73cf1    [  1769   1769     0K     0K] rw-/rw- SM=COW          /usr/lib/system/libsystem_networkextension.dylib
+__DATA                      1fcb743b8-1fcb744c8    [   272    272     0K     0K] rw-/rw- SM=COW          /usr/lib/system/libsystem_asl.dylib
+__DATA                      1fcbab360-1fcbab3a0    [    64     64     0K     0K] rw-/rw- SM=COW          /usr/lib/system/libsystem_symptoms.dylib
+__DATA                      1fcca7b88-1fcca80e8    [  1376   1376     0K     0K] rw-/rw- SM=COW          /usr/lib/system/libsystem_containermanager.dylib
+__DATA                      1fcce6ca0-1fcce6d61    [   193    193     0K     0K] rw-/rw- SM=COW          /usr/lib/system/libsystem_configuration.dylib
+__DATA                      1fcce6d68-1fcce6db0    [    72     72     0K     0K] rw-/rw- SM=COW          /usr/lib/system/libsystem_sandbox.dylib
+__DATA                      1fccfba78-1fccfba88    [    16     16     0K     0K] rw-/rw- SM=COW          /usr/lib/system/libquarantine.dylib
+__DATA                      1fcd01c68-1fcd01d30    [   200    200     0K     0K] rw-/rw- SM=COW          /usr/lib/system/libsystem_coreservices.dylib
+__DATA                      1fcd0a39c-1fcd0a3a0    [     4      4     0K     0K] rw-/rw- SM=COW          /usr/lib/system/libsystem_m.dylib
+__DATA                      1fcd0a4c0-1fcd0aec9    [  2569   2569     0K     0K] rw-/rw- SM=COW          /usr/lib/system/libunwind.dylib
+__DATA                      1fcd0bf38-1fcd0bf48    [    16     16     0K     0K] rw-/rw- SM=COW          /usr/lib/system/libcopyfile.dylib
+__DATA                      1fcd0bf48-1fcd0cf48    [    4K     4K     0K     0K] rw-/rw- SM=COW          /usr/lib/system/libcompiler_rt.dylib
+__DATA                      1fcd0cf48-1fcd0cf88    [    64     64     0K     0K] rw-/rw- SM=COW          /usr/lib/system/libsystem_secinit.dylib
+__DATA                      1fcd0cf88-1fcd0cfb8    [    48     48     0K     0K] rw-/rw- SM=COW          /usr/lib/system/libsystem_dnssd.dylib
+__DATA                      1fcd0cfb8-1fcd0cfc0    [     8      8     0K     0K] rw-/rw- SM=COW          /usr/lib/libSystem.B.dylib
+__OBJC_RW                   1fedd0000-1ff0270c0    [ 2396K  1612K    28K     0K] rw-/rw- SM=COW          /usr/lib/libobjc.A.dylib
+__DATA_DIRTY                1ff0270c0-1ff029ea8    [   11K    11K    11K     0K] rw-/rw- SM=COW          /usr/lib/libobjc.A.dylib
+unused __DATA               1ff029ea8-1ff029ec0    [    24     24     24     0K] rw-/rw- SM=COW          on dirty page  unused system shared lib __DATA
+__DATA_DIRTY                1ff029ec0-1ff02b9e0    [    7K     7K     7K     0K] rw-/rw- SM=COW          /usr/lib/dyld
+__DATA_DIRTY                1ff02b9e0-1ff02bbd8    [   504    504    504     0K] rw-/rw- SM=COW          /usr/lib/system/libsystem_blocks.dylib
+__DATA_DIRTY                1ff02bbd8-1ff02c700    [  2856   2856   2856     0K] rw-/rw- SM=COW          /usr/lib/system/libxpc.dylib
+__DATA_DIRTY                1ff02c700-1ff02cb70    [  1136   1136   1136     0K] rw-/rw- SM=COW          /usr/lib/system/libsystem_trace.dylib
+__DATA_DIRTY                1ff02cb70-1ff02cc48    [   216    216    216     0K] rw-/rw- SM=COW          /usr/lib/system/libcorecrypto.dylib
+__DATA_DIRTY                1ff02cc48-1ff02ce58    [   528    528    528     0K] rw-/rw- SM=COW          /usr/lib/system/libsystem_malloc.dylib
+unused __DATA               1ff02ce58-1ff02ce80    [    40     40     40     0K] rw-/rw- SM=COW          on dirty page  unused system shared lib __DATA
+__DATA_DIRTY                1ff02ce80-1ff0308b0    [   15K    15K    15K     0K] rw-/rw- SM=COW          /usr/lib/system/libdispatch.dylib
+__DATA_DIRTY                1ff0308b0-1ff033420    [   11K    11K    11K     0K] rw-/rw- SM=COW          /usr/lib/system/libsystem_c.dylib
+__DATA_DIRTY                1ff033420-1ff0346d0    [    5K     5K     5K     0K] rw-/rw- SM=COW          /usr/lib/libc++.1.dylib
+__DATA_DIRTY                1ff0346d0-1ff0346d8    [     8      8      8     0K] rw-/rw- SM=COW          /usr/lib/libc++abi.dylib
+__DATA_DIRTY                1ff0346d8-1ff034da4    [  1740   1740   1740     0K] rw-/rw- SM=COW          /usr/lib/system/libsystem_kernel.dylib
+unused __DATA               1ff034da4-1ff038000    [   13K    13K    13K     0K] rw-/rw- SM=COW          on dirty page  unused system shared lib __DATA
+__DATA_DIRTY                1ff038000-1ff03d838    [   22K    22K    22K     0K] rw-/rw- SM=COW          /usr/lib/system/libsystem_pthread.dylib
+__DATA_DIRTY                1ff03d838-1ff03d858    [    32     32     32     0K] rw-/rw- SM=COW          /usr/lib/system/libdyld.dylib
+__DATA_DIRTY                1ff03d858-1ff03d894    [    60     60     60     0K] rw-/rw- SM=COW          /usr/lib/system/libsystem_platform.dylib
+unused __DATA               1ff03d894-1ff03d898    [     4      4      4     0K] rw-/rw- SM=COW          on dirty page  unused system shared lib __DATA
+__DATA_DIRTY                1ff03d898-1ff03db58    [   704    704    704     0K] rw-/rw- SM=COW          /usr/lib/system/libsystem_info.dylib
+unused __DATA_DIRTY         1ff03db58-1ff040000    [    9K     9K     9K     0K] rw-/rw- SM=COW          on dirty page  unused /System/Library/Frameworks/CoreFoundation.framework/Versions/A/CoreFoundation
+unused __DATA_DIRTY         1ff050000-1ff050150    [   336    336    336     0K] rw-/rw- SM=COW          on dirty page  unused /System/Library/Frameworks/CoreAudio.framework/Versions/A/CoreAudio
+unused __DATA_DIRTY         1ff050150-1ff0515f8    [    5K     5K     5K     0K] rw-/rw- SM=COW          on dirty page  unused /System/Library/Frameworks/Security.framework/Versions/A/Security
+unused __DATA_DIRTY         1ff0515f8-1ff052ce8    [    6K     6K     6K     0K] rw-/rw- SM=COW          on dirty page  unused /usr/lib/libicucore.A.dylib
+__DATA_DIRTY                1ff052ce8-1ff052d18    [    48     48     48     0K] rw-/rw- SM=COW          /usr/lib/system/libsystem_darwin.dylib
+unused __DATA_DIRTY         1ff052d18-1ff05369c    [  2436   2436   2436     0K] rw-/rw- SM=COW          on dirty page  unused /System/Library/Frameworks/CoreServices.framework/Versions/A/Frameworks/CarbonCore.framework/Versions/A/CarbonCore
+unused __DATA               1ff05369c-1ff0536a0    [     4      4      4     0K] rw-/rw- SM=COW          on dirty page  unused system shared lib __DATA
+unused __DATA_DIRTY         1ff0536a0-1ff054000    [  2400   2400   2400     0K] rw-/rw- SM=COW          on dirty page  unused /System/Library/PrivateFrameworks/CoreServicesInternal.framework/Versions/A/CoreServicesInternal
+__DATA_DIRTY                1ff055090-1ff055098    [     8      8     0K     0K] rw-/rw- SM=COW          /usr/lib/system/libsystem_notify.dylib
+__DATA_DIRTY                1ff087e20-1ff087e59    [    57     57     0K     0K] rw-/rw- SM=COW          /usr/lib/system/libsystem_networkextension.dylib
+__DATA_DIRTY                1ff089780-1ff0898dc    [   348    348     0K     0K] rw-/rw- SM=COW          /usr/lib/system/libsystem_asl.dylib
+__DATA_DIRTY                1ff0949c0-1ff0949d0    [    16     0K     0K     0K] rw-/rw- SM=COW          /usr/lib/system/libsystem_symptoms.dylib
+unused __DATA_DIRTY         1ff4c4000-1ff4c4110    [   272    272    272     0K] rw-/rw- SM=COW          on dirty page  unused /System/Library/Frameworks/OpenGL.framework/Versions/A/Libraries/libGLProgrammability.dylib
+unused __DATA_DIRTY         1ff4c4110-1ff4c4118    [     8      8      8     0K] rw-/rw- SM=COW          on dirty page  unused /System/Library/Frameworks/OpenGL.framework/Versions/A/Libraries/libGL.dylib
+unused __DATA_DIRTY         1ff4c4118-1ff4c5618    [    5K     5K     5K     0K] rw-/rw- SM=COW          on dirty page  unused /System/Library/Frameworks/AVFAudio.framework/Versions/A/AVFAudio
+unused __DATA_DIRTY         1ff4c5618-1ff4c5768    [   336    336    336     0K] rw-/rw- SM=COW          on dirty page  unused /System/Library/Frameworks/AppleScriptKit.framework/Versions/A/AppleScriptKit
+unused __DATA_DIRTY         1ff4c5768-1ff4c5770    [     8      8      8     0K] rw-/rw- SM=COW          on dirty page  unused /System/Library/Frameworks/DriverKit.framework/Versions/A/DriverKit
+unused __DATA_DIRTY         1ff4c5770-1ff4c58f0    [   384    384    384     0K] rw-/rw- SM=COW          on dirty page  unused /System/Library/Frameworks/ExtensionFoundation.framework/Versions/A/ExtensionFoundation
+unused __DATA_DIRTY         1ff4c58f0-1ff4c58f8    [     8      8      8     0K] rw-/rw- SM=COW          on dirty page  unused /System/Library/Frameworks/FinderSync.framework/Versions/A/FinderSync
+unused __DATA_DIRTY         1ff4c58f8-1ff4c77d8    [    8K     8K     8K     0K] rw-/rw- SM=COW          on dirty page  unused /System/Library/Frameworks/MetalPerformanceShadersGraph.framework/Versions/A/MetalPerformanceShadersGraph
+unused __DATA_DIRTY         1ff4c77d8-1ff4c7cd8    [  1280   1280   1280     0K] rw-/rw- SM=COW          on dirty page  unused /System/Library/Frameworks/Translation.framework/Versions/A/Translation
+__AUTH                      1ff4c7cd8-1ff4c7d70    [   152    152    152     0K] rw-/rw- SM=COW          /usr/lib/libobjc.A.dylib
+unused __DATA               1ff4c7d70-1ff4c7d80    [    16     16     16     0K] rw-/rw- SM=COW          on dirty page  unused system shared lib __DATA
+__DATA                      1ff4c7d80-1ff4caaac    [   11K    11K    11K     0K] rw-/rw- SM=COW          /usr/lib/dyld
+unused __DATA               1ff4caaac-1ff4caab0    [     4      4      4     0K] rw-/rw- SM=COW          on dirty page  unused system shared lib __DATA
+__AUTH                      1ff4caab0-1ff4cac68    [   440    440    440     0K] rw-/rw- SM=COW          /usr/lib/system/libsystem_trace.dylib
+__AUTH                      1ff4cac68-1ff4cad20    [   184    184    184     0K] rw-/rw- SM=COW          /usr/lib/system/libcorecrypto.dylib
+unused __DATA               1ff4cad20-1ff4cc000    [    5K     5K     5K     0K] rw-/rw- SM=COW          on dirty page  unused system shared lib __DATA
+__AUTH                      1ff4cc000-1ff4d4000    [   32K    32K     0K     0K] rw-/rw- SM=COW          /usr/lib/system/libsystem_malloc.dylib
+__AUTH                      1ff4d4000-1ff4d4070    [   112    112     0K     0K] rw-/rw- SM=COW          /usr/lib/system/libdispatch.dylib
+__AUTH                      1ff4d4070-1ff4d4120    [   176    176     0K     0K] rw-/rw- SM=COW          /usr/lib/system/libsystem_c.dylib
+__AUTH                      1ff4d4120-1ff4d4150    [    48     48     0K     0K] rw-/rw- SM=COW          /usr/lib/libc++.1.dylib
+__AUTH                      1ff4d4150-1ff4d4178    [    40     40     0K     0K] rw-/rw- SM=COW          /usr/lib/libc++abi.dylib
+__DATA                      1ff4d4180-1ff4d44f0    [   880    880     0K     0K] rw-/rw- SM=COW          /usr/lib/libc++abi.dylib
+__AUTH                      1ff4d44f0-1ff4d44f8    [     8      8     0K     0K] rw-/rw- SM=COW          /usr/lib/system/libdyld.dylib
+__AUTH                      1ff4d44f8-1ff4d4830    [   824    824     0K     0K] rw-/rw- SM=COW          /usr/lib/system/libsystem_info.dylib
+__AUTH                      1ff565d58-1ff566080    [   808    808     0K     0K] rw-/rw- SM=COW          /usr/lib/system/libsystem_containermanager.dylib
+__AUTH                      1ff5a62e0-1ff5a6300    [    32     32     0K     0K] rw-/rw- SM=COW          /usr/lib/system/libcommonCrypto.dylib
+__AUTH                      1ff5a6300-1ff5a6308    [     8      8     0K     0K] rw-/rw- SM=COW          /usr/lib/libSystem.B.dylib
+__DATA                      2918cbee0-2918ccf48    [    4K     4K     0K     0K] rw-/rw- SM=COW          /usr/lib/libRosetta.dylib
+__DATA                      291a492c8-291a49308    [    64     0K     0K     0K] rw-/rw- SM=COW          /usr/lib/system/libsystem_darwindirectory.dylib
+__DATA                      291a49308-291a49318    [    16     0K     0K     0K] rw-/rw- SM=COW          /usr/lib/system/libsystem_eligibility.dylib
+__DATA                      291a49318-291a49858    [  1344     0K     0K     0K] rw-/rw- SM=COW          /usr/lib/system/libsystem_sanitizers.dylib
+__AUTH                      292ea86a8-292ea86d8    [    48     0K     0K     0K] rw-/rw- SM=COW          /usr/lib/system/libsystem_sanitizers.dylib
+page table in kernel           kernel-kernel       [  144K   144K   144K     0K] rw-/rw- SM=PRV          charged to process physical footprint
+
+==== Legend
+SM=sharing mode:
+	COW=copy_on_write PRV=private NUL=empty ALI=aliased
+	SHM=shared ZER=zero_filled S/A=shared_alias
+PURGE=purgeable mode:
+	V=volatile N=nonvolatile E=empty   otherwise is unpurgeable
+
+==== Summary for process 24379
+ReadOnly portion of Libraries: Total=622.5M resident=16.3M(3%) swapped_out_or_unallocated=606.2M(97%)
+Writable regions: Total=17.3M written=224K(1%) resident=384K(2%) swapped_out=0K(0%) unallocated=16.9M(98%)
+
+                                VIRTUAL RESIDENT    DIRTY  SWAPPED VOLATILE   NONVOL    EMPTY   REGION
+REGION TYPE                        SIZE     SIZE     SIZE     SIZE     SIZE     SIZE     SIZE    COUNT (non-coalesced)
+===========                     ======= ========    =====  ======= ========   ======    =====  =======
+Kernel Alloc Once                   32K      16K      16K       0K       0K       0K       0K        1
+MALLOC guard page                   96K       0K       0K       0K       0K       0K       0K        6
+MALLOC metadata                    144K     144K     144K       0K       0K       0K       0K        6
+MALLOC_SMALL                      8192K      32K      32K       0K       0K       0K       0K        1         see MALLOC ZONE table below
+MALLOC_TINY                       1024K      32K      32K       0K       0K       0K       0K        1         see MALLOC ZONE table below
+STACK GUARD                       56.0M       0K       0K       0K       0K       0K       0K        1
+Stack                             8176K      48K      48K       0K       0K       0K       0K        1
+__AUTH                              35K      35K      776       0K       0K       0K       0K       14
+__AUTH_CONST                       198K     164K       0K       0K       0K       0K       0K       43
+__DATA                             194K     193K      99K       0K       0K       0K       0K       41
+__DATA_CONST                       115K     115K       0K       0K       0K       0K       0K       43
+__DATA_DIRTY                        78K      78K      78K       0K       0K       0K       0K       21
+__LINKEDIT                       616.8M    11.0M       0K       0K       0K       0K       0K        2
+__OBJC_RO                         61.4M    25.4M       0K       0K       0K       0K       0K        1
+__OBJC_RW                         2396K    1612K      28K       0K       0K       0K       0K        1
+__TEXT                            5824K    5408K       0K       0K       0K       0K       0K       45
+__TPRO_CONST                       128K      48K      48K       0K       0K       0K       0K        2
+mapped file                         32K      32K       0K       0K       0K       0K       0K        2
+page table in kernel               144K     144K     144K       0K       0K       0K       0K        1
+shared memory                       32K      32K      32K       0K       0K       0K       0K        1
+unused but dirty shlib __DATA       82K      82K      82K       0K       0K       0K       0K       28
+===========                     ======= ========    =====  ======= ========   ======    =====  =======
+TOTAL                            760.5M    44.4M     784K       0K       0K       0K       0K      262
+
+                                 VIRTUAL   RESIDENT      DIRTY    SWAPPED ALLOCATION      BYTES DIRTY+SWAP          REGION
+MALLOC ZONE                         SIZE       SIZE       SIZE       SIZE      COUNT  ALLOCATED  FRAG SIZE  % FRAG   COUNT
+===========                      =======  =========  =========  =========  =========  =========  =========  ======  ======
+DefaultMallocZone_0x100da0000      9216K        64K        64K         0K        184        18K        46K     73%       2

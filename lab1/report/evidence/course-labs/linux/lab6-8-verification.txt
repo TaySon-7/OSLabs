@@ -1,0 +1,7 @@
+Laboratory works 6-8, variant 21
+PASS: topology 2 was checked with the chain controller -> 10 -> 20 -> 30.
+PASS: command set 3 checked timer start, repeated start, time, stop and stable stopped value.
+PASS: availability check 3 detected killed node 20 and descendant 30 after heartbeat timeout.
+PASS: parent node 10 remained available after SIGKILL of node 20.
+PASS: invalid commands, duplicate ids, unavailable parents, recursive removal, SIGTERM and EOF shutdown were checked.
+PASS: all known child PIDs disappeared; integration test found no surviving or zombie processes.

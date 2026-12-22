@@ -1,0 +1,8 @@
+1360  15:29:58.546514 execve("./program1", ["./program1"], 0xffffc4879098 /* 8 vars */) = 0 <0.000091>
+1360  15:29:58.548098 openat(AT_FDCWD</tmp/tmp.dOR2DoDoSB/lab5>, "/tmp/tmp.dOR2DoDoSB/lab5/lib1/lib1.dylib", O_RDONLY|O_CLOEXEC) = 3</tmp/tmp.dOR2DoDoSB/lab5/lib1/lib1.dylib> <0.000016>
+1360  15:29:58.548173 read(3</tmp/tmp.dOR2DoDoSB/lab5/lib1/lib1.dylib>, "\177ELF\2\1\1\0\0\0\0\0\0\0\0\0\3\0\267\0\1\0\0\0\0\0\0\0\0\0\0\0@\0\0\0\0\0\0\0\20\17\1\0\0\0\0\0\0\0\0\0@\08\0\7\0@\0\37\0\36\0\1\0\0\0\5\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\264\10\0\0\0\0\0\0\264\10\0\0\0\0\0\0\0\0\1\0\0\0\0\0\1\0\0\0\6\0\0\0000\376\0\0\0\0\0\0000\376\1\0\0\0\0\0000\376\1\0\0\0\0\0\350\1\0\0\0\0\0\0\360\1\0\0\0\0\0\0\0\0\1\0\0\0\0\0\2\0\0\0\6\0\0\0@\376\0\0\0\0\0\0@\376\1\0\0\0\0\0@\376\1\0\0\0\0\0\200\1\0\0\0\0\0\0\200\1\0\0\0\0\0\0\10\0\0\0\0\0\0\0\4\0\0\0\4\0\0\0\310\1\0\0\0\0\0\0\310\1\0\0\0\0\0\0"..., 832) = 832 <0.000015>
+1360  15:29:58.548242 newfstatat(3</tmp/tmp.dOR2DoDoSB/lab5/lib1/lib1.dylib>, "", {st_mode=S_IFREG|0755, st_size=71376, ...}, AT_EMPTY_PATH) = 0 <0.000015>
+1360  15:29:58.548399 mmap(0xffff98700000, 131104, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</tmp/tmp.dOR2DoDoSB/lab5/lib1/lib1.dylib>, 0) = 0xffff98700000 <0.000018>
+1360  15:29:58.548680 mmap(0xffff9871f000, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</tmp/tmp.dOR2DoDoSB/lab5/lib1/lib1.dylib>, 0xf000) = 0xffff9871f000 <0.000016>
+1360  15:29:58.548754 close(3</tmp/tmp.dOR2DoDoSB/lab5/lib1/lib1.dylib>) = 0 <0.000025>
+1360  15:29:58.551089 exit_group(0)     = ?

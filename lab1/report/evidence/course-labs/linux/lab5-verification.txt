@@ -1,0 +1,6 @@
+Laboratory work 5, variant 21: contracts 3 and 9
+PASS: program 1 used lib1 through link-time binding and produced both results.
+PASS: PrimeCount(1, 10) returned 4 before and after implementation switch.
+PASS: Sort returned 1 2 5 5 6 9 before and after implementation switch.
+PASS: command 0 unloaded lib1 and loaded lib2 by relative path.
+NOTE: dlsym is a user-space symbol lookup; openat/mmap/munmap expose loader work in the trace.

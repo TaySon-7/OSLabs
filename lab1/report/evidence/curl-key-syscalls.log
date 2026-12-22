@@ -1,0 +1,14 @@
+552   15:02:09.186354 execve("/usr/bin/curl", ["curl", "--fail", "--http1.1", "--silent", "--show-error", "--output", "/workspace/lab1/report/evidence/http-response.txt", "http://127.0.0.1:18080/index.html"], 0xffffd90b1680 /* 7 vars */) = 0 <0.001667>
+552   15:02:09.191210 brk(NULL)         = 0xaaaafd86c000 <0.000009>
+552   15:02:09.239075 openat(AT_FDCWD</workspace>, "/lib/aarch64-linux-gnu/libcurl.so.4", O_RDONLY|O_CLOEXEC) = 3</usr/lib/aarch64-linux-gnu/libcurl.so.4.8.0> <0.000172>
+552   15:02:09.248633 mmap(0xffff92090000, 796944, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/aarch64-linux-gnu/libcurl.so.4.8.0>, 0) = 0xffff92090000 <0.000568>
+552   15:02:09.252795 mprotect(0xffff92133000, 102400, PROT_NONE) = 0 <0.000907>
+552   15:02:09.339779 socket(AF_INET, SOCK_STREAM, IPPROTO_TCP) = 5<TCP:[34778]> <0.000066>
+552   15:02:09.344203 connect(5<TCP:[34778]>, {sa_family=AF_INET, sin_port=htons(18080), sin_addr=inet_addr("127.0.0.1")}, 16) = -1 EINPROGRESS (Operation now in progress) <0.000082>
+552   15:02:09.345065 ppoll([{fd=5<TCP:[127.0.0.1:38702->127.0.0.1:18080]>, events=POLLOUT}, {fd=3<UNIX-STREAM:[34776->34777]>, events=POLLIN}], 2, {tv_sec=0, tv_nsec=195000000}, NULL, 0) = 1 ([{fd=5, revents=POLLOUT}], left {tv_sec=0, tv_nsec=194998916}) <0.000029>
+552   15:02:09.347208 sendto(5<TCP:[127.0.0.1:38702->127.0.0.1:18080]>, "GET /index.html HTTP/1.1\r\nHost: 127.0.0.1:18080\r\nUser-Agent: curl/7.88.1\r\nAccept: */*\r\n\r\n", 89, MSG_NOSIGNAL, NULL, 0) = 89 <0.000038>
+552   15:02:09.348196 recvfrom(5<TCP:[127.0.0.1:38702->127.0.0.1:18080]>, "HTTP/1.0 200 OK\r\nServer: SimpleHTTP/0.6 Python/3.11.2\r\nDate: Tue, 22 Dec 2026 15:02:09 GMT\r\nContent-type: text/html\r\nContent-Length: 146\r\nLast-Modified: Tue, 22 Dec 2026 15:02:09 GMT\r\n\r\n<!doctype html>\n<html lang=\"en\"><head><meta charset=\"utf-8\"><title>Lab"..., 102400, 0, NULL, NULL) = 332 <0.000027>
+552   15:02:09.348315 openat(AT_FDCWD</workspace>, "/workspace/lab1/report/evidence/http-response.txt", O_WRONLY|O_CREAT|O_TRUNC, 0666) = 6</workspace/lab1/report/evidence/http-response.txt> <0.000216>
+552   15:02:09.349323 write(6</workspace/lab1/report/evidence/http-response.txt>, "<!doctype html>\n<html lang=\"en\"><head><meta charset=\"utf-8\"><title>Lab 1</title></head>\n<body><p>OSLabs syscall profile payload</p></body></html>\n", 146) = 146 <0.000056>
+552   15:02:09.349439 close(6</workspace/lab1/report/evidence/http-response.txt>) = 0 <0.000083>
+552   15:02:09.350861 exit_group(0)     = ?

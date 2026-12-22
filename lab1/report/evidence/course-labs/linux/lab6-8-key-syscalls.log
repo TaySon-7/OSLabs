@@ -1,0 +1,21 @@
+1401  15:29:58.823170 execve("/tmp/tmp.dOR2DoDoSB/lab6-7-8/controller", ["/tmp/tmp.dOR2DoDoSB/lab6-7-8/controller"], 0xffffe50431d8 /* 7 vars */ <unfinished ...>
+1401  15:29:58.833185 prctl(PR_SET_CHILD_SUBREAPER, 1) = 0 <0.000023>
+1401  15:29:58.841048 ppoll([{fd=8<anon_inode:[eventfd]>, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout) <0.000024>
+1401  15:29:58.843779 socket(AF_INET, SOCK_STREAM|SOCK_CLOEXEC, IPPROTO_TCP) = 9<TCP:[154781]> <0.000024>
+1401  15:29:58.844642 bind(9<TCP:[154781]>, {sa_family=AF_INET, sin_port=htons(0), sin_addr=inet_addr("127.0.0.1")}, 16) = 0 <0.000043>
+1404  15:29:58.852024 execve("/tmp/tmp.dOR2DoDoSB/lab6-7-8/calculation_node", ["/tmp/tmp.dOR2DoDoSB/lab6-7-8/calculation_node", "10", "tcp://127.0.0.1:39455", "0", "1", "1401"], 0xffffce590518 /* 7 vars */ <unfinished ...>
+1406  15:29:58.872090 socket(AF_INET, SOCK_STREAM|SOCK_CLOEXEC, IPPROTO_TCP) = 10<TCP:[150137]> <0.000032>
+1406  15:29:58.872792 connect(10<TCP:[150137]>, {sa_family=AF_INET, sin_port=htons(39455), sin_addr=inet_addr("127.0.0.1")}, 16 <unfinished ...>
+1404  15:29:58.877252 socket(AF_INET, SOCK_STREAM|SOCK_CLOEXEC, IPPROTO_TCP <unfinished ...>
+1406  15:29:58.877967 recvfrom(10<TCP:[127.0.0.1:33300->127.0.0.1:39455]>,  <unfinished ...>
+1404  15:29:58.878002 bind(11<TCP:[151880]>, {sa_family=AF_INET, sin_port=htons(0), sin_addr=inet_addr("127.0.0.1")}, 16 <unfinished ...>
+1406  15:29:58.879293 sendto(10<TCP:[127.0.0.1:33300->127.0.0.1:39455]>, "\377\0\0\0\0\0\0\0\3\177", 10, 0, NULL, 0 <unfinished ...>
+1407  15:29:58.886076 execve("/tmp/tmp.dOR2DoDoSB/lab6-7-8/calculation_node", ["/tmp/tmp.dOR2DoDoSB/lab6-7-8/calculation_node", "20", "tcp://127.0.0.1:45659", "0", "2", "1404"], 0xfffff7f33da0 /* 7 vars */ <unfinished ...>
+1409  15:29:58.907287 connect(10<TCP:[148228]>, {sa_family=AF_INET, sin_port=htons(45659), sin_addr=inet_addr("127.0.0.1")}, 16 <unfinished ...>
+1410  15:29:58.924549 execve("/tmp/tmp.dOR2DoDoSB/lab6-7-8/calculation_node", ["/tmp/tmp.dOR2DoDoSB/lab6-7-8/calculation_node", "30", "tcp://127.0.0.1:36767", "0", "3", "1407"], 0xfffff2a766a0 /* 7 vars */ <unfinished ...>
+1412  15:29:58.945762 connect(10<TCP:[153895]>, {sa_family=AF_INET, sin_port=htons(36767), sin_addr=inet_addr("127.0.0.1")}, 16 <unfinished ...>
+1400  15:29:59.407059 kill(1407, SIGKILL) = 0 <0.000052>
+1404  15:29:59.408250 <... wait4 resumed>[{WIFSIGNALED(s) && WTERMSIG(s) == SIGKILL}], WNOHANG, NULL) = 1407 <0.000071>
+1410  15:29:59.425503 exit_group(0)     = ?
+1401  15:29:59.425922 wait4(-1, [{WIFEXITED(s) && WEXITSTATUS(s) == 0}], WNOHANG, NULL) = 1410 <0.000036>
+1404  15:29:59.643024 wait4(-1, [{WIFEXITED(s) && WEXITSTATUS(s) == 0}], WNOHANG, NULL) = 1413 <0.000040>

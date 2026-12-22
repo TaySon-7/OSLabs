@@ -1,0 +1,460 @@
+552   15:02:09.186354 execve("/usr/bin/curl", ["curl", "--fail", "--http1.1", "--silent", "--show-error", "--output", "/workspace/lab1/report/evidence/http-response.txt", "http://127.0.0.1:18080/index.html"], 0xffffd90b1680 /* 7 vars */) = 0 <0.001667>
+552   15:02:09.191210 brk(NULL)         = 0xaaaafd86c000 <0.000009>
+552   15:02:09.199253 mmap(NULL, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0xffff9219c000 <0.001756>
+552   15:02:09.207335 faccessat(AT_FDCWD</workspace>, "/etc/ld.so.preload", R_OK) = -1 ENOENT (No such file or directory) <0.000399>
+552   15:02:09.224217 openat(AT_FDCWD</workspace>, "/etc/ld.so.cache", O_RDONLY|O_CLOEXEC) = 3</etc/ld.so.cache> <0.000154>
+552   15:02:09.236213 newfstatat(3</etc/ld.so.cache>, "", {st_mode=S_IFREG|0644, st_size=6399, ...}, AT_EMPTY_PATH) = 0 <0.000052>
+552   15:02:09.237938 mmap(NULL, 6399, PROT_READ, MAP_PRIVATE, 3</etc/ld.so.cache>, 0) = 0xffff9219a000 <0.000652>
+552   15:02:09.238833 close(3</etc/ld.so.cache>) = 0 <0.000089>
+552   15:02:09.239075 openat(AT_FDCWD</workspace>, "/lib/aarch64-linux-gnu/libcurl.so.4", O_RDONLY|O_CLOEXEC) = 3</usr/lib/aarch64-linux-gnu/libcurl.so.4.8.0> <0.000172>
+552   15:02:09.239974 read(3</usr/lib/aarch64-linux-gnu/libcurl.so.4.8.0>, "\177ELF\2\1\1\0\0\0\0\0\0\0\0\0\3\0\267\0\1\0\0\0\0\0\0\0\0\0\0\0@\0\0\0\0\0\0\0\10&\v\0\0\0\0\0\0\0\0\0@\08\0\7\0@\0\32\0\31\0\1\0\0\0\5\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0L!\n\0\0\0\0\0L!\n\0\0\0\0\0\0\0\1\0\0\0\0\0\1\0\0\0\6\0\0\0h\311\n\0\0\0\0\0h\311\v\0\0\0\0\0h\311\v\0\0\0\0\0p[\0\0\0\0\0\0\250_\0\0\0\0\0\0\0\0\1\0\0\0\0\0\2\0\0\0\6\0\0\0h\352\n\0\0\0\0\0h\352\v\0\0\0\0\0h\352\v\0\0\0\0\0\360\2\0\0\0\0\0\0\360\2\0\0\0\0\0\0\10\0\0\0\0\0\0\0\4\0\0\0\4\0\0\0\310\1\0\0\0\0\0\0\310\1\0\0\0\0\0\0"..., 832) = 832 <0.000050>
+552   15:02:09.240618 newfstatat(3</usr/lib/aarch64-linux-gnu/libcurl.so.4.8.0>, "", {st_mode=S_IFREG|0644, st_size=732296, ...}, AT_EMPTY_PATH) = 0 <0.000195>
+552   15:02:09.242489 mmap(NULL, 862480, PROT_NONE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0xffff92090000 <0.000630>
+552   15:02:09.248633 mmap(0xffff92090000, 796944, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/aarch64-linux-gnu/libcurl.so.4.8.0>, 0) = 0xffff92090000 <0.000568>
+552   15:02:09.250718 munmap(0xffff92153000, 63760) = 0 <0.000537>
+552   15:02:09.252795 mprotect(0xffff92133000, 102400, PROT_NONE) = 0 <0.000907>
+552   15:02:09.256822 mmap(0xffff9214c000, 28672, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/aarch64-linux-gnu/libcurl.so.4.8.0>, 0xac000) = 0xffff9214c000 <0.000475>
+552   15:02:09.260475 close(3</usr/lib/aarch64-linux-gnu/libcurl.so.4.8.0>) = 0 <0.000389>
+552   15:02:09.261689 openat(AT_FDCWD</workspace>, "/lib/aarch64-linux-gnu/libz.so.1", O_RDONLY|O_CLOEXEC) = 3</usr/lib/aarch64-linux-gnu/libz.so.1.2.13> <0.000431>
+552   15:02:09.262981 read(3</usr/lib/aarch64-linux-gnu/libz.so.1.2.13>, "\177ELF\2\1\1\0\0\0\0\0\0\0\0\0\3\0\267\0\1\0\0\0\0\0\0\0\0\0\0\0@\0\0\0\0\0\0\0\320\2\2\0\0\0\0\0\0\0\0\0@\08\0\7\0@\0\33\0\32\0\1\0\0\0\5\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\274\231\1\0\0\0\0\0\274\231\1\0\0\0\0\0\0\0\1\0\0\0\0\0\1\0\0\0\6\0\0\0P\374\1\0\0\0\0\0P\374\2\0\0\0\0\0P\374\2\0\0\0\0\0H\5\0\0\0\0\0\0P\5\0\0\0\0\0\0\0\0\1\0\0\0\0\0\2\0\0\0\6\0\0\0\260\375\1\0\0\0\0\0\260\375\2\0\0\0\0\0\260\375\2\0\0\0\0\0\0\2\0\0\0\0\0\0\0\2\0\0\0\0\0\0\10\0\0\0\0\0\0\0\4\0\0\0\4\0\0\0\310\1\0\0\0\0\0\0\310\1\0\0\0\0\0\0"..., 832) = 832 <0.000059>
+552   15:02:09.264042 newfstatat(3</usr/lib/aarch64-linux-gnu/libz.so.1.2.13>, "", {st_mode=S_IFREG|0644, st_size=133520, ...}, AT_EMPTY_PATH) = 0 <0.000373>
+552   15:02:09.265791 mmap(NULL, 262560, PROT_NONE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0xffff9204f000 <0.000173>
+552   15:02:09.267114 mmap(0xffff92050000, 197024, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/aarch64-linux-gnu/libz.so.1.2.13>, 0) = 0xffff92050000 <0.000446>
+552   15:02:09.269094 munmap(0xffff9204f000, 4096) = 0 <0.000184>
+552   15:02:09.271200 munmap(0xffff92081000, 57760) = 0 <0.000408>
+552   15:02:09.273134 mprotect(0xffff9206a000, 86016, PROT_NONE) = 0 <0.000230>
+552   15:02:09.273996 mmap(0xffff9207f000, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/aarch64-linux-gnu/libz.so.1.2.13>, 0x1f000) = 0xffff9207f000 <0.001550>
+552   15:02:09.277542 close(3</usr/lib/aarch64-linux-gnu/libz.so.1.2.13>) = 0 <0.000089>
+552   15:02:09.278573 openat(AT_FDCWD</workspace>, "/lib/aarch64-linux-gnu/libc.so.6", O_RDONLY|O_CLOEXEC) = 3</usr/lib/aarch64-linux-gnu/libc.so.6> <0.000090>
+552   15:02:09.279283 read(3</usr/lib/aarch64-linux-gnu/libc.so.6>, "\177ELF\2\1\1\3\0\0\0\0\0\0\0\0\3\0\267\0\1\0\0\0000y\2\0\0\0\0\0@\0\0\0\0\0\0\0\20#\31\0\0\0\0\0\0\0\0\0@\08\0\n\0@\0?\0>\0\6\0\0\0\4\0\0\0@\0\0\0\0\0\0\0@\0\0\0\0\0\0\0@\0\0\0\0\0\0\0000\2\0\0\0\0\0\0000\2\0\0\0\0\0\0\10\0\0\0\0\0\0\0\3\0\0\0\4\0\0\0\250\317\25\0\0\0\0\0\250\317\25\0\0\0\0\0\250\317\25\0\0\0\0\0\33\0\0\0\0\0\0\0\33\0\0\0\0\0\0\0\10\0\0\0\0\0\0\0\1\0\0\0\5\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0$\261\30\0\0\0\0\0$\261\30\0\0\0\0\0\0\0\1\0\0\0\0\0\1\0\0\0\6\0\0\0\300\315\30\0\0\0\0\0\300\315\31\0\0\0\0\0"..., 832) = 832 <0.000089>
+552   15:02:09.279645 newfstatat(3</usr/lib/aarch64-linux-gnu/libc.so.6>, "", {st_mode=S_IFREG|0755, st_size=1651408, ...}, AT_EMPTY_PATH) = 0 <0.000235>
+552   15:02:09.282234 mmap(NULL, 1826912, PROT_NONE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0xffff91e91000 <0.000117>
+552   15:02:09.283920 mmap(0xffff91ea0000, 1761376, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/aarch64-linux-gnu/libc.so.6>, 0) = 0xffff91ea0000 <0.000141>
+552   15:02:09.284557 munmap(0xffff91e91000, 61440) = 0 <0.000151>
+552   15:02:09.285198 munmap(0xffff9204f000, 96) = 0 <0.000060>
+552   15:02:09.285415 mprotect(0xffff9202c000, 65536, PROT_NONE) = 0 <0.000026>
+552   15:02:09.285533 mmap(0xffff9203c000, 24576, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/aarch64-linux-gnu/libc.so.6>, 0x18c000) = 0xffff9203c000 <0.000025>
+552   15:02:09.285633 mmap(0xffff92042000, 49248, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_ANONYMOUS, -1, 0) = 0xffff92042000 <0.000042>
+552   15:02:09.285878 close(3</usr/lib/aarch64-linux-gnu/libc.so.6>) = 0 <0.000045>
+552   15:02:09.286076 openat(AT_FDCWD</workspace>, "/lib/aarch64-linux-gnu/libnghttp2.so.14", O_RDONLY|O_CLOEXEC) = 3</usr/lib/aarch64-linux-gnu/libnghttp2.so.14.24.1> <0.000033>
+552   15:02:09.286208 read(3</usr/lib/aarch64-linux-gnu/libnghttp2.so.14.24.1>, "\177ELF\2\1\1\0\0\0\0\0\0\0\0\0\3\0\267\0\1\0\0\0\0\0\0\0\0\0\0\0@\0\0\0\0\0\0\0\370\2\3\0\0\0\0\0\0\0\0\0@\08\0\7\0@\0\32\0\31\0\1\0\0\0\5\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\300\231\2\0\0\0\0\0\300\231\2\0\0\0\0\0\0\0\1\0\0\0\0\0\1\0\0\0\6\0\0\0000\337\2\0\0\0\0\0000\337\3\0\0\0\0\0000\337\3\0\0\0\0\0\240\"\0\0\0\0\0\0\250\"\0\0\0\0\0\0\0\0\1\0\0\0\0\0\2\0\0\0\6\0\0\0\300\375\2\0\0\0\0\0\300\375\3\0\0\0\0\0\300\375\3\0\0\0\0\0\340\1\0\0\0\0\0\0\340\1\0\0\0\0\0\0\10\0\0\0\0\0\0\0\4\0\0\0\4\0\0\0\310\1\0\0\0\0\0\0\310\1\0\0\0\0\0\0"..., 832) = 832 <0.000053>
+552   15:02:09.286420 newfstatat(3</usr/lib/aarch64-linux-gnu/libnghttp2.so.14.24.1>, "", {st_mode=S_IFREG|0644, st_size=199032, ...}, AT_EMPTY_PATH) = 0 <0.000022>
+552   15:02:09.286549 mmap(NULL, 328152, PROT_NONE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0xffff91e4f000 <0.000034>
+552   15:02:09.286696 mmap(0xffff91e50000, 262616, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/aarch64-linux-gnu/libnghttp2.so.14.24.1>, 0) = 0xffff91e50000 <0.000046>
+552   15:02:09.286949 munmap(0xffff91e4f000, 4096) = 0 <0.000025>
+552   15:02:09.287206 munmap(0xffff91e91000, 57816) = 0 <0.000023>
+552   15:02:09.287316 mprotect(0xffff91e7a000, 77824, PROT_NONE) = 0 <0.000037>
+552   15:02:09.287439 mmap(0xffff91e8d000, 16384, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/aarch64-linux-gnu/libnghttp2.so.14.24.1>, 0x2d000) = 0xffff91e8d000 <0.000020>
+552   15:02:09.287560 close(3</usr/lib/aarch64-linux-gnu/libnghttp2.so.14.24.1>) = 0 <0.000022>
+552   15:02:09.287710 openat(AT_FDCWD</workspace>, "/lib/aarch64-linux-gnu/libidn2.so.0", O_RDONLY|O_CLOEXEC) = 3</usr/lib/aarch64-linux-gnu/libidn2.so.0.3.8> <0.000075>
+552   15:02:09.288034 read(3</usr/lib/aarch64-linux-gnu/libidn2.so.0.3.8>, "\177ELF\2\1\1\0\0\0\0\0\0\0\0\0\3\0\267\0\1\0\0\0\0\0\0\0\0\0\0\0@\0\0\0\0\0\0\0\210\1\3\0\0\0\0\0\0\0\0\0@\08\0\7\0@\0\32\0\31\0\1\0\0\0\5\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\320\334\2\0\0\0\0\0\320\334\2\0\0\0\0\0\0\0\1\0\0\0\0\0\1\0\0\0\6\0\0\0\0\373\2\0\0\0\0\0\0\373\3\0\0\0\0\0\0\373\3\0\0\0\0\0X\5\0\0\0\0\0\0h\5\0\0\0\0\0\0\0\0\1\0\0\0\0\0\2\0\0\0\6\0\0\0h\373\2\0\0\0\0\0h\373\3\0\0\0\0\0h\373\3\0\0\0\0\0000\2\0\0\0\0\0\0000\2\0\0\0\0\0\0\10\0\0\0\0\0\0\0\4\0\0\0\4\0\0\0\310\1\0\0\0\0\0\0\310\1\0\0\0\0\0\0"..., 832) = 832 <0.000043>
+552   15:02:09.288170 newfstatat(3</usr/lib/aarch64-linux-gnu/libidn2.so.0.3.8>, "", {st_mode=S_IFREG|0644, st_size=198664, ...}, AT_EMPTY_PATH) = 0 <0.000020>
+552   15:02:09.288284 mmap(NULL, 327784, PROT_NONE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0xffff91dff000 <0.000035>
+552   15:02:09.288421 mmap(0xffff91e00000, 262248, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/aarch64-linux-gnu/libidn2.so.0.3.8>, 0) = 0xffff91e00000 <0.000026>
+552   15:02:09.288520 munmap(0xffff91dff000, 4096) = 0 <0.000020>
+552   15:02:09.288622 munmap(0xffff91e41000, 57448) = 0 <0.000029>
+552   15:02:09.288992 mprotect(0xffff91e2e000, 69632, PROT_NONE) = 0 <0.000048>
+552   15:02:09.289201 mmap(0xffff91e3f000, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/aarch64-linux-gnu/libidn2.so.0.3.8>, 0x2f000) = 0xffff91e3f000 <0.000021>
+552   15:02:09.289284 close(3</usr/lib/aarch64-linux-gnu/libidn2.so.0.3.8>) = 0 <0.000015>
+552   15:02:09.289350 openat(AT_FDCWD</workspace>, "/lib/aarch64-linux-gnu/librtmp.so.1", O_RDONLY|O_CLOEXEC) = 3</usr/lib/aarch64-linux-gnu/librtmp.so.1> <0.000017>
+552   15:02:09.289420 read(3</usr/lib/aarch64-linux-gnu/librtmp.so.1>, "\177ELF\2\1\1\0\0\0\0\0\0\0\0\0\3\0\267\0\1\0\0\0\20U\0\0\0\0\0\0@\0\0\0\0\0\0\0\340\306\1\0\0\0\0\0\0\0\0\0@\08\0\7\0@\0\32\0\31\0\1\0\0\0\5\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\264\251\1\0\0\0\0\0\264\251\1\0\0\0\0\0\0\0\1\0\0\0\0\0\1\0\0\0\6\0\0\0\320\265\1\0\0\0\0\0\320\265\2\0\0\0\0\0\320\265\2\0\0\0\0\0\350\17\0\0\0\0\0\0\30\20\0\0\0\0\0\0\0\0\1\0\0\0\0\0\2\0\0\0\6\0\0\0X\275\1\0\0\0\0\0X\275\2\0\0\0\0\0X\275\2\0\0\0\0\0000\2\0\0\0\0\0\0000\2\0\0\0\0\0\0\10\0\0\0\0\0\0\0\4\0\0\0\4\0\0\0\310\1\0\0\0\0\0\0\310\1\0\0\0\0\0\0"..., 832) = 832 <0.000015>
+552   15:02:09.289486 newfstatat(3</usr/lib/aarch64-linux-gnu/librtmp.so.1>, "", {st_mode=S_IFREG|0644, st_size=118112, ...}, AT_EMPTY_PATH) = 0 <0.000015>
+552   15:02:09.289551 mmap(NULL, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0xffff92198000 <0.000016>
+552   15:02:09.289617 mmap(NULL, 247272, PROT_NONE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0xffff91dc3000 <0.000016>
+552   15:02:09.289681 mmap(0xffff91dd0000, 181736, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/aarch64-linux-gnu/librtmp.so.1>, 0) = 0xffff91dd0000 <0.000035>
+552   15:02:09.289771 munmap(0xffff91dc3000, 53248) = 0 <0.000021>
+552   15:02:09.289876 munmap(0xffff91dfd000, 9704) = 0 <0.000039>
+552   15:02:09.290104 mprotect(0xffff91deb000, 65536, PROT_NONE) = 0 <0.000027>
+552   15:02:09.290204 mmap(0xffff91dfb000, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/aarch64-linux-gnu/librtmp.so.1>, 0x1b000) = 0xffff91dfb000 <0.000017>
+552   15:02:09.290278 close(3</usr/lib/aarch64-linux-gnu/librtmp.so.1>) = 0 <0.000014>
+552   15:02:09.290340 openat(AT_FDCWD</workspace>, "/lib/aarch64-linux-gnu/libssh2.so.1", O_RDONLY|O_CLOEXEC) = 3</usr/lib/aarch64-linux-gnu/libssh2.so.1.0.1> <0.000018>
+552   15:02:09.290407 read(3</usr/lib/aarch64-linux-gnu/libssh2.so.1.0.1>, "\177ELF\2\1\1\0\0\0\0\0\0\0\0\0\3\0\267\0\1\0\0\0\0\0\0\0\0\0\0\0@\0\0\0\0\0\0\0\370\2\4\0\0\0\0\0\0\0\0\0@\08\0\7\0@\0\31\0\30\0\1\0\0\0\5\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\254\256\3\0\0\0\0\0\254\256\3\0\0\0\0\0\0\0\1\0\0\0\0\0\1\0\0\0\6\0\0\0X\355\3\0\0\0\0\0X\355\4\0\0\0\0\0X\355\4\0\0\0\0\0\200\24\0\0\0\0\0\0\220\24\0\0\0\0\0\0\0\0\1\0\0\0\0\0\2\0\0\0\6\0\0\0\220\367\3\0\0\0\0\0\220\367\4\0\0\0\0\0\220\367\4\0\0\0\0\0 \2\0\0\0\0\0\0 \2\0\0\0\0\0\0\10\0\0\0\0\0\0\0\4\0\0\0\4\0\0\0\310\1\0\0\0\0\0\0\310\1\0\0\0\0\0\0"..., 832) = 832 <0.000015>
+552   15:02:09.290493 newfstatat(3</usr/lib/aarch64-linux-gnu/libssh2.so.1.0.1>, "", {st_mode=S_IFREG|0644, st_size=264504, ...}, AT_EMPTY_PATH) = 0 <0.000020>
+552   15:02:09.290567 mmap(NULL, 393704, PROT_NONE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0xffff91d6f000 <0.000016>
+552   15:02:09.290632 mmap(0xffff91d70000, 328168, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/aarch64-linux-gnu/libssh2.so.1.0.1>, 0) = 0xffff91d70000 <0.000030>
+552   15:02:09.290790 munmap(0xffff91d6f000, 4096) = 0 <0.000078>
+552   15:02:09.291010 munmap(0xffff91dc1000, 57832) = 0 <0.000015>
+552   15:02:09.291075 mprotect(0xffff91dab000, 77824, PROT_NONE) = 0 <0.000020>
+552   15:02:09.291143 mmap(0xffff91dbe000, 12288, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/aarch64-linux-gnu/libssh2.so.1.0.1>, 0x3e000) = 0xffff91dbe000 <0.000016>
+552   15:02:09.291214 close(3</usr/lib/aarch64-linux-gnu/libssh2.so.1.0.1>) = 0 <0.000015>
+552   15:02:09.291285 openat(AT_FDCWD</workspace>, "/lib/aarch64-linux-gnu/libpsl.so.5", O_RDONLY|O_CLOEXEC) = 3</usr/lib/aarch64-linux-gnu/libpsl.so.5.3.4> <0.000022>
+552   15:02:09.291361 read(3</usr/lib/aarch64-linux-gnu/libpsl.so.5.3.4>, "\177ELF\2\1\1\0\0\0\0\0\0\0\0\0\3\0\267\0\1\0\0\0\0\0\0\0\0\0\0\0@\0\0\0\0\0\0\0\30\1\2\0\0\0\0\0\0\0\0\0@\08\0\7\0@\0\30\0\27\0\1\0\0\0\5\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0`\v\1\0\0\0\0\0`\v\1\0\0\0\0\0\0\0\1\0\0\0\0\0\1\0\0\0\6\0\0\0`\374\1\0\0\0\0\0`\374\2\0\0\0\0\0`\374\2\0\0\0\0\0\250\3\0\0\0\0\0\0\260\3\0\0\0\0\0\0\0\0\1\0\0\0\0\0\2\0\0\0\6\0\0\0p\374\1\0\0\0\0\0p\374\2\0\0\0\0\0p\374\2\0\0\0\0\0 \2\0\0\0\0\0\0 \2\0\0\0\0\0\0\10\0\0\0\0\0\0\0\4\0\0\0\4\0\0\0\310\1\0\0\0\0\0\0\310\1\0\0\0\0\0\0"..., 832) = 832 <0.000015>
+552   15:02:09.291426 newfstatat(3</usr/lib/aarch64-linux-gnu/libpsl.so.5.3.4>, "", {st_mode=S_IFREG|0644, st_size=132888, ...}, AT_EMPTY_PATH) = 0 <0.000014>
+552   15:02:09.291491 mmap(NULL, 262160, PROT_NONE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0xffff91d2f000 <0.000015>
+552   15:02:09.291550 mmap(0xffff91d30000, 196624, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/aarch64-linux-gnu/libpsl.so.5.3.4>, 0) = 0xffff91d30000 <0.000016>
+552   15:02:09.291612 munmap(0xffff91d2f000, 4096) = 0 <0.000014>
+552   15:02:09.291695 munmap(0xffff91d61000, 57360) = 0 <0.000027>
+552   15:02:09.291899 mprotect(0xffff91d41000, 122880, PROT_NONE) = 0 <0.000069>
+552   15:02:09.292121 mmap(0xffff91d5f000, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/aarch64-linux-gnu/libpsl.so.5.3.4>, 0x1f000) = 0xffff91d5f000 <0.000026>
+552   15:02:09.292211 close(3</usr/lib/aarch64-linux-gnu/libpsl.so.5.3.4>) = 0 <0.000014>
+552   15:02:09.292276 openat(AT_FDCWD</workspace>, "/lib/aarch64-linux-gnu/libssl.so.3", O_RDONLY|O_CLOEXEC) = 3</usr/lib/aarch64-linux-gnu/libssl.so.3> <0.000016>
+552   15:02:09.292343 read(3</usr/lib/aarch64-linux-gnu/libssl.so.3>, "\177ELF\2\1\1\0\0\0\0\0\0\0\0\0\3\0\267\0\1\0\0\0\0\0\0\0\0\0\0\0@\0\0\0\0\0\0\0(9\v\0\0\0\0\0\0\0\0\0@\08\0\7\0@\0\32\0\31\0\1\0\0\0\5\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0L\270\t\0\0\0\0\0L\270\t\0\0\0\0\0\0\0\1\0\0\0\0\0\1\0\0\0\6\0\0\0\250f\n\0\0\0\0\0\250f\n\0\0\0\0\0\250f\n\0\0\0\0\0P\321\0\0\0\0\0\0\220\321\0\0\0\0\0\0\0\0\1\0\0\0\0\0\2\0\0\0\6\0\0\0000\347\n\0\0\0\0\0000\347\n\0\0\0\0\0000\347\n\0\0\0\0\0000\2\0\0\0\0\0\0000\2\0\0\0\0\0\0\10\0\0\0\0\0\0\0\4\0\0\0\4\0\0\0\310\1\0\0\0\0\0\0\310\1\0\0\0\0\0\0"..., 832) = 832 <0.000015>
+552   15:02:09.292407 newfstatat(3</usr/lib/aarch64-linux-gnu/libssl.so.3>, "", {st_mode=S_IFREG|0644, st_size=737192, ...}, AT_EMPTY_PATH) = 0 <0.000014>
+552   15:02:09.292470 mmap(NULL, 800824, PROT_NONE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0xffff91c6c000 <0.000015>
+552   15:02:09.292554 mmap(0xffff91c70000, 735288, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/aarch64-linux-gnu/libssl.so.3>, 0) = 0xffff91c70000 <0.000017>
+552   15:02:09.292619 munmap(0xffff91c6c000, 16384) = 0 <0.000014>
+552   15:02:09.292713 munmap(0xffff91d24000, 47160) = 0 <0.000079>
+552   15:02:09.292952 mprotect(0xffff91d0c000, 40960, PROT_NONE) = 0 <0.000021>
+552   15:02:09.293059 mmap(0xffff91d16000, 57344, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/aarch64-linux-gnu/libssl.so.3>, 0xa6000) = 0xffff91d16000 <0.000017>
+552   15:02:09.293133 close(3</usr/lib/aarch64-linux-gnu/libssl.so.3>) = 0 <0.000014>
+552   15:02:09.293196 openat(AT_FDCWD</workspace>, "/lib/aarch64-linux-gnu/libcrypto.so.3", O_RDONLY|O_CLOEXEC) = 3</usr/lib/aarch64-linux-gnu/libcrypto.so.3> <0.000016>
+552   15:02:09.293262 read(3</usr/lib/aarch64-linux-gnu/libcrypto.so.3>, "\177ELF\2\1\1\0\0\0\0\0\0\0\0\0\3\0\267\0\1\0\0\0\0\0\0\0\0\0\0\0@\0\0\0\0\0\0\0(\"E\0\0\0\0\0\0\0\0\0@\08\0\7\0@\0\32\0\31\0\1\0\0\0\5\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0x\301>\0\0\0\0\0x\301>\0\0\0\0\0\0\0\1\0\0\0\0\0\1\0\0\0\6\0\0\0\0P?\0\0\0\0\0\0P?\0\0\0\0\0\0P?\0\0\0\0\0\370\320\5\0\0\0\0\0\250\2\6\0\0\0\0\0\0\0\1\0\0\0\0\0\2\0\0\0\6\0\0\0p\222D\0\0\0\0\0p\222D\0\0\0\0\0p\222D\0\0\0\0\0 \2\0\0\0\0\0\0 \2\0\0\0\0\0\0\10\0\0\0\0\0\0\0\4\0\0\0\4\0\0\0\310\1\0\0\0\0\0\0\310\1\0\0\0\0\0\0"..., 832) = 832 <0.000014>
+552   15:02:09.293324 newfstatat(3</usr/lib/aarch64-linux-gnu/libcrypto.so.3>, "", {st_mode=S_IFREG|0644, st_size=4532392, ...}, AT_EMPTY_PATH) = 0 <0.000014>
+552   15:02:09.293390 mmap(NULL, 4608680, PROT_NONE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0xffff91800000 <0.000016>
+552   15:02:09.293452 mmap(0xffff91800000, 4543144, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/aarch64-linux-gnu/libcrypto.so.3>, 0) = 0xffff91800000 <0.000019>
+552   15:02:09.293520 munmap(0xffff91c56000, 62120) = 0 <0.000014>
+552   15:02:09.293578 mprotect(0xffff91bed000, 32768, PROT_NONE) = 0 <0.000020>
+552   15:02:09.293644 mmap(0xffff91bf5000, 385024, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/aarch64-linux-gnu/libcrypto.so.3>, 0x3f5000) = 0xffff91bf5000 <0.000042>
+552   15:02:09.293886 mmap(0xffff91c53000, 8872, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_ANONYMOUS, -1, 0) = 0xffff91c53000 <0.000052>
+552   15:02:09.294048 close(3</usr/lib/aarch64-linux-gnu/libcrypto.so.3>) = 0 <0.000015>
+552   15:02:09.294117 openat(AT_FDCWD</workspace>, "/lib/aarch64-linux-gnu/libgssapi_krb5.so.2", O_RDONLY|O_CLOEXEC) = 3</usr/lib/aarch64-linux-gnu/libgssapi_krb5.so.2.2> <0.000017>
+552   15:02:09.294186 read(3</usr/lib/aarch64-linux-gnu/libgssapi_krb5.so.2.2>, "\177ELF\2\1\1\0\0\0\0\0\0\0\0\0\3\0\267\0\1\0\0\0\0\0\0\0\0\0\0\0@\0\0\0\0\0\0\0x\25\5\0\0\0\0\0\0\0\0\0@\08\0\7\0@\0\33\0\32\0\1\0\0\0\5\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\276\4\0\0\0\0\0\0\276\4\0\0\0\0\0\0\0\1\0\0\0\0\0\1\0\0\0\6\0\0\0\10\354\4\0\0\0\0\0\10\354\5\0\0\0\0\0\10\354\5\0\0\0\0\08(\0\0\0\0\0\0\20*\0\0\0\0\0\0\0\0\1\0\0\0\0\0\2\0\0\0\6\0\0\0\250\371\4\0\0\0\0\0\250\371\5\0\0\0\0\0\250\371\5\0\0\0\0\0@\2\0\0\0\0\0\0@\2\0\0\0\0\0\0\10\0\0\0\0\0\0\0\4\0\0\0\4\0\0\0\310\1\0\0\0\0\0\0\310\1\0\0\0\0\0\0"..., 832) = 832 <0.000014>
+552   15:02:09.294249 newfstatat(3</usr/lib/aarch64-linux-gnu/libgssapi_krb5.so.2.2>, "", {st_mode=S_IFREG|0644, st_size=334904, ...}, AT_EMPTY_PATH) = 0 <0.000014>
+552   15:02:09.294313 mmap(NULL, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0xffff92196000 <0.000018>
+552   15:02:09.294379 mmap(NULL, 464408, PROT_NONE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0xffff9178e000 <0.000015>
+552   15:02:09.294439 mmap(0xffff91790000, 398872, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/aarch64-linux-gnu/libgssapi_krb5.so.2.2>, 0) = 0xffff91790000 <0.000016>
+552   15:02:09.294501 munmap(0xffff9178e000, 8192) = 0 <0.000014>
+552   15:02:09.294564 munmap(0xffff917f2000, 54808) = 0 <0.000020>
+552   15:02:09.294636 mprotect(0xffff917dc000, 73728, PROT_NONE) = 0 <0.000034>
+552   15:02:09.294783 mmap(0xffff917ee000, 16384, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/aarch64-linux-gnu/libgssapi_krb5.so.2.2>, 0x4e000) = 0xffff917ee000 <0.000025>
+552   15:02:09.294957 close(3</usr/lib/aarch64-linux-gnu/libgssapi_krb5.so.2.2>) = 0 <0.000017>
+552   15:02:09.295038 openat(AT_FDCWD</workspace>, "/lib/aarch64-linux-gnu/libldap-2.5.so.0", O_RDONLY|O_CLOEXEC) = 3</usr/lib/aarch64-linux-gnu/libldap-2.5.so.0.1.8> <0.000017>
+552   15:02:09.295107 read(3</usr/lib/aarch64-linux-gnu/libldap-2.5.so.0.1.8>, "\177ELF\2\1\1\0\0\0\0\0\0\0\0\0\3\0\267\0\1\0\0\0\0\0\0\0\0\0\0\0@\0\0\0\0\0\0\0\360\6\6\0\0\0\0\0\0\0\0\0@\08\0\7\0@\0\32\0\31\0\1\0\0\0\5\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\340\226\5\0\0\0\0\0\340\226\5\0\0\0\0\0\0\0\1\0\0\0\0\0\1\0\0\0\6\0\0\0\350\342\5\0\0\0\0\0\350\342\6\0\0\0\0\0\350\342\6\0\0\0\0\0\330\"\0\0\0\0\0\0\210G\0\0\0\0\0\0\0\0\1\0\0\0\0\0\2\0\0\0\6\0\0\0h\353\5\0\0\0\0\0h\353\6\0\0\0\0\0h\353\6\0\0\0\0\0P\2\0\0\0\0\0\0P\2\0\0\0\0\0\0\10\0\0\0\0\0\0\0\4\0\0\0\4\0\0\0\310\1\0\0\0\0\0\0\310\1\0\0\0\0\0\0"..., 832) = 832 <0.000015>
+552   15:02:09.295177 newfstatat(3</usr/lib/aarch64-linux-gnu/libldap-2.5.so.0.1.8>, "", {st_mode=S_IFREG|0644, st_size=396656, ...}, AT_EMPTY_PATH) = 0 <0.000060>
+552   15:02:09.295437 mmap(NULL, 535152, PROT_NONE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0xffff9170d000 <0.000023>
+552   15:02:09.295513 mmap(0xffff91710000, 469616, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/aarch64-linux-gnu/libldap-2.5.so.0.1.8>, 0) = 0xffff91710000 <0.000020>
+552   15:02:09.295584 munmap(0xffff9170d000, 12288) = 0 <0.000015>
+552   15:02:09.295669 munmap(0xffff91783000, 51824) = 0 <0.000054>
+552   15:02:09.295849 mprotect(0xffff9176a000, 81920, PROT_NONE) = 0 <0.000048>
+552   15:02:09.296036 mmap(0xffff9177e000, 12288, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/aarch64-linux-gnu/libldap-2.5.so.0.1.8>, 0x5e000) = 0xffff9177e000 <0.000019>
+552   15:02:09.296118 mmap(0xffff91781000, 6768, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_ANONYMOUS, -1, 0) = 0xffff91781000 <0.000016>
+552   15:02:09.296186 close(3</usr/lib/aarch64-linux-gnu/libldap-2.5.so.0.1.8>) = 0 <0.000014>
+552   15:02:09.296253 openat(AT_FDCWD</workspace>, "/lib/aarch64-linux-gnu/liblber-2.5.so.0", O_RDONLY|O_CLOEXEC) = 3</usr/lib/aarch64-linux-gnu/liblber-2.5.so.0.1.8> <0.000020>
+552   15:02:09.296326 read(3</usr/lib/aarch64-linux-gnu/liblber-2.5.so.0.1.8>, "\177ELF\2\1\1\0\0\0\0\0\0\0\0\0\3\0\267\0\1\0\0\0\0\0\0\0\0\0\0\0@\0\0\0\0\0\0\0P\2\1\0\0\0\0\0\0\0\0\0@\08\0\7\0@\0\32\0\31\0\1\0\0\0\5\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\360\344\0\0\0\0\0\0\360\344\0\0\0\0\0\0\0\0\1\0\0\0\0\0\1\0\0\0\6\0\0\0(\372\0\0\0\0\0\0(\372\1\0\0\0\0\0(\372\1\0\0\0\0\0\250\6\0\0\0\0\0\0\10\7\0\0\0\0\0\0\0\0\1\0\0\0\0\0\2\0\0\0\6\0\0\08\372\0\0\0\0\0\08\372\1\0\0\0\0\08\372\1\0\0\0\0\0 \2\0\0\0\0\0\0 \2\0\0\0\0\0\0\10\0\0\0\0\0\0\0\4\0\0\0\4\0\0\0\310\1\0\0\0\0\0\0\310\1\0\0\0\0\0\0"..., 832) = 832 <0.000014>
+552   15:02:09.296391 newfstatat(3</usr/lib/aarch64-linux-gnu/liblber-2.5.so.0.1.8>, "", {st_mode=S_IFREG|0644, st_size=67792, ...}, AT_EMPTY_PATH) = 0 <0.000014>
+552   15:02:09.296457 mmap(NULL, 196912, PROT_NONE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0xffff916df000 <0.000016>
+552   15:02:09.296521 mmap(0xffff916e0000, 131376, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/aarch64-linux-gnu/liblber-2.5.so.0.1.8>, 0) = 0xffff916e0000 <0.000017>
+552   15:02:09.296594 munmap(0xffff916df000, 4096) = 0 <0.000015>
+552   15:02:09.296659 munmap(0xffff91701000, 57648) = 0 <0.000073>
+552   15:02:09.296816 mprotect(0xffff916ef000, 65536, PROT_NONE) = 0 <0.000065>
+552   15:02:09.296997 mmap(0xffff916ff000, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/aarch64-linux-gnu/liblber-2.5.so.0.1.8>, 0xf000) = 0xffff916ff000 <0.000018>
+552   15:02:09.297083 close(3</usr/lib/aarch64-linux-gnu/liblber-2.5.so.0.1.8>) = 0 <0.000015>
+552   15:02:09.297152 openat(AT_FDCWD</workspace>, "/lib/aarch64-linux-gnu/libzstd.so.1", O_RDONLY|O_CLOEXEC) = 3</usr/lib/aarch64-linux-gnu/libzstd.so.1.5.4> <0.000019>
+552   15:02:09.297247 read(3</usr/lib/aarch64-linux-gnu/libzstd.so.1.5.4>, "\177ELF\2\1\1\0\0\0\0\0\0\0\0\0\3\0\267\0\1\0\0\0\0\0\0\0\0\0\0\0@\0\0\0\0\0\0\0\210\1\n\0\0\0\0\0\0\0\0\0@\08\0\7\0@\0\31\0\30\0\1\0\0\0\5\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\260\314\t\0\0\0\0\0\260\314\t\0\0\0\0\0\0\0\1\0\0\0\0\0\1\0\0\0\6\0\0\0\320\367\t\0\0\0\0\0\320\367\n\0\0\0\0\0\320\367\n\0\0\0\0\0\230\10\0\0\0\0\0\0\320\10\0\0\0\0\0\0\0\0\1\0\0\0\0\0\2\0\0\0\6\0\0\0\360\371\t\0\0\0\0\0\360\371\n\0\0\0\0\0\360\371\n\0\0\0\0\0\0\2\0\0\0\0\0\0\0\2\0\0\0\0\0\0\10\0\0\0\0\0\0\0\4\0\0\0\4\0\0\0\310\1\0\0\0\0\0\0\310\1\0\0\0\0\0\0"..., 832) = 832 <0.000017>
+552   15:02:09.297315 newfstatat(3</usr/lib/aarch64-linux-gnu/libzstd.so.1.5.4>, "", {st_mode=S_IFREG|0644, st_size=657352, ...}, AT_EMPTY_PATH) = 0 <0.000014>
+552   15:02:09.297379 mmap(NULL, 786592, PROT_NONE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0xffff9161f000 <0.000015>
+552   15:02:09.297440 mmap(0xffff91620000, 721056, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/aarch64-linux-gnu/libzstd.so.1.5.4>, 0) = 0xffff91620000 <0.000016>
+552   15:02:09.297502 munmap(0xffff9161f000, 4096) = 0 <0.000014>
+552   15:02:09.297562 munmap(0xffff916d1000, 57504) = 0 <0.000017>
+552   15:02:09.297624 mprotect(0xffff916bd000, 73728, PROT_NONE) = 0 <0.000015>
+552   15:02:09.297690 mmap(0xffff916cf000, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/aarch64-linux-gnu/libzstd.so.1.5.4>, 0x9f000) = 0xffff916cf000 <0.000015>
+552   15:02:09.297763 close(3</usr/lib/aarch64-linux-gnu/libzstd.so.1.5.4>) = 0 <0.000014>
+552   15:02:09.297825 openat(AT_FDCWD</workspace>, "/lib/aarch64-linux-gnu/libbrotlidec.so.1", O_RDONLY|O_CLOEXEC) = 3</usr/lib/aarch64-linux-gnu/libbrotlidec.so.1.0.9> <0.000065>
+552   15:02:09.298104 read(3</usr/lib/aarch64-linux-gnu/libbrotlidec.so.1.0.9>, "\177ELF\2\1\1\0\0\0\0\0\0\0\0\0\3\0\267\0\1\0\0\0\0\0\0\0\0\0\0\0@\0\0\0\0\0\0\0\350\1\1\0\0\0\0\0\0\0\0\0@\08\0\7\0@\0\32\0\31\0\1\0\0\0\5\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\324\222\0\0\0\0\0\0\324\222\0\0\0\0\0\0\0\0\1\0\0\0\0\0\1\0\0\0\6\0\0\0\210\375\0\0\0\0\0\0\210\375\1\0\0\0\0\0\210\375\1\0\0\0\0\0\350\2\0\0\0\0\0\0\360\2\0\0\0\0\0\0\0\0\1\0\0\0\0\0\2\0\0\0\6\0\0\0\230\375\0\0\0\0\0\0\230\375\1\0\0\0\0\0\230\375\1\0\0\0\0\0\0\2\0\0\0\0\0\0\0\2\0\0\0\0\0\0\10\0\0\0\0\0\0\0\4\0\0\0\4\0\0\0\310\1\0\0\0\0\0\0\310\1\0\0\0\0\0\0"..., 832) = 832 <0.000081>
+552   15:02:09.298394 newfstatat(3</usr/lib/aarch64-linux-gnu/libbrotlidec.so.1.0.9>, "", {st_mode=S_IFREG|0644, st_size=67688, ...}, AT_EMPTY_PATH) = 0 <0.000049>
+552   15:02:09.298685 mmap(NULL, 196728, PROT_NONE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0xffff915ef000 <0.000142>
+552   15:02:09.299043 mmap(0xffff915f0000, 131192, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/aarch64-linux-gnu/libbrotlidec.so.1.0.9>, 0) = 0xffff915f0000 <0.000021>
+552   15:02:09.299117 munmap(0xffff915ef000, 4096) = 0 <0.000014>
+552   15:02:09.299186 munmap(0xffff91611000, 57464) = 0 <0.000015>
+552   15:02:09.299249 mprotect(0xffff915fa000, 86016, PROT_NONE) = 0 <0.000018>
+552   15:02:09.299322 mmap(0xffff9160f000, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/aarch64-linux-gnu/libbrotlidec.so.1.0.9>, 0xf000) = 0xffff9160f000 <0.000016>
+552   15:02:09.299397 close(3</usr/lib/aarch64-linux-gnu/libbrotlidec.so.1.0.9>) = 0 <0.000020>
+552   15:02:09.299479 openat(AT_FDCWD</workspace>, "/lib/aarch64-linux-gnu/libunistring.so.2", O_RDONLY|O_CLOEXEC) = 3</usr/lib/aarch64-linux-gnu/libunistring.so.2.2.0> <0.000018>
+552   15:02:09.299551 read(3</usr/lib/aarch64-linux-gnu/libunistring.so.2.2.0>, "\177ELF\2\1\1\0\0\0\0\0\0\0\0\0\3\0\267\0\1\0\0\0\0\0\0\0\0\0\0\0@\0\0\0\0\0\0\0x\1\33\0\0\0\0\0\0\0\0\0@\08\0\7\0@\0\31\0\30\0\1\0\0\0\5\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\310\212\32\0\0\0\0\0\310\212\32\0\0\0\0\0\0\0\1\0\0\0\0\0\1\0\0\0\6\0\0\0p\307\32\0\0\0\0\0p\307\33\0\0\0\0\0p\307\33\0\0\0\0\0\3508\0\0\0\0\0\08A\0\0\0\0\0\0\0\0\1\0\0\0\0\0\2\0\0\0\6\0\0\0\310\360\32\0\0\0\0\0\310\360\33\0\0\0\0\0\310\360\33\0\0\0\0\0\0\2\0\0\0\0\0\0\0\2\0\0\0\0\0\0\10\0\0\0\0\0\0\0\4\0\0\0\4\0\0\0\310\1\0\0\0\0\0\0\310\1\0\0\0\0\0\0"..., 832) = 832 <0.000015>
+552   15:02:09.299634 newfstatat(3</usr/lib/aarch64-linux-gnu/libunistring.so.2.2.0>, "", {st_mode=S_IFREG|0644, st_size=1771448, ...}, AT_EMPTY_PATH) = 0 <0.000022>
+552   15:02:09.299878 mmap(NULL, 1902760, PROT_NONE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0xffff9141f000 <0.000025>
+552   15:02:09.300041 mmap(0xffff91420000, 1837224, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/aarch64-linux-gnu/libunistring.so.2.2.0>, 0) = 0xffff91420000 <0.000034>
+552   15:02:09.300180 munmap(0xffff9141f000, 4096) = 0 <0.000023>
+552   15:02:09.300278 munmap(0xffff915e1000, 59560) = 0 <0.000031>
+552   15:02:09.300399 mprotect(0xffff915c9000, 77824, PROT_NONE) = 0 <0.000030>
+552   15:02:09.300511 mmap(0xffff915dc000, 20480, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/aarch64-linux-gnu/libunistring.so.2.2.0>, 0x1ac000) = 0xffff915dc000 <0.000023>
+552   15:02:09.300608 close(3</usr/lib/aarch64-linux-gnu/libunistring.so.2.2.0>) = 0 <0.000028>
+552   15:02:09.300751 openat(AT_FDCWD</workspace>, "/lib/aarch64-linux-gnu/libgnutls.so.30", O_RDONLY|O_CLOEXEC) = 3</usr/lib/aarch64-linux-gnu/libgnutls.so.30.34.3> <0.000052>
+552   15:02:09.300937 read(3</usr/lib/aarch64-linux-gnu/libgnutls.so.30.34.3>, "\177ELF\2\1\1\0\0\0\0\0\0\0\0\0\3\0\267\0\1\0\0\0\0\0\0\0\0\0\0\0@\0\0\0\0\0\0\0\20\37#\0\0\0\0\0\0\0\0\0@\08\0\10\0@\0\33\0\32\0\1\0\0\0\5\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0,\215!\0\0\0\0\0,\215!\0\0\0\0\0\0\0\1\0\0\0\0\0\1\0\0\0\6\0\0\0\370\364!\0\0\0\0\0\370\364\"\0\0\0\0\0\370\364\"\0\0\0\0\0\350(\1\0\0\0\0\0\310\\\1\0\0\0\0\0\0\0\1\0\0\0\0\0\2\0\0\0\6\0\0\0\370\324\"\0\0\0\0\0\370\324#\0\0\0\0\0\370\324#\0\0\0\0\0\220\2\0\0\0\0\0\0\220\2\0\0\0\0\0\0\10\0\0\0\0\0\0\0\4\0\0\0\4\0\0\0\0\2\0\0\0\0\0\0\0\2\0\0\0\0\0\0"..., 832) = 832 <0.000025>
+552   15:02:09.301082 newfstatat(3</usr/lib/aarch64-linux-gnu/libgnutls.so.30.34.3>, "", {st_mode=S_IFREG|0644, st_size=2303440, ...}, AT_EMPTY_PATH) = 0 <0.000028>
+552   15:02:09.301198 mmap(NULL, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0xffff92194000 <0.000032>
+552   15:02:09.301317 mmap(NULL, 2445760, PROT_NONE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0xffff91000000 <0.000033>
+552   15:02:09.301433 mmap(0xffff91000000, 2380224, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/aarch64-linux-gnu/libgnutls.so.30.34.3>, 0) = 0xffff91000000 <0.000034>
+552   15:02:09.301562 munmap(0xffff91246000, 61888) = 0 <0.000028>
+552   15:02:09.301679 mprotect(0xffff91219000, 90112, PROT_NONE) = 0 <0.000029>
+552   15:02:09.301789 mmap(0xffff9122f000, 77824, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/aarch64-linux-gnu/libgnutls.so.30.34.3>, 0x21f000) = 0xffff9122f000 <0.000025>
+552   15:02:09.301912 mmap(0xffff91242000, 12736, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_ANONYMOUS, -1, 0) = 0xffff91242000 <0.000023>
+552   15:02:09.302029 close(3</usr/lib/aarch64-linux-gnu/libgnutls.so.30.34.3>) = 0 <0.000030>
+552   15:02:09.302575 openat(AT_FDCWD</workspace>, "/lib/aarch64-linux-gnu/libhogweed.so.6", O_RDONLY|O_CLOEXEC) = 3</usr/lib/aarch64-linux-gnu/libhogweed.so.6.6> <0.000030>
+552   15:02:09.302757 read(3</usr/lib/aarch64-linux-gnu/libhogweed.so.6.6>, "\177ELF\2\1\1\0\0\0\0\0\0\0\0\0\3\0\267\0\1\0\0\0\0\0\0\0\0\0\0\0@\0\0\0\0\0\0\08\1\5\0\0\0\0\0\0\0\0\0@\08\0\7\0@\0\32\0\31\0\1\0\0\0\5\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0pf\4\0\0\0\0\0pf\4\0\0\0\0\0\0\0\1\0\0\0\0\0\1\0\0\0\6\0\0\0`\352\4\0\0\0\0\0`\352\5\0\0\0\0\0`\352\5\0\0\0\0\0\250\25\0\0\0\0\0\0\260\25\0\0\0\0\0\0\0\0\1\0\0\0\0\0\2\0\0\0\6\0\0\0\200\365\4\0\0\0\0\0\200\365\5\0\0\0\0\0\200\365\5\0\0\0\0\0@\2\0\0\0\0\0\0@\2\0\0\0\0\0\0\10\0\0\0\0\0\0\0\4\0\0\0\4\0\0\0\310\1\0\0\0\0\0\0\310\1\0\0\0\0\0\0"..., 832) = 832 <0.000024>
+552   15:02:09.302926 newfstatat(3</usr/lib/aarch64-linux-gnu/libhogweed.so.6.6>, "", {st_mode=S_IFREG|0644, st_size=329656, ...}, AT_EMPTY_PATH) = 0 <0.000026>
+552   15:02:09.303033 mmap(NULL, 458768, PROT_NONE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0xffff913af000 <0.000030>
+552   15:02:09.303166 mmap(0xffff913b0000, 393232, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/aarch64-linux-gnu/libhogweed.so.6.6>, 0) = 0xffff913b0000 <0.000033>
+552   15:02:09.303281 munmap(0xffff913af000, 4096) = 0 <0.000031>
+552   15:02:09.303388 munmap(0xffff91411000, 57360) = 0 <0.000029>
+552   15:02:09.303504 mprotect(0xffff913f7000, 94208, PROT_NONE) = 0 <0.000030>
+552   15:02:09.303618 mmap(0xffff9140e000, 12288, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/aarch64-linux-gnu/libhogweed.so.6.6>, 0x4e000) = 0xffff9140e000 <0.000036>
+552   15:02:09.303748 close(3</usr/lib/aarch64-linux-gnu/libhogweed.so.6.6>) = 0 <0.000022>
+552   15:02:09.303839 openat(AT_FDCWD</workspace>, "/lib/aarch64-linux-gnu/libnettle.so.8", O_RDONLY|O_CLOEXEC) = 3</usr/lib/aarch64-linux-gnu/libnettle.so.8.6> <0.000120>
+552   15:02:09.304142 read(3</usr/lib/aarch64-linux-gnu/libnettle.so.8.6>, "\177ELF\2\1\1\0\0\0\0\0\0\0\0\0\3\0\267\0\1\0\0\0\0\0\0\0\0\0\0\0@\0\0\0\0\0\0\0\210\1\5\0\0\0\0\0\0\0\0\0@\08\0\7\0@\0\32\0\31\0\1\0\0\0\5\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\260z\4\0\0\0\0\0\260z\4\0\0\0\0\0\0\0\1\0\0\0\0\0\1\0\0\0\6\0\0\0\370\344\4\0\0\0\0\0\370\344\5\0\0\0\0\0\370\344\5\0\0\0\0\0`\33\0\0\0\0\0\0h\33\0\0\0\0\0\0\0\0\1\0\0\0\0\0\2\0\0\0\6\0\0\0\20\365\4\0\0\0\0\0\20\365\5\0\0\0\0\0\20\365\5\0\0\0\0\0 \2\0\0\0\0\0\0 \2\0\0\0\0\0\0\10\0\0\0\0\0\0\0\4\0\0\0\4\0\0\0\310\1\0\0\0\0\0\0\310\1\0\0\0\0\0\0"..., 832) = 832 <0.000025>
+552   15:02:09.304256 newfstatat(3</usr/lib/aarch64-linux-gnu/libnettle.so.8.6>, "", {st_mode=S_IFREG|0644, st_size=329736, ...}, AT_EMPTY_PATH) = 0 <0.000028>
+552   15:02:09.304369 mmap(NULL, 458848, PROT_NONE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0xffff9133f000 <0.000031>
+552   15:02:09.304480 mmap(0xffff91340000, 393312, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/aarch64-linux-gnu/libnettle.so.8.6>, 0) = 0xffff91340000 <0.000031>
+552   15:02:09.304595 munmap(0xffff9133f000, 4096) = 0 <0.000030>
+552   15:02:09.304737 munmap(0xffff913a1000, 57440) = 0 <0.000030>
+552   15:02:09.304959 mprotect(0xffff91388000, 90112, PROT_NONE) = 0 <0.000100>
+552   15:02:09.305254 mmap(0xffff9139e000, 12288, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/aarch64-linux-gnu/libnettle.so.8.6>, 0x4e000) = 0xffff9139e000 <0.000031>
+552   15:02:09.305383 close(3</usr/lib/aarch64-linux-gnu/libnettle.so.8.6>) = 0 <0.000029>
+552   15:02:09.305500 openat(AT_FDCWD</workspace>, "/lib/aarch64-linux-gnu/libgmp.so.10", O_RDONLY|O_CLOEXEC) = 3</usr/lib/aarch64-linux-gnu/libgmp.so.10.4.1> <0.000034>
+552   15:02:09.305628 read(3</usr/lib/aarch64-linux-gnu/libgmp.so.10.4.1>, "\177ELF\2\1\1\0\0\0\0\0\0\0\0\0\3\0\267\0\1\0\0\0\0\0\0\0\0\0\0\0@\0\0\0\0\0\0\0\240\f\10\0\0\0\0\0\0\0\0\0@\08\0\7\0@\0\32\0\31\0\1\0\0\0\5\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0pM\7\0\0\0\0\0pM\7\0\0\0\0\0\0\0\1\0\0\0\0\0\1\0\0\0\6\0\0\0p\371\7\0\0\0\0\0p\371\10\0\0\0\0\0p\371\10\0\0\0\0\0\10\22\0\0\0\0\0\0@\22\0\0\0\0\0\0\0\0\1\0\0\0\0\0\2\0\0\0\6\0\0\0\320\374\7\0\0\0\0\0\320\374\10\0\0\0\0\0\320\374\10\0\0\0\0\0\340\1\0\0\0\0\0\0\340\1\0\0\0\0\0\0\10\0\0\0\0\0\0\0\4\0\0\0\4\0\0\0\310\1\0\0\0\0\0\0\310\1\0\0\0\0\0\0"..., 832) = 832 <0.000034>
+552   15:02:09.305875 newfstatat(3</usr/lib/aarch64-linux-gnu/libgmp.so.10.4.1>, "", {st_mode=S_IFREG|0644, st_size=529184, ...}, AT_EMPTY_PATH) = 0 <0.000099>
+552   15:02:09.306095 mmap(NULL, 658352, PROT_NONE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0xffff9129f000 <0.000032>
+552   15:02:09.306210 mmap(0xffff912a0000, 592816, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/aarch64-linux-gnu/libgmp.so.10.4.1>, 0) = 0xffff912a0000 <0.000038>
+552   15:02:09.306332 munmap(0xffff9129f000, 4096) = 0 <0.000029>
+552   15:02:09.306480 munmap(0xffff91331000, 60336) = 0 <0.000058>
+552   15:02:09.306721 mprotect(0xffff91315000, 106496, PROT_NONE) = 0 <0.000026>
+552   15:02:09.306964 mmap(0xffff9132f000, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/aarch64-linux-gnu/libgmp.so.10.4.1>, 0x7f000) = 0xffff9132f000 <0.000035>
+552   15:02:09.307092 close(3</usr/lib/aarch64-linux-gnu/libgmp.so.10.4.1>) = 0 <0.000029>
+552   15:02:09.307213 openat(AT_FDCWD</workspace>, "/lib/aarch64-linux-gnu/libkrb5.so.3", O_RDONLY|O_CLOEXEC) = 3</usr/lib/aarch64-linux-gnu/libkrb5.so.3.3> <0.000033>
+552   15:02:09.307336 read(3</usr/lib/aarch64-linux-gnu/libkrb5.so.3.3>, "\177ELF\2\1\1\0\0\0\0\0\0\0\0\0\3\0\267\0\1\0\0\0\0\0\0\0\0\0\0\0@\0\0\0\0\0\0\0000%\16\0\0\0\0\0\0\0\0\0@\08\0\7\0@\0\33\0\32\0\1\0\0\0\5\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\330\230\f\0\0\0\0\0\330\230\f\0\0\0\0\0\0\0\1\0\0\0\0\0\1\0\0\0\6\0\0\0\320N\r\0\0\0\0\0\320N\r\0\0\0\0\0\320N\r\0\0\0\0\0(\325\0\0\0\0\0\0\300\327\0\0\0\0\0\0\0\0\1\0\0\0\0\0\2\0\0\0\6\0\0\0\310\370\r\0\0\0\0\0\310\370\r\0\0\0\0\0\310\370\r\0\0\0\0\0P\2\0\0\0\0\0\0P\2\0\0\0\0\0\0\10\0\0\0\0\0\0\0\4\0\0\0\4\0\0\0\310\1\0\0\0\0\0\0\310\1\0\0\0\0\0\0"..., 832) = 832 <0.000031>
+552   15:02:09.307455 newfstatat(3</usr/lib/aarch64-linux-gnu/libkrb5.so.3.3>, "", {st_mode=S_IFREG|0644, st_size=928752, ...}, AT_EMPTY_PATH) = 0 <0.000021>
+552   15:02:09.307550 mmap(NULL, 992912, PROT_NONE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0xffff90f0d000 <0.000030>
+552   15:02:09.307660 mmap(0xffff90f10000, 927376, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/aarch64-linux-gnu/libkrb5.so.3.3>, 0) = 0xffff90f10000 <0.000026>
+552   15:02:09.307790 munmap(0xffff90f0d000, 12288) = 0 <0.000024>
+552   15:02:09.307907 munmap(0xffff90ff3000, 50832) = 0 <0.000027>
+552   15:02:09.308050 mprotect(0xffff90fda000, 40960, PROT_NONE) = 0 <0.000037>
+552   15:02:09.308254 mmap(0xffff90fe4000, 61440, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/aarch64-linux-gnu/libkrb5.so.3.3>, 0xd4000) = 0xffff90fe4000 <0.000025>
+552   15:02:09.308390 close(3</usr/lib/aarch64-linux-gnu/libkrb5.so.3.3>) = 0 <0.000021>
+552   15:02:09.308475 openat(AT_FDCWD</workspace>, "/lib/aarch64-linux-gnu/libk5crypto.so.3", O_RDONLY|O_CLOEXEC) = 3</usr/lib/aarch64-linux-gnu/libk5crypto.so.3.1> <0.000033>
+552   15:02:09.308599 read(3</usr/lib/aarch64-linux-gnu/libk5crypto.so.3.1>, "\177ELF\2\1\1\0\0\0\0\0\0\0\0\0\3\0\267\0\1\0\0\0\0\0\0\0\0\0\0\0@\0\0\0\0\0\0\0\370\3\3\0\0\0\0\0\0\0\0\0@\08\0\7\0@\0\33\0\32\0\1\0\0\0\5\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0<\247\2\0\0\0\0\0<\247\2\0\0\0\0\0\0\0\1\0\0\0\0\0\1\0\0\0\6\0\0\0 \361\2\0\0\0\0\0 \361\3\0\0\0\0\0 \361\3\0\0\0\0\0\240\21\0\0\0\0\0\0\250\21\0\0\0\0\0\0\0\0\1\0\0\0\0\0\2\0\0\0\6\0\0\0\10\375\2\0\0\0\0\0\10\375\3\0\0\0\0\0\10\375\3\0\0\0\0\0\20\2\0\0\0\0\0\0\20\2\0\0\0\0\0\0\10\0\0\0\0\0\0\0\4\0\0\0\4\0\0\0\310\1\0\0\0\0\0\0\310\1\0\0\0\0\0\0"..., 832) = 832 <0.000031>
+552   15:02:09.308741 newfstatat(3</usr/lib/aarch64-linux-gnu/libk5crypto.so.3.1>, "", {st_mode=S_IFREG|0644, st_size=199352, ...}, AT_EMPTY_PATH) = 0 <0.000028>
+552   15:02:09.308941 mmap(NULL, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0xffff92192000 <0.000026>
+552   15:02:09.309094 mmap(NULL, 328392, PROT_NONE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0xffff9124f000 <0.000037>
+552   15:02:09.309219 mmap(0xffff91250000, 262856, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/aarch64-linux-gnu/libk5crypto.so.3.1>, 0) = 0xffff91250000 <0.000030>
+552   15:02:09.309325 munmap(0xffff9124f000, 4096) = 0 <0.000023>
+552   15:02:09.309410 munmap(0xffff91291000, 58056) = 0 <0.000021>
+552   15:02:09.309501 mprotect(0xffff9127b000, 81920, PROT_NONE) = 0 <0.000031>
+552   15:02:09.309617 mmap(0xffff9128f000, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/aarch64-linux-gnu/libk5crypto.so.3.1>, 0x2f000) = 0xffff9128f000 <0.000041>
+552   15:02:09.309931 close(3</usr/lib/aarch64-linux-gnu/libk5crypto.so.3.1>) = 0 <0.000028>
+552   15:02:09.310341 openat(AT_FDCWD</workspace>, "/lib/aarch64-linux-gnu/libcom_err.so.2", O_RDONLY|O_CLOEXEC) = 3</usr/lib/aarch64-linux-gnu/libcom_err.so.2.1> <0.000063>
+552   15:02:09.310651 read(3</usr/lib/aarch64-linux-gnu/libcom_err.so.2.1>, "\177ELF\2\1\1\0\0\0\0\0\0\0\0\0\3\0\267\0\1\0\0\0\0\0\0\0\0\0\0\0@\0\0\0\0\0\0\0(\1\1\0\0\0\0\0\0\0\0\0@\08\0\10\0@\0\31\0\30\0\1\0\0\0\5\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\220$\0\0\0\0\0\0\220$\0\0\0\0\0\0\0\0\1\0\0\0\0\0\1\0\0\0\6\0\0\0P\374\0\0\0\0\0\0P\374\1\0\0\0\0\0P\374\1\0\0\0\0\0\300\3\0\0\0\0\0\0\370\3\0\0\0\0\0\0\0\0\1\0\0\0\0\0\2\0\0\0\6\0\0\0`\374\0\0\0\0\0\0`\374\1\0\0\0\0\0`\374\1\0\0\0\0\0\0\2\0\0\0\0\0\0\0\2\0\0\0\0\0\0\10\0\0\0\0\0\0\0\4\0\0\0\4\0\0\0\0\2\0\0\0\0\0\0\0\2\0\0\0\0\0\0"..., 832) = 832 <0.000101>
+552   15:02:09.311016 newfstatat(3</usr/lib/aarch64-linux-gnu/libcom_err.so.2.1>, "", {st_mode=S_IFREG|0644, st_size=67432, ...}, AT_EMPTY_PATH) = 0 <0.000027>
+552   15:02:09.311141 mmap(NULL, 196680, PROT_NONE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0xffff90edf000 <0.000030>
+552   15:02:09.311254 mmap(0xffff90ee0000, 131144, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/aarch64-linux-gnu/libcom_err.so.2.1>, 0) = 0xffff90ee0000 <0.000028>
+552   15:02:09.311357 munmap(0xffff90edf000, 4096) = 0 <0.000027>
+552   15:02:09.311457 munmap(0xffff90f01000, 57416) = 0 <0.000029>
+552   15:02:09.311562 mprotect(0xffff90ee3000, 114688, PROT_NONE) = 0 <0.000031>
+552   15:02:09.311679 mmap(0xffff90eff000, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/aarch64-linux-gnu/libcom_err.so.2.1>, 0xf000) = 0xffff90eff000 <0.000055>
+552   15:02:09.311880 close(3</usr/lib/aarch64-linux-gnu/libcom_err.so.2.1>) = 0 <0.000030>
+552   15:02:09.312005 openat(AT_FDCWD</workspace>, "/lib/aarch64-linux-gnu/libkrb5support.so.0", O_RDONLY|O_CLOEXEC) = 3</usr/lib/aarch64-linux-gnu/libkrb5support.so.0.1> <0.000031>
+552   15:02:09.312122 read(3</usr/lib/aarch64-linux-gnu/libkrb5support.so.0.1>, "\177ELF\2\1\1\0\0\0\0\0\0\0\0\0\3\0\267\0\1\0\0\0\0\0\0\0\0\0\0\0@\0\0\0\0\0\0\0 \5\1\0\0\0\0\0\0\0\0\0@\08\0\7\0@\0\33\0\32\0\1\0\0\0\5\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\\\265\0\0\0\0\0\0\\\265\0\0\0\0\0\0\0\0\1\0\0\0\0\0\1\0\0\0\6\0\0\0\370\374\0\0\0\0\0\0\370\374\1\0\0\0\0\0\370\374\1\0\0\0\0\0\360\6\0\0\0\0\0\0\20\10\0\0\0\0\0\0\0\0\1\0\0\0\0\0\2\0\0\0\6\0\0\0(\375\0\0\0\0\0\0(\375\1\0\0\0\0\0(\375\1\0\0\0\0\0\0\2\0\0\0\0\0\0\0\2\0\0\0\0\0\0\10\0\0\0\0\0\0\0\4\0\0\0\4\0\0\0\310\1\0\0\0\0\0\0\310\1\0\0\0\0\0\0"..., 832) = 832 <0.000029>
+552   15:02:09.312239 newfstatat(3</usr/lib/aarch64-linux-gnu/libkrb5support.so.0.1>, "", {st_mode=S_IFREG|0644, st_size=68576, ...}, AT_EMPTY_PATH) = 0 <0.000030>
+552   15:02:09.312369 mmap(NULL, 197896, PROT_NONE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0xffff90eaf000 <0.000032>
+552   15:02:09.312489 mmap(0xffff90eb0000, 132360, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/aarch64-linux-gnu/libkrb5support.so.0.1>, 0) = 0xffff90eb0000 <0.000034>
+552   15:02:09.312614 munmap(0xffff90eaf000, 4096) = 0 <0.000026>
+552   15:02:09.312734 munmap(0xffff90ed1000, 58632) = 0 <0.000024>
+552   15:02:09.312841 mprotect(0xffff90ebc000, 77824, PROT_NONE) = 0 <0.000031>
+552   15:02:09.312985 mmap(0xffff90ecf000, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/aarch64-linux-gnu/libkrb5support.so.0.1>, 0xf000) = 0xffff90ecf000 <0.000092>
+552   15:02:09.313186 close(3</usr/lib/aarch64-linux-gnu/libkrb5support.so.0.1>) = 0 <0.000029>
+552   15:02:09.313306 openat(AT_FDCWD</workspace>, "/lib/aarch64-linux-gnu/libsasl2.so.2", O_RDONLY|O_CLOEXEC) = 3</usr/lib/aarch64-linux-gnu/libsasl2.so.2.0.25> <0.000033>
+552   15:02:09.313432 read(3</usr/lib/aarch64-linux-gnu/libsasl2.so.2.0.25>, "\177ELF\2\1\1\0\0\0\0\0\0\0\0\0\3\0\267\0\1\0\0\0\0\0\0\0\0\0\0\0@\0\0\0\0\0\0\0x\4\2\0\0\0\0\0\0\0\0\0@\08\0\7\0@\0\32\0\31\0\1\0\0\0\5\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0|\225\1\0\0\0\0\0|\225\1\0\0\0\0\0\0\0\1\0\0\0\0\0\1\0\0\0\6\0\0\0\320\370\1\0\0\0\0\0\320\370\2\0\0\0\0\0\320\370\2\0\0\0\0\0x\n\0\0\0\0\0\0X\v\0\0\0\0\0\0\0\0\1\0\0\0\0\0\2\0\0\0\6\0\0\0\370\370\1\0\0\0\0\0\370\370\2\0\0\0\0\0\370\370\2\0\0\0\0\0 \2\0\0\0\0\0\0 \2\0\0\0\0\0\0\10\0\0\0\0\0\0\0\4\0\0\0\4\0\0\0\310\1\0\0\0\0\0\0\310\1\0\0\0\0\0\0"..., 832) = 832 <0.000029>
+552   15:02:09.313566 newfstatat(3</usr/lib/aarch64-linux-gnu/libsasl2.so.2.0.25>, "", {st_mode=S_IFREG|0644, st_size=133880, ...}, AT_EMPTY_PATH) = 0 <0.000028>
+552   15:02:09.313684 mmap(NULL, 263208, PROT_NONE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0xffff90e6f000 <0.000043>
+552   15:02:09.313793 mmap(0xffff90e70000, 197672, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/aarch64-linux-gnu/libsasl2.so.2.0.25>, 0) = 0xffff90e70000 <0.000029>
+552   15:02:09.313903 munmap(0xffff90e6f000, 4096) = 0 <0.000124>
+552   15:02:09.314113 munmap(0xffff90ea1000, 58408) = 0 <0.000030>
+552   15:02:09.314299 mprotect(0xffff90e8a000, 86016, PROT_NONE) = 0 <0.000031>
+552   15:02:09.314412 mmap(0xffff90e9f000, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/aarch64-linux-gnu/libsasl2.so.2.0.25>, 0x1f000) = 0xffff90e9f000 <0.000032>
+552   15:02:09.314539 close(3</usr/lib/aarch64-linux-gnu/libsasl2.so.2.0.25>) = 0 <0.000050>
+552   15:02:09.315021 openat(AT_FDCWD</workspace>, "/lib/aarch64-linux-gnu/libbrotlicommon.so.1", O_RDONLY|O_CLOEXEC) = 3</usr/lib/aarch64-linux-gnu/libbrotlicommon.so.1.0.9> <0.000089>
+552   15:02:09.315315 read(3</usr/lib/aarch64-linux-gnu/libbrotlicommon.so.1.0.9>, "\177ELF\2\1\1\0\0\0\0\0\0\0\0\0\3\0\267\0\1\0\0\0\0\0\0\0\0\0\0\0@\0\0\0\0\0\0\0\260\1\2\0\0\0\0\0\0\0\0\0@\08\0\7\0@\0\33\0\32\0\1\0\0\0\5\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0D\371\1\0\0\0\0\0D\371\1\0\0\0\0\0\0\0\1\0\0\0\0\0\1\0\0\0\6\0\0\0\340\374\1\0\0\0\0\0\340\374\2\0\0\0\0\0\340\374\2\0\0\0\0\0H\3\0\0\0\0\0\0P\3\0\0\0\0\0\0\0\0\1\0\0\0\0\0\2\0\0\0\6\0\0\0\350\375\1\0\0\0\0\0\350\375\2\0\0\0\0\0\350\375\2\0\0\0\0\0\320\1\0\0\0\0\0\0\320\1\0\0\0\0\0\0\10\0\0\0\0\0\0\0\4\0\0\0\4\0\0\0\310\1\0\0\0\0\0\0\310\1\0\0\0\0\0\0"..., 832) = 832 <0.000023>
+552   15:02:09.315420 newfstatat(3</usr/lib/aarch64-linux-gnu/libbrotlicommon.so.1.0.9>, "", {st_mode=S_IFREG|0644, st_size=133232, ...}, AT_EMPTY_PATH) = 0 <0.000028>
+552   15:02:09.315536 mmap(NULL, 262192, PROT_NONE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0xffff90e2f000 <0.000029>
+552   15:02:09.315643 mmap(0xffff90e30000, 196656, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/aarch64-linux-gnu/libbrotlicommon.so.1.0.9>, 0) = 0xffff90e30000 <0.000031>
+552   15:02:09.315742 munmap(0xffff90e2f000, 4096) = 0 <0.000041>
+552   15:02:09.315892 munmap(0xffff90e61000, 57392) = 0 <0.000069>
+552   15:02:09.316051 mprotect(0xffff90e50000, 61440, PROT_NONE) = 0 <0.000047>
+552   15:02:09.316343 mmap(0xffff90e5f000, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/aarch64-linux-gnu/libbrotlicommon.so.1.0.9>, 0x1f000) = 0xffff90e5f000 <0.000071>
+552   15:02:09.316598 close(3</usr/lib/aarch64-linux-gnu/libbrotlicommon.so.1.0.9>) = 0 <0.000046>
+552   15:02:09.316827 openat(AT_FDCWD</workspace>, "/lib/aarch64-linux-gnu/libp11-kit.so.0", O_RDONLY|O_CLOEXEC) = 3</usr/lib/aarch64-linux-gnu/libp11-kit.so.0.3.0> <0.000255>
+552   15:02:09.317237 read(3</usr/lib/aarch64-linux-gnu/libp11-kit.so.0.3.0>, "\177ELF\2\1\1\0\0\0\0\0\0\0\0\0\3\0\267\0\1\0\0\0\0\0\0\0\0\0\0\0@\0\0\0\0\0\0\0\240\227\24\0\0\0\0\0\0\0\0\0@\08\0\10\0@\0\33\0\32\0\1\0\0\0\5\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\320a\22\0\0\0\0\0\320a\22\0\0\0\0\0\0\0\1\0\0\0\0\0\1\0\0\0\6\0\0\0\20]\23\0\0\0\0\0\20]\23\0\0\0\0\0\20]\23\0\0\0\0\0`9\1\0\0\0\0\0\330>\1\0\0\0\0\0\0\0\1\0\0\0\0\0\2\0\0\0\6\0\0\0\210\367\23\0\0\0\0\0\210\367\23\0\0\0\0\0\210\367\23\0\0\0\0\0000\2\0\0\0\0\0\0000\2\0\0\0\0\0\0\10\0\0\0\0\0\0\0\4\0\0\0\4\0\0\0\0\2\0\0\0\0\0\0\0\2\0\0\0\0\0\0"..., 832) = 832 <0.000029>
+552   15:02:09.317361 newfstatat(3</usr/lib/aarch64-linux-gnu/libp11-kit.so.0.3.0>, "", {st_mode=S_IFREG|0644, st_size=1351264, ...}, AT_EMPTY_PATH) = 0 <0.000028>
+552   15:02:09.317513 mmap(NULL, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0xffff92190000 <0.000034>
+552   15:02:09.317631 mmap(NULL, 1416168, PROT_NONE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0xffff90cd6000 <0.000034>
+552   15:02:09.317802 mmap(0xffff90ce0000, 1350632, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/aarch64-linux-gnu/libp11-kit.so.0.3.0>, 0) = 0xffff90ce0000 <0.000028>
+552   15:02:09.318028 munmap(0xffff90cd6000, 40960) = 0 <0.000030>
+552   15:02:09.318146 munmap(0xffff90e2a000, 23528) = 0 <0.000030>
+552   15:02:09.318254 mprotect(0xffff90e07000, 57344, PROT_NONE) = 0 <0.000029>
+552   15:02:09.318364 mmap(0xffff90e15000, 86016, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/aarch64-linux-gnu/libp11-kit.so.0.3.0>, 0x135000) = 0xffff90e15000 <0.000030>
+552   15:02:09.318483 close(3</usr/lib/aarch64-linux-gnu/libp11-kit.so.0.3.0>) = 0 <0.000028>
+552   15:02:09.318598 openat(AT_FDCWD</workspace>, "/lib/aarch64-linux-gnu/libtasn1.so.6", O_RDONLY|O_CLOEXEC) = 3</usr/lib/aarch64-linux-gnu/libtasn1.so.6.6.3> <0.000040>
+552   15:02:09.318719 read(3</usr/lib/aarch64-linux-gnu/libtasn1.so.6.6.3>, "\177ELF\2\1\1\0\0\0\0\0\0\0\0\0\3\0\267\0\1\0\0\0\0\0\0\0\0\0\0\0@\0\0\0\0\0\0\08\1\2\0\0\0\0\0\0\0\0\0@\08\0\7\0@\0\32\0\31\0\1\0\0\0\5\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\260\27\1\0\0\0\0\0\260\27\1\0\0\0\0\0\0\0\1\0\0\0\0\0\1\0\0\0\6\0\0\0\360\362\1\0\0\0\0\0\360\362\2\0\0\0\0\0\360\362\2\0\0\0\0\0\34\r\0\0\0\0\0\0\310\16\0\0\0\0\0\0\0\0\1\0\0\0\0\0\2\0\0\0\6\0\0\0\270\373\1\0\0\0\0\0\270\373\2\0\0\0\0\0\270\373\2\0\0\0\0\0 \2\0\0\0\0\0\0 \2\0\0\0\0\0\0\10\0\0\0\0\0\0\0\4\0\0\0\4\0\0\0\310\1\0\0\0\0\0\0\310\1\0\0\0\0\0\0"..., 832) = 832 <0.000022>
+552   15:02:09.318980 newfstatat(3</usr/lib/aarch64-linux-gnu/libtasn1.so.6.6.3>, "", {st_mode=S_IFREG|0644, st_size=133048, ...}, AT_EMPTY_PATH) = 0 <0.000023>
+552   15:02:09.319096 mmap(NULL, 262584, PROT_NONE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0xffff90c9f000 <0.000030>
+552   15:02:09.319203 mmap(0xffff90ca0000, 197048, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/aarch64-linux-gnu/libtasn1.so.6.6.3>, 0) = 0xffff90ca0000 <0.000033>
+552   15:02:09.319324 munmap(0xffff90c9f000, 4096) = 0 <0.000029>
+552   15:02:09.319436 munmap(0xffff90cd1000, 57784) = 0 <0.000029>
+552   15:02:09.319547 mprotect(0xffff90cb2000, 118784, PROT_NONE) = 0 <0.000029>
+552   15:02:09.319660 mmap(0xffff90ccf000, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/aarch64-linux-gnu/libtasn1.so.6.6.3>, 0x1f000) = 0xffff90ccf000 <0.000030>
+552   15:02:09.319902 close(3</usr/lib/aarch64-linux-gnu/libtasn1.so.6.6.3>) = 0 <0.000024>
+552   15:02:09.320153 openat(AT_FDCWD</workspace>, "/lib/aarch64-linux-gnu/libkeyutils.so.1", O_RDONLY|O_CLOEXEC) = 3</usr/lib/aarch64-linux-gnu/libkeyutils.so.1.10> <0.000022>
+552   15:02:09.320246 read(3</usr/lib/aarch64-linux-gnu/libkeyutils.so.1.10>, "\177ELF\2\1\1\0\0\0\0\0\0\0\0\0\3\0\267\0\1\0\0\0\0\0\0\0\0\0\0\0@\0\0\0\0\0\0\0(\1\1\0\0\0\0\0\0\0\0\0@\08\0\7\0@\0\31\0\30\0\1\0\0\0\5\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0|5\0\0\0\0\0\0|5\0\0\0\0\0\0\0\0\1\0\0\0\0\0\1\0\0\0\6\0\0\0X\374\0\0\0\0\0\0X\374\1\0\0\0\0\0X\374\1\0\0\0\0\0\260\3\0\0\0\0\0\0\270\3\0\0\0\0\0\0\0\0\1\0\0\0\0\0\2\0\0\0\6\0\0\0h\374\0\0\0\0\0\0h\374\1\0\0\0\0\0h\374\1\0\0\0\0\0 \2\0\0\0\0\0\0 \2\0\0\0\0\0\0\10\0\0\0\0\0\0\0\4\0\0\0\4\0\0\0\310\1\0\0\0\0\0\0\310\1\0\0\0\0\0\0"..., 832) = 832 <0.000021>
+552   15:02:09.320331 newfstatat(3</usr/lib/aarch64-linux-gnu/libkeyutils.so.1.10>, "", {st_mode=S_IFREG|0644, st_size=67432, ...}, AT_EMPTY_PATH) = 0 <0.000028>
+552   15:02:09.320442 mmap(NULL, 196624, PROT_NONE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0xffff90c6f000 <0.000031>
+552   15:02:09.320553 mmap(0xffff90c70000, 131088, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/aarch64-linux-gnu/libkeyutils.so.1.10>, 0) = 0xffff90c70000 <0.000031>
+552   15:02:09.320654 munmap(0xffff90c6f000, 4096) = 0 <0.000069>
+552   15:02:09.321020 munmap(0xffff90c91000, 57360) = 0 <0.000029>
+552   15:02:09.321167 mprotect(0xffff90c74000, 110592, PROT_NONE) = 0 <0.000029>
+552   15:02:09.321273 mmap(0xffff90c8f000, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/aarch64-linux-gnu/libkeyutils.so.1.10>, 0xf000) = 0xffff90c8f000 <0.000031>
+552   15:02:09.321392 close(3</usr/lib/aarch64-linux-gnu/libkeyutils.so.1.10>) = 0 <0.000029>
+552   15:02:09.321498 openat(AT_FDCWD</workspace>, "/lib/aarch64-linux-gnu/libresolv.so.2", O_RDONLY|O_CLOEXEC) = 3</usr/lib/aarch64-linux-gnu/libresolv.so.2> <0.000032>
+552   15:02:09.321628 read(3</usr/lib/aarch64-linux-gnu/libresolv.so.2>, "\177ELF\2\1\1\0\0\0\0\0\0\0\0\0\3\0\267\0\1\0\0\0\0\0\0\0\0\0\0\0@\0\0\0\0\0\0\0\210\3\1\0\0\0\0\0\0\0\0\0@\08\0\7\0@\0\34\0\33\0\1\0\0\0\5\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\204\305\0\0\0\0\0\0\204\305\0\0\0\0\0\0\0\0\1\0\0\0\0\0\1\0\0\0\6\0\0\0\10\366\0\0\0\0\0\0\10\366\1\0\0\0\0\0\10\366\1\0\0\0\0\08\f\0\0\0\0\0\0\3603\0\0\0\0\0\0\0\0\1\0\0\0\0\0\2\0\0\0\6\0\0\0\200\375\0\0\0\0\0\0\200\375\1\0\0\0\0\0\200\375\1\0\0\0\0\0\0\2\0\0\0\0\0\0\0\2\0\0\0\0\0\0\10\0\0\0\0\0\0\0\4\0\0\0\4\0\0\0\310\1\0\0\0\0\0\0\310\1\0\0\0\0\0\0"..., 832) = 832 <0.000027>
+552   15:02:09.321932 newfstatat(3</usr/lib/aarch64-linux-gnu/libresolv.so.2>, "", {st_mode=S_IFREG|0644, st_size=68232, ...}, AT_EMPTY_PATH) = 0 <0.000027>
+552   15:02:09.322041 mmap(NULL, 207352, PROT_NONE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0xffff90c3d000 <0.000032>
+552   15:02:09.322152 mmap(0xffff90c40000, 141816, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/aarch64-linux-gnu/libresolv.so.2>, 0) = 0xffff90c40000 <0.000032>
+552   15:02:09.322269 munmap(0xffff90c3d000, 12288) = 0 <0.000026>
+552   15:02:09.322367 munmap(0xffff90c63000, 51704) = 0 <0.000029>
+552   15:02:09.322465 mprotect(0xffff90c4d000, 73728, PROT_NONE) = 0 <0.000097>
+552   15:02:09.322641 mmap(0xffff90c5f000, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/aarch64-linux-gnu/libresolv.so.2>, 0xf000) = 0xffff90c5f000 <0.000103>
+552   15:02:09.322877 mmap(0xffff90c61000, 6648, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_ANONYMOUS, -1, 0) = 0xffff90c61000 <0.000091>
+552   15:02:09.323057 close(3</usr/lib/aarch64-linux-gnu/libresolv.so.2>) = 0 <0.000027>
+552   15:02:09.323165 openat(AT_FDCWD</workspace>, "/lib/aarch64-linux-gnu/libffi.so.8", O_RDONLY|O_CLOEXEC) = 3</usr/lib/aarch64-linux-gnu/libffi.so.8.1.2> <0.000031>
+552   15:02:09.323281 read(3</usr/lib/aarch64-linux-gnu/libffi.so.8.1.2>, "\177ELF\2\1\1\0\0\0\0\0\0\0\0\0\3\0\267\0\1\0\0\0\0\0\0\0\0\0\0\0@\0\0\0\0\0\0\0\340\2\1\0\0\0\0\0\0\0\0\0@\08\0\7\0@\0\33\0\32\0\1\0\0\0\5\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\340v\0\0\0\0\0\0\340v\0\0\0\0\0\0\0\0\1\0\0\0\0\0\1\0\0\0\6\0\0\0x\374\0\0\0\0\0\0x\374\1\0\0\0\0\0x\374\1\0\0\0\0\0004\5\0\0\0\0\0\0\320\t\0\0\0\0\0\0\0\0\1\0\0\0\0\0\2\0\0\0\6\0\0\0\250\375\0\0\0\0\0\0\250\375\1\0\0\0\0\0\250\375\1\0\0\0\0\0\0\2\0\0\0\0\0\0\0\2\0\0\0\0\0\0\10\0\0\0\0\0\0\0\4\0\0\0\4\0\0\0\310\1\0\0\0\0\0\0\310\1\0\0\0\0\0\0"..., 832) = 832 <0.000030>
+552   15:02:09.323401 newfstatat(3</usr/lib/aarch64-linux-gnu/libffi.so.8.1.2>, "", {st_mode=S_IFREG|0644, st_size=68000, ...}, AT_EMPTY_PATH) = 0 <0.000028>
+552   15:02:09.323509 mmap(NULL, 198216, PROT_NONE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0xffff90c0f000 <0.000030>
+552   15:02:09.323617 mmap(0xffff90c10000, 132680, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/aarch64-linux-gnu/libffi.so.8.1.2>, 0) = 0xffff90c10000 <0.000063>
+552   15:02:09.323773 munmap(0xffff90c0f000, 4096) = 0 <0.000034>
+552   15:02:09.324047 munmap(0xffff90c31000, 58952) = 0 <0.000023>
+552   15:02:09.324139 mprotect(0xffff90c18000, 94208, PROT_NONE) = 0 <0.000030>
+552   15:02:09.324257 mmap(0xffff90c2f000, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/aarch64-linux-gnu/libffi.so.8.1.2>, 0xf000) = 0xffff90c2f000 <0.000030>
+552   15:02:09.324374 close(3</usr/lib/aarch64-linux-gnu/libffi.so.8.1.2>) = 0 <0.000026>
+552   15:02:09.324481 mmap(NULL, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0xffff9218e000 <0.000029>
+552   15:02:09.324634 mmap(NULL, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0xffff9218c000 <0.000033>
+552   15:02:09.325096 mprotect(0xffff9203c000, 16384, PROT_READ) = 0 <0.000067>
+552   15:02:09.325316 mprotect(0xffff90c2f000, 4096, PROT_READ) = 0 <0.000025>
+552   15:02:09.325406 mprotect(0xffff90c5f000, 4096, PROT_READ) = 0 <0.000021>
+552   15:02:09.325497 mprotect(0xffff90c8f000, 4096, PROT_READ) = 0 <0.000026>
+552   15:02:09.325607 mprotect(0xffff90ccf000, 4096, PROT_READ) = 0 <0.000026>
+552   15:02:09.325840 mprotect(0xffff90e15000, 45056, PROT_READ) = 0 <0.000117>
+552   15:02:09.326128 mprotect(0xffff90e5f000, 4096, PROT_READ) = 0 <0.000025>
+552   15:02:09.326249 mprotect(0xffff90e9f000, 4096, PROT_READ) = 0 <0.000025>
+552   15:02:09.326343 mprotect(0xffff90ecf000, 4096, PROT_READ) = 0 <0.000031>
+552   15:02:09.326447 mprotect(0xffff90eff000, 4096, PROT_READ) = 0 <0.000026>
+552   15:02:09.326546 mprotect(0xffff9128f000, 4096, PROT_READ) = 0 <0.000024>
+552   15:02:09.326689 mprotect(0xffff90fe4000, 49152, PROT_READ) = 0 <0.000026>
+552   15:02:09.326800 mprotect(0xffff9132f000, 4096, PROT_READ) = 0 <0.000085>
+552   15:02:09.327110 mprotect(0xffff9139e000, 8192, PROT_READ) = 0 <0.000022>
+552   15:02:09.327260 mprotect(0xffff9140e000, 8192, PROT_READ) = 0 <0.000026>
+552   15:02:09.327426 mprotect(0xffff915dc000, 16384, PROT_READ) = 0 <0.000027>
+552   15:02:09.327541 mprotect(0xffff91e3f000, 4096, PROT_READ) = 0 <0.000028>
+552   15:02:09.327905 mprotect(0xffff9122f000, 69632, PROT_READ) = 0 <0.000028>
+552   15:02:09.328053 mprotect(0xffff9160f000, 4096, PROT_READ) = 0 <0.000031>
+552   15:02:09.328177 mprotect(0xffff916cf000, 4096, PROT_READ) = 0 <0.000030>
+552   15:02:09.328297 mprotect(0xffff916ff000, 4096, PROT_READ) = 0 <0.000030>
+552   15:02:09.328478 mprotect(0xffff9177e000, 8192, PROT_READ) = 0 <0.000030>
+552   15:02:09.328606 mprotect(0xffff917ee000, 8192, PROT_READ) = 0 <0.000027>
+552   15:02:09.329154 mprotect(0xffff91bf5000, 372736, PROT_READ) = 0 <0.000030>
+552   15:02:09.329469 mprotect(0xffff91d16000, 40960, PROT_READ) = 0 <0.000024>
+552   15:02:09.329561 mprotect(0xffff91d5f000, 4096, PROT_READ) = 0 <0.000028>
+552   15:02:09.329661 mprotect(0xffff9207f000, 4096, PROT_READ) = 0 <0.000114>
+552   15:02:09.329982 mprotect(0xffff91dbe000, 8192, PROT_READ) = 0 <0.000074>
+552   15:02:09.330253 mprotect(0xffff91dfb000, 4096, PROT_READ) = 0 <0.000034>
+552   15:02:09.330381 mprotect(0xffff91e8d000, 12288, PROT_READ) = 0 <0.000022>
+552   15:02:09.330551 mprotect(0xffff9214c000, 16384, PROT_READ) = 0 <0.000025>
+552   15:02:09.330661 mprotect(0xaaaacf23b000, 20480, PROT_READ) = 0 <0.000039>
+552   15:02:09.330869 mprotect(0xffff921a1000, 8192, PROT_READ) = 0 <0.000026>
+552   15:02:09.331018 munmap(0xffff9219a000, 6399) = 0 <0.000032>
+552   15:02:09.331168 brk(NULL)         = 0xaaaafd86c000 <0.000024>
+552   15:02:09.331261 brk(0xaaaafd88d000) = 0xaaaafd88d000 <0.000022>
+552   15:02:09.331507 newfstatat(AT_FDCWD</workspace>, "/etc/gnutls/config", 0xfffffb1dfdd0, 0) = -1 ENOENT (No such file or directory) <0.000021>
+552   15:02:09.331618 rt_sigprocmask(SIG_SETMASK, ~[ILL TRAP BUS FPE SEGV RTMIN RT_1], [], 8) = 0 <0.000031>
+552   15:02:09.331785 rt_sigaction(SIGILL, {sa_handler=0xffff91a053d0, sa_mask=~[ILL TRAP BUS FPE SEGV RTMIN RT_1], sa_flags=0}, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0 <0.000023>
+552   15:02:09.331934 rt_sigaction(SIGILL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, NULL, 8) = 0 <0.000028>
+552   15:02:09.332050 rt_sigprocmask(SIG_SETMASK, [], NULL, 8) = 0 <0.000020>
+552   15:02:09.332156 fcntl(0</dev/null<char 1:3>>, F_GETFD) = 0 <0.000029>
+552   15:02:09.332278 fcntl(1<pipe:[40056]>, F_GETFD) = 0 <0.000020>
+552   15:02:09.332373 fcntl(2<pipe:[40057]>, F_GETFD) = 0 <0.000028>
+552   15:02:09.332485 rt_sigaction(SIGPIPE, {sa_handler=SIG_IGN, sa_mask=[PIPE], sa_flags=SA_RESTART}, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0 <0.000028>
+552   15:02:09.332604 brk(0xaaaafd8ae000) = 0xaaaafd8ae000 <0.000025>
+552   15:02:09.333847 openat(AT_FDCWD</workspace>, "/usr/lib/ssl/openssl.cnf", O_RDONLY) = -1 ENOENT (No such file or directory) <0.000028>
+552   15:02:09.334353 openat(AT_FDCWD</workspace>, "/root/.curlrc", O_RDONLY) = -1 ENOENT (No such file or directory) <0.000023>
+552   15:02:09.334457 openat(AT_FDCWD</workspace>, "/root/.config/curlrc", O_RDONLY) = -1 ENOENT (No such file or directory) <0.000028>
+552   15:02:09.334606 socket(AF_UNIX, SOCK_STREAM|SOCK_CLOEXEC|SOCK_NONBLOCK, 0) = 3<UNIX-STREAM:[41396]> <0.000024>
+552   15:02:09.334757 connect(3<UNIX-STREAM:[41396]>, {sa_family=AF_UNIX, sun_path="/var/run/nscd/socket"}, 110) = -1 ENOENT (No such file or directory) <0.000028>
+552   15:02:09.334953 close(3<UNIX-STREAM:[41396]>) = 0 <0.000027>
+552   15:02:09.335211 socket(AF_UNIX, SOCK_STREAM|SOCK_CLOEXEC|SOCK_NONBLOCK, 0) = 3<UNIX-STREAM:[40276]> <0.000038>
+552   15:02:09.335455 connect(3<UNIX-STREAM:[40276]>, {sa_family=AF_UNIX, sun_path="/var/run/nscd/socket"}, 110) = -1 ENOENT (No such file or directory) <0.000028>
+552   15:02:09.335592 close(3<UNIX-STREAM:[40276]>) = 0 <0.000024>
+552   15:02:09.335701 newfstatat(AT_FDCWD</workspace>, "/etc/nsswitch.conf", {st_mode=S_IFREG|0644, st_size=494, ...}, 0) = 0 <0.000033>
+552   15:02:09.335940 newfstatat(AT_FDCWD</workspace>, "/", {st_mode=S_IFDIR|0755, st_size=4096, ...}, 0) = 0 <0.000035>
+552   15:02:09.336103 openat(AT_FDCWD</workspace>, "/etc/nsswitch.conf", O_RDONLY|O_CLOEXEC) = 3</etc/nsswitch.conf> <0.000024>
+552   15:02:09.336195 newfstatat(3</etc/nsswitch.conf>, "", {st_mode=S_IFREG|0644, st_size=494, ...}, AT_EMPTY_PATH) = 0 <0.000030>
+552   15:02:09.336292 read(3</etc/nsswitch.conf>, "# /etc/nsswitch.conf\n#\n# Example configuration of GNU Name Service Switch functionality.\n# If you have the `glibc-doc-reference' and `info' packages installed, try:\n# `info libc \"Name Service Switch\"' for information about this file.\n\npasswd:         files"..., 4096) = 494 <0.000020>
+552   15:02:09.336381 read(3</etc/nsswitch.conf>, "", 4096) = 0 <0.000021>
+552   15:02:09.336465 newfstatat(3</etc/nsswitch.conf>, "", {st_mode=S_IFREG|0644, st_size=494, ...}, AT_EMPTY_PATH) = 0 <0.000021>
+552   15:02:09.336552 close(3</etc/nsswitch.conf>) = 0 <0.000020>
+552   15:02:09.336633 openat(AT_FDCWD</workspace>, "/etc/passwd", O_RDONLY|O_CLOEXEC) = 3</etc/passwd> <0.000147>
+552   15:02:09.336881 newfstatat(3</etc/passwd>, "", {st_mode=S_IFREG|0644, st_size=839, ...}, AT_EMPTY_PATH) = 0 <0.000021>
+552   15:02:09.336973 lseek(3</etc/passwd>, 0, SEEK_SET) = 0 <0.000020>
+552   15:02:09.337066 read(3</etc/passwd>, "root:x:0:0:root:/root:/bin/bash\ndaemon:x:1:1:daemon:/usr/sbin:/usr/sbin/nologin\nbin:x:2:2:bin:/bin:/usr/sbin/nologin\nsys:x:3:3:sys:/dev:/usr/sbin/nologin\nsync:x:4:65534:sync:/bin:/bin/sync\ngames:x:5:60:games:/usr/games:/usr/sbin/nologin\nman:x:6:12:man:/var"..., 4096) = 839 <0.000031>
+552   15:02:09.337237 close(3</etc/passwd>) = 0 <0.000024>
+552   15:02:09.337408 openat(AT_FDCWD</workspace>, "/root/.curlrc", O_RDONLY) = -1 ENOENT (No such file or directory) <0.000030>
+552   15:02:09.337540 rt_sigaction(SIGPIPE, NULL, {sa_handler=SIG_IGN, sa_mask=[PIPE], sa_flags=SA_RESTART}, 8) = 0 <0.000028>
+552   15:02:09.337641 rt_sigaction(SIGPIPE, {sa_handler=SIG_IGN, sa_mask=[PIPE], sa_flags=SA_RESTART}, NULL, 8) = 0 <0.000081>
+552   15:02:09.337895 rt_sigaction(SIGPIPE, {sa_handler=SIG_IGN, sa_mask=[PIPE], sa_flags=SA_RESTART}, NULL, 8) = 0 <0.000025>
+552   15:02:09.338020 ioctl(0</dev/null<char 1:3>>, TIOCGWINSZ, 0xfffffb1e0d50) = -1 ENOTTY (Inappropriate ioctl for device) <0.000027>
+552   15:02:09.338138 socketpair(AF_UNIX, SOCK_STREAM, 0, [3<UNIX-STREAM:[34776->34777]>, 4<UNIX-STREAM:[34777->34776]>]) = 0 <0.000031>
+552   15:02:09.338275 fcntl(3<UNIX-STREAM:[34776->34777]>, F_GETFL) = 0x2 (flags O_RDWR) <0.000028>
+552   15:02:09.338388 fcntl(3<UNIX-STREAM:[34776->34777]>, F_SETFL, O_RDWR|O_NONBLOCK) = 0 <0.000028>
+552   15:02:09.338503 fcntl(4<UNIX-STREAM:[34777->34776]>, F_GETFL) = 0x2 (flags O_RDWR) <0.000029>
+552   15:02:09.338614 fcntl(4<UNIX-STREAM:[34777->34776]>, F_SETFL, O_RDWR|O_NONBLOCK) = 0 <0.000178>
+552   15:02:09.339005 rt_sigaction(SIGPIPE, NULL, {sa_handler=SIG_IGN, sa_mask=[PIPE], sa_flags=SA_RESTART}, 8) = 0 <0.000034>
+552   15:02:09.339131 rt_sigaction(SIGPIPE, {sa_handler=SIG_IGN, sa_mask=[PIPE], sa_flags=SA_RESTART}, NULL, 8) = 0 <0.000030>
+552   15:02:09.339248 ppoll([{fd=3<UNIX-STREAM:[34776->34777]>, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout) <0.000034>
+552   15:02:09.339378 rt_sigaction(SIGPIPE, NULL, {sa_handler=SIG_IGN, sa_mask=[PIPE], sa_flags=SA_RESTART}, 8) = 0 <0.000030>
+552   15:02:09.339494 rt_sigaction(SIGPIPE, {sa_handler=SIG_IGN, sa_mask=[PIPE], sa_flags=SA_RESTART}, NULL, 8) = 0 <0.000028>
+552   15:02:09.339604 brk(0xaaaafd8dd000) = 0xaaaafd8dd000 <0.000025>
+552   15:02:09.339779 socket(AF_INET, SOCK_STREAM, IPPROTO_TCP) = 5<TCP:[34778]> <0.000066>
+552   15:02:09.340655 setsockopt(5<TCP:[34778]>, SOL_TCP, TCP_NODELAY, [1], 4) = 0 <0.000025>
+552   15:02:09.341214 setsockopt(5<TCP:[34778]>, SOL_SOCKET, SO_KEEPALIVE, [1], 4) = 0 <0.000027>
+552   15:02:09.341810 setsockopt(5<TCP:[34778]>, SOL_TCP, TCP_KEEPIDLE, [60], 4) = 0 <0.000027>
+552   15:02:09.342364 setsockopt(5<TCP:[34778]>, SOL_TCP, TCP_KEEPINTVL, [60], 4) = 0 <0.000028>
+552   15:02:09.343008 fcntl(5<TCP:[34778]>, F_GETFL) = 0x2 (flags O_RDWR) <0.000029>
+552   15:02:09.343579 fcntl(5<TCP:[34778]>, F_SETFL, O_RDWR|O_NONBLOCK) = 0 <0.000028>
+552   15:02:09.344203 connect(5<TCP:[34778]>, {sa_family=AF_INET, sin_port=htons(18080), sin_addr=inet_addr("127.0.0.1")}, 16) = -1 EINPROGRESS (Operation now in progress) <0.000082>
+552   15:02:09.344936 rt_sigaction(SIGPIPE, {sa_handler=SIG_IGN, sa_mask=[PIPE], sa_flags=SA_RESTART}, NULL, 8) = 0 <0.000024>
+552   15:02:09.345065 ppoll([{fd=5<TCP:[127.0.0.1:38702->127.0.0.1:18080]>, events=POLLOUT}, {fd=3<UNIX-STREAM:[34776->34777]>, events=POLLIN}], 2, {tv_sec=0, tv_nsec=195000000}, NULL, 0) = 1 ([{fd=5, revents=POLLOUT}], left {tv_sec=0, tv_nsec=194998916}) <0.000029>
+552   15:02:09.345635 rt_sigaction(SIGPIPE, NULL, {sa_handler=SIG_IGN, sa_mask=[PIPE], sa_flags=SA_RESTART}, 8) = 0 <0.000052>
+552   15:02:09.345898 rt_sigaction(SIGPIPE, {sa_handler=SIG_IGN, sa_mask=[PIPE], sa_flags=SA_RESTART}, NULL, 8) = 0 <0.000026>
+552   15:02:09.346100 ppoll([{fd=5<TCP:[127.0.0.1:38702->127.0.0.1:18080]>, events=POLLPRI|POLLOUT|POLLWRNORM}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 1 ([{fd=5, revents=POLLOUT|POLLWRNORM}], left {tv_sec=0, tv_nsec=0}) <0.000025>
+552   15:02:09.346296 getsockopt(5<TCP:[127.0.0.1:38702->127.0.0.1:18080]>, SOL_SOCKET, SO_ERROR, [0], [4]) = 0 <0.000029>
+552   15:02:09.346414 getsockname(5<TCP:[127.0.0.1:38702->127.0.0.1:18080]>, {sa_family=AF_INET, sin_port=htons(38702), sin_addr=inet_addr("127.0.0.1")}, [128 => 16]) = 0 <0.000028>
+552   15:02:09.346534 getpeername(5<TCP:[127.0.0.1:38702->127.0.0.1:18080]>, {sa_family=AF_INET, sin_port=htons(18080), sin_addr=inet_addr("127.0.0.1")}, [128 => 16]) = 0 <0.000028>
+552   15:02:09.346650 getsockname(5<TCP:[127.0.0.1:38702->127.0.0.1:18080]>, {sa_family=AF_INET, sin_port=htons(38702), sin_addr=inet_addr("127.0.0.1")}, [128 => 16]) = 0 <0.000048>
+552   15:02:09.346982 getpeername(5<TCP:[127.0.0.1:38702->127.0.0.1:18080]>, {sa_family=AF_INET, sin_port=htons(18080), sin_addr=inet_addr("127.0.0.1")}, [128 => 16]) = 0 <0.000026>
+552   15:02:09.347094 getsockname(5<TCP:[127.0.0.1:38702->127.0.0.1:18080]>, {sa_family=AF_INET, sin_port=htons(38702), sin_addr=inet_addr("127.0.0.1")}, [128 => 16]) = 0 <0.000028>
+552   15:02:09.347208 sendto(5<TCP:[127.0.0.1:38702->127.0.0.1:18080]>, "GET /index.html HTTP/1.1\r\nHost: 127.0.0.1:18080\r\nUser-Agent: curl/7.88.1\r\nAccept: */*\r\n\r\n", 89, MSG_NOSIGNAL, NULL, 0) = 89 <0.000038>
+552   15:02:09.347332 ppoll([{fd=5<TCP:[127.0.0.1:38702->127.0.0.1:18080]>, events=POLLIN|POLLPRI|POLLRDNORM|POLLRDBAND}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout) <0.000021>
+552   15:02:09.347423 rt_sigaction(SIGPIPE, {sa_handler=SIG_IGN, sa_mask=[PIPE], sa_flags=SA_RESTART}, NULL, 8) = 0 <0.000111>
+552   15:02:09.347625 ppoll([{fd=5<TCP:[127.0.0.1:38702->127.0.0.1:18080]>, events=POLLIN}, {fd=3<UNIX-STREAM:[34776->34777]>, events=POLLIN}], 2, {tv_sec=0, tv_nsec=193000000}, NULL, 0) = 1 ([{fd=5, revents=POLLIN}], left {tv_sec=0, tv_nsec=192997875}) <0.000093>
+552   15:02:09.347863 rt_sigaction(SIGPIPE, NULL, {sa_handler=SIG_IGN, sa_mask=[PIPE], sa_flags=SA_RESTART}, 8) = 0 <0.000025>
+552   15:02:09.347968 rt_sigaction(SIGPIPE, {sa_handler=SIG_IGN, sa_mask=[PIPE], sa_flags=SA_RESTART}, NULL, 8) = 0 <0.000027>
+552   15:02:09.348076 ppoll([{fd=5<TCP:[127.0.0.1:38702->127.0.0.1:18080]>, events=POLLIN|POLLPRI|POLLRDNORM|POLLRDBAND}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 1 ([{fd=5, revents=POLLIN|POLLRDNORM}], left {tv_sec=0, tv_nsec=0}) <0.000029>
+552   15:02:09.348196 recvfrom(5<TCP:[127.0.0.1:38702->127.0.0.1:18080]>, "HTTP/1.0 200 OK\r\nServer: SimpleHTTP/0.6 Python/3.11.2\r\nDate: Tue, 22 Dec 2026 15:02:09 GMT\r\nContent-type: text/html\r\nContent-Length: 146\r\nLast-Modified: Tue, 22 Dec 2026 15:02:09 GMT\r\n\r\n<!doctype html>\n<html lang=\"en\"><head><meta charset=\"utf-8\"><title>Lab"..., 102400, 0, NULL, NULL) = 332 <0.000027>
+552   15:02:09.348315 openat(AT_FDCWD</workspace>, "/workspace/lab1/report/evidence/http-response.txt", O_WRONLY|O_CREAT|O_TRUNC, 0666) = 6</workspace/lab1/report/evidence/http-response.txt> <0.000216>
+552   15:02:09.348690 newfstatat(6</workspace/lab1/report/evidence/http-response.txt>, "", {st_mode=S_IFREG|0644, st_size=0, ...}, AT_EMPTY_PATH) = 0 <0.000036>
+552   15:02:09.348897 close(5<TCP:[127.0.0.1:38702->127.0.0.1:18080]>) = 0 <0.000043>
+552   15:02:09.349104 rt_sigaction(SIGPIPE, {sa_handler=SIG_IGN, sa_mask=[PIPE], sa_flags=SA_RESTART}, NULL, 8) = 0 <0.000023>
+552   15:02:09.349220 rt_sigaction(SIGPIPE, {sa_handler=SIG_IGN, sa_mask=[PIPE], sa_flags=SA_RESTART}, NULL, 8) = 0 <0.000026>
+552   15:02:09.349323 write(6</workspace/lab1/report/evidence/http-response.txt>, "<!doctype html>\n<html lang=\"en\"><head><meta charset=\"utf-8\"><title>Lab 1</title></head>\n<body><p>OSLabs syscall profile payload</p></body></html>\n", 146) = 146 <0.000056>
+552   15:02:09.349439 close(6</workspace/lab1/report/evidence/http-response.txt>) = 0 <0.000083>
+552   15:02:09.349602 rt_sigaction(SIGPIPE, NULL, {sa_handler=SIG_IGN, sa_mask=[PIPE], sa_flags=SA_RESTART}, 8) = 0 <0.000002>
+552   15:02:09.349652 rt_sigaction(SIGPIPE, {sa_handler=SIG_IGN, sa_mask=[PIPE], sa_flags=SA_RESTART}, NULL, 8) = 0 <0.000003>
+552   15:02:09.350003 rt_sigaction(SIGPIPE, NULL, {sa_handler=SIG_IGN, sa_mask=[PIPE], sa_flags=SA_RESTART}, 8) = 0 <0.000002>
+552   15:02:09.350056 rt_sigaction(SIGPIPE, {sa_handler=SIG_IGN, sa_mask=[PIPE], sa_flags=SA_RESTART}, NULL, 8) = 0 <0.000002>
+552   15:02:09.350103 rt_sigaction(SIGPIPE, {sa_handler=SIG_IGN, sa_mask=[PIPE], sa_flags=SA_RESTART}, NULL, 8) = 0 <0.000002>
+552   15:02:09.350145 close(3<UNIX-STREAM:[34776->34777]>) = 0 <0.000008>
+552   15:02:09.350194 close(4<UNIX-STREAM:[34777->34776]>) = 0 <0.000003>
+552   15:02:09.350237 rt_sigaction(SIGPIPE, {sa_handler=SIG_IGN, sa_mask=[PIPE], sa_flags=SA_RESTART}, NULL, 8) = 0 <0.000002>
+552   15:02:09.350280 rt_sigaction(SIGPIPE, NULL, {sa_handler=SIG_IGN, sa_mask=[PIPE], sa_flags=SA_RESTART}, 8) = 0 <0.000002>
+552   15:02:09.350320 rt_sigaction(SIGPIPE, {sa_handler=SIG_IGN, sa_mask=[PIPE], sa_flags=SA_RESTART}, NULL, 8) = 0 <0.000001>
+552   15:02:09.350359 rt_sigaction(SIGPIPE, {sa_handler=SIG_IGN, sa_mask=[PIPE], sa_flags=SA_RESTART}, NULL, 8) = 0 <0.000003>
+552   15:02:09.350531 rt_sigaction(SIGPIPE, NULL, {sa_handler=SIG_IGN, sa_mask=[PIPE], sa_flags=SA_RESTART}, 8) = 0 <0.000003>
+552   15:02:09.350592 rt_sigaction(SIGPIPE, {sa_handler=SIG_IGN, sa_mask=[PIPE], sa_flags=SA_RESTART}, NULL, 8) = 0 <0.000002>
+552   15:02:09.350652 rt_sigaction(SIGPIPE, {sa_handler=SIG_IGN, sa_mask=[PIPE], sa_flags=SA_RESTART}, NULL, 8) = 0 <0.000003>
+552   15:02:09.350861 exit_group(0)     = ?

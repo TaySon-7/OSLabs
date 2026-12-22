@@ -1,0 +1,6 @@
+Scenario: curl downloads index.html from a local Python HTTP server.
+URL: http://127.0.0.1:18080/index.html
+Response verification: PASS (byte-for-byte comparison).
+Full trace: curl-trace.log
+Statistical summary: curl-summary.txt
+Selected calls: curl-key-syscalls.log

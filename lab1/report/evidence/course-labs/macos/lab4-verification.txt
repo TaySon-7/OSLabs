@@ -1,0 +1,7 @@
+Laboratory work 4, variant 21
+PASS: process tree contains one parent and two child executables.
+PASS: vmmap and lsof expose both shared files and kqueue descriptors.
+PASS: sample captured the child while it was waiting in kevent.
+PASS: odd lines were reversed by child 1; even lines were reversed by child 2.
+PASS: both child PIDs disappeared after waitpid; no zombie or surviving child remained.
+NOTE: dtruss cannot run non-interactively with macOS SIP enabled; binary imports and live kernel-resource diagnostics provide independent evidence.
