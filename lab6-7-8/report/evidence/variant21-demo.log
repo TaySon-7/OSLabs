@@ -1,0 +1,44 @@
+Verification date: 2026-12-22
+Platform: macOS Darwin 24.6.0 arm64
+Build: AppleClang 17.0.0, ZeroMQ 4.3.5
+
+=== Variant 21: general tree, timer, heartbeat ===
+controller PID=8801
+$ create 10 -1
+Ok: 8802
+$ create 20 10
+Ok: 8803
+$ create 30 20
+Ok: 8804
+$ ps -o pid,ppid,state,command -p 8801,8802,8803,8804
+  PID  PPID STAT COMMAND
+ 8801  8799 Ss   /private/tmp/oslabs-lab678-strict-build-20261003/lab6-7-8/controller
+ 8802  8801 S    /private/tmp/oslabs-lab678-strict-build-20261003/lab6-7-8/calculation_node 10 tcp://127.0.0.1:50909 0 1 8801
+ 8803  8802 S    /private/tmp/oslabs-lab678-strict-build-20261003/lab6-7-8/calculation_node 20 tcp://127.0.0.1:50910 0 2 8802
+ 8804  8803 S    /private/tmp/oslabs-lab678-strict-build-20261003/lab6-7-8/calculation_node 30 tcp://127.0.0.1:50912 0 3 8803
+$ exec 30 start
+Ok:30
+$ exec 30 time
+Ok:30: 125
+$ exec 30 stop
+Ok:30
+$ heartbit 50
+Ok
+$ kill -9 8803  # intermediate node 20
+Heartbit: node 20 is unavailable now
+Heartbit: node 30 is unavailable now
+$ exec 10 time
+Ok:10: 0
+$ exec 30 time
+Error:30: Node is unavailable
+$ ps -o pid,ppid,state,command -p 8801,8802
+  PID  PPID STAT COMMAND
+ 8801  8799 Ss   /private/tmp/oslabs-lab678-strict-build-20261003/lab6-7-8/controller
+ 8802  8801 S    /private/tmp/oslabs-lab678-strict-build-20261003/lab6-7-8/calculation_node 10 tcp://127.0.0.1:50909 0 1 8801
+$ remove 10
+Ok
+$ quit
+=== stderr diagnostics ===
+node 10: child 20 terminated by signal 9
+controller exit code=0
+remaining calculation_node processes from this run: 0

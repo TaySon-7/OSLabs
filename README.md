@@ -11,6 +11,7 @@
 | [lab3](lab3/README.md) | №3: битоническая сортировка | Многопоточная сортировка с POSIX Threads и ограничением числа потоков через `--threads N` |
 | [lab4](lab4/README.md) | №4: отображаемые файлы | Обмен между процессами через `mmap`, сигналы и `kqueue` |
 | [lab5](lab5/README.md) | №5: динамические библиотеки | Линковка и загрузка библиотек во время выполнения через `dlopen` |
+| [lab6-7-8](lab6-7-8/README.md) | №6–8, вариант 21: распределённая система | Дерево процессов, ZeroMQ, локальные таймеры и heartbeat |
 
 ## Структура
 
@@ -43,13 +44,19 @@ OSLabs/
 │   │   ├── child.c
 │   │   └── shared.h
 │   └── report/
-└── lab5/
+├── lab5/
     ├── CMakeLists.txt
     ├── README.md
     ├── program1.c
     ├── program2.c
     ├── lib1/
     ├── lib2/
+    └── report/
+└── lab6-7-8/
+    ├── CMakeLists.txt
+    ├── README.md
+    ├── src/
+    ├── tests/
     └── report/
 ```
 
@@ -62,7 +69,8 @@ OSLabs/
 - компилятор C11;
 - POSIX API для лабораторной №2 и POSIX Threads для лабораторной №3;
 - macOS/BSD `kqueue` для лабораторной №4;
-- macOS `.dylib` и интерфейс `dlopen` для лабораторной №5.
+- macOS `.dylib` и интерфейс `dlopen` для лабораторной №5;
+- ZeroMQ и `pkg-config` для лабораторных №6–8.
 
 ## Сборка
 
@@ -80,6 +88,7 @@ cmake --build build --target parent
 cmake --build build --target bitonic_sort
 cmake --build build --target lab4_parent
 cmake --build build --target lab5_program1 lab5_program2
+cmake --build build --target lab6_8_controller
 ```
 
 Цель `parent` также собирает программу `child`, необходимую для её запуска.
@@ -108,6 +117,12 @@ cd build/lab4
 cd ../lab5
 ./program1
 ./program2
+```
+
+Контроллер лабораторных №6–8 можно запускать из корня репозитория:
+
+```bash
+./build/lab6-7-8/controller
 ```
 
 Подробности ввода и примеры приведены в README каждой работы. Каталоги сборки и локальные результаты запуска исключены из Git через `.gitignore`.

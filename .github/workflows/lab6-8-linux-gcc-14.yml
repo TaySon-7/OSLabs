@@ -1,0 +1,54 @@
+name: Labs 6-8 on Linux with GCC 14.2
+
+on:
+  push:
+    paths:
+      - "lab6-7-8/**"
+      - "CMakeLists.txt"
+      - ".github/workflows/lab6-8-linux-gcc-14.yml"
+  pull_request:
+    paths:
+      - "lab6-7-8/**"
+      - "CMakeLists.txt"
+      - ".github/workflows/lab6-8-linux-gcc-14.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build-and-test:
+    runs-on: ubuntu-latest
+    container: gcc:14.2.0-bookworm
+
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Install build dependencies
+        run: |
+          apt-get update
+          apt-get install -y --no-install-recommends \
+            cmake \
+            libzmq3-dev \
+            pkg-config \
+            python3
+
+      - name: Show tool versions
+        run: |
+          gcc --version
+          cmake --version
+          pkg-config --modversion libzmq
+
+      - name: Configure with strict warnings
+        run: |
+          cmake -S . -B build \
+            -DBUILD_TESTING=ON \
+            -DCMAKE_C_COMPILER=gcc \
+            -DCMAKE_C_FLAGS="-Wall -Wextra -Wpedantic -Wconversion -Wshadow -Werror"
+
+      - name: Build controller and calculation node
+        run: cmake --build build --target lab6_8_controller
+
+      - name: Run integration test
+        run: ctest --test-dir build --output-on-failure -R lab6_8_integration
