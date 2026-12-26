@@ -1,0 +1,12 @@
+gcc-16 (Homebrew GCC 16.2.0) 16.2.0
+Commit 6a38b9b0
+src/benchmark.c:175:13:run_capacity	98528	static
+1/2 Test #1: coursework_allocators ............   Passed    0.58 sec
+2/2 Test #2: coursework_benchmark .............   Passed    0.16 sec
+100% tests passed, 0 tests failed out of 2
+Commit be1be534
+src/benchmark.c:175:13:run_capacity	224	static
+1/2 Test #1: coursework_allocators ............   Passed    0.49 sec
+2/2 Test #2: coursework_benchmark .............   Passed    0.16 sec
+100% tests passed, 0 tests failed out of 2
+GCC --capacity: identical results for both revisions and saved capacity-gcc.csv.

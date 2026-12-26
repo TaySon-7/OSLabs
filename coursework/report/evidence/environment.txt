@@ -1,0 +1,12 @@
+Tue Dec 22 17:09:54 MSK 2026
+ProductName:		macOS
+ProductVersion:		15.6.1
+BuildVersion:		24G90
+arm64
+Page size in bytes: 16384
+cmake version 4.3.2
+C_FLAGS = -Wall -Wextra -Wpedantic -Wshadow -Wconversion -Werror -O3 -DNDEBUG -std=gnu11 -Wall -Wextra -Wpedantic
+Apple clang version 17.0.0 (clang-1700.0.13.5)
+Header 16 MIN 32 alignment 8 overhead 536
+gcc-16 (Homebrew GCC 16.2.0) 16.2.0
+Header 16 MIN 32 alignment 16 overhead 544

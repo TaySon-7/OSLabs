@@ -1,4 +1,4 @@
-# Лабораторные работы по операционным системам
+# Лабораторные работы и курсовой проект по операционным системам
 
 Лабораторные работы по системному программированию. Каждая работа находится в отдельной папке: исходный код или сценарии — рядом с README, отчёт и материалы к нему — в `report/`. Общий `CMakeLists.txt` позволяет собирать реализованные программы из одного проекта.
 
@@ -12,6 +12,7 @@
 | [lab4](lab4/README.md) | №4: отображаемые файлы | Обмен между процессами через `mmap`, сигналы и `kqueue` |
 | [lab5](lab5/README.md) | №5: динамические библиотеки | Линковка и загрузка библиотек во время выполнения через `dlopen` |
 | [lab6-7-8](lab6-7-8/README.md) | №6–8, вариант 21: распределённая система | Дерево процессов, ZeroMQ, локальные таймеры и heartbeat |
+| [coursework](coursework/README.md) | Курсовой проект, вариант 21 | Сравнение аллокаторов Best Fit и Buddy, [итоговый отчёт со Svace](coursework/report/Курсовой%20проект%20—%20вариант%2021%20%28Svace%29.docx) |
 
 ## Структура
 
@@ -55,7 +56,13 @@ OSLabs/
     ├── lib1/
     ├── lib2/
     └── report/
-└── lab6-7-8/
+├── lab6-7-8/
+│   ├── CMakeLists.txt
+│   ├── README.md
+│   ├── src/
+│   ├── tests/
+│   └── report/
+└── coursework/
     ├── CMakeLists.txt
     ├── README.md
     ├── src/
@@ -93,6 +100,7 @@ cmake --build build --target bitonic_sort
 cmake --build build --target lab4_parent
 cmake --build build --target lab5_program1 lab5_program2
 cmake --build build --target lab6_8_controller
+cmake --build build --target allocator_tests allocator_bench
 ```
 
 Цель `parent` также собирает программу `child`, необходимую для её запуска.
@@ -134,5 +142,7 @@ cd ../lab5
 ```bash
 ./build/lab6-7-8/controller
 ```
+
+Курсовую можно собрать отдельно без зависимостей лабораторных работ. Команды запуска, методика измерений и результаты приведены в [описании проекта](coursework/README.md).
 
 Подробности ввода и примеры приведены в README каждой работы. Каталоги сборки и локальные результаты запуска исключены из Git через `.gitignore`.

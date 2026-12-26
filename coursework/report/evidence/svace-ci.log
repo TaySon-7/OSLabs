@@ -1,0 +1,45 @@
+========================================
+SVACE CI
+========================================
+Branch:  main
+Commit:  be1be534
+Type:    cmake
+========================================
+=== ENVIRONMENT ===
+Svace version 6.0.260921
+Initialized empty Svace project directory '/home/gitlab-runner/builds/vjDYxhVt5/0/svace_test/student-miturevich/.svace-dir'.
+File permissions will be set with umask 'u=rwx,g=rwx,o=rx'.
+========================================
+BUILD
+========================================
+Project type: CMake
+cmake version 3.28.3
+g++ (Ubuntu 13.3.0-6ubuntu2~24.04.2) 13.3.0
+✓ CMake build successful
+========================================
+SVACE ANALYSIS
+========================================
+✓ Svace analysis completed
+========================================
+FOUND DEFECTS
+========================================
+Total warnings: 0
+========================================
+SVACE SUMMARY
+========================================
+Total warnings: 0
+Results ID:     458325c9f5a30611c7fe5b195d243cd54201c5d7
+Project:        svace_test/student-miturevich
+Branch:         main
+Commit:         be1be534
+Type:           cmake
+========================================
+UPLOAD TO SVACER
+========================================
+✓ Upload to Svacer successful
+Svacer project:  svace-test-student-miturevich
+Svacer branch:   main
+Svacer snapshot: be1be534
+========================================
+JOB SUCCESS
+========================================

@@ -1,0 +1,14 @@
+Apple clang version 17.0.0 (clang-1700.0.13.5)
+Target: arm64-apple-darwin24.6.0
+gcc-16 (Homebrew GCC 16.2.0) 16.2.0
+clang --analyze -std=gnu11 -Wall -Wextra -Wpedantic -Wshadow -Wconversion -Werror -Isrc -Xanalyzer -analyzer-output=text src/allocator.c
+gcc-16 -std=gnu11 -Wall -Wextra -Wpedantic -Wshadow -Wconversion -Werror -Isrc -fanalyzer -c src/allocator.c -o /dev/null
+clang --analyze -std=gnu11 -Wall -Wextra -Wpedantic -Wshadow -Wconversion -Werror -Isrc -Xanalyzer -analyzer-output=text src/benchmark.c
+gcc-16 -std=gnu11 -Wall -Wextra -Wpedantic -Wshadow -Wconversion -Werror -Isrc -fanalyzer -c src/benchmark.c -o /dev/null
+clang --analyze -std=gnu11 -Wall -Wextra -Wpedantic -Wshadow -Wconversion -Werror -Isrc -Xanalyzer -analyzer-output=text src/best_fit.c
+gcc-16 -std=gnu11 -Wall -Wextra -Wpedantic -Wshadow -Wconversion -Werror -Isrc -fanalyzer -c src/best_fit.c -o /dev/null
+clang --analyze -std=gnu11 -Wall -Wextra -Wpedantic -Wshadow -Wconversion -Werror -Isrc -Xanalyzer -analyzer-output=text src/buddy.c
+gcc-16 -std=gnu11 -Wall -Wextra -Wpedantic -Wshadow -Wconversion -Werror -Isrc -fanalyzer -c src/buddy.c -o /dev/null
+clang --analyze -std=gnu11 -Wall -Wextra -Wpedantic -Wshadow -Wconversion -Werror -Isrc -Xanalyzer -analyzer-output=text tests/test_allocator.c
+gcc-16 -std=gnu11 -Wall -Wextra -Wpedantic -Wshadow -Wconversion -Werror -Isrc -fanalyzer -c tests/test_allocator.c -o /dev/null
+Both local static analyzers completed.

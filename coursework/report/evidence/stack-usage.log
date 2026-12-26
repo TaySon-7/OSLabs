@@ -1,0 +1,6 @@
+gcc-16 (Homebrew GCC 16.2.0) 16.2.0
+macOS arm64, GCC -O0 -std=gnu11 -fstack-usage (bytes)
+Before: 6a38b9b0
+coursework/src/benchmark.c:175:13:run_capacity	98528	static
+After: be1be534
+coursework/src/benchmark.c:175:13:run_capacity	224	static

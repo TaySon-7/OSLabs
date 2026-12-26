@@ -1,0 +1,77 @@
+
+Configuration: release
+[ 50%] Built target allocators
+[ 62%] Building C object CMakeFiles/allocator_bench.dir/src/benchmark.c.o
+[ 87%] Built target allocator_tests
+[100%] Linking C executable allocator_bench
+[100%] Built target allocator_bench
+alignment=8 B  header=16 B  min_block=32 B  descriptor=536 B
+Best Fit  free=512 B  largest=512 B  alloc(300)=OK
+Buddy     free=512 B  largest=256 B  alloc(300)=NULL
+PASS: bounds, best fit, buddy, coalescing, data integrity, 180000 random operations
+Test project tmp/coursework/release
+    Start 1: coursework_allocators
+1/2 Test #1: coursework_allocators ............   Passed    0.05 sec
+    Start 2: coursework_benchmark
+2/2 Test #2: coursework_benchmark .............   Passed    0.24 sec
+
+100% tests passed, 0 tests failed out of 2
+
+Total Test time (real) =   0.29 sec
+
+Configuration: gcc
+[ 50%] Built target allocators
+[ 62%] Building C object CMakeFiles/allocator_bench.dir/src/benchmark.c.o
+[ 87%] Built target allocator_tests
+[100%] Linking C executable allocator_bench
+[100%] Built target allocator_bench
+alignment=16 B  header=16 B  min_block=32 B  descriptor=544 B
+Best Fit  free=512 B  largest=512 B  alloc(300)=OK
+Buddy     free=512 B  largest=256 B  alloc(300)=NULL
+PASS: bounds, best fit, buddy, coalescing, data integrity, 180000 random operations
+Test project tmp/coursework/gcc
+    Start 1: coursework_allocators
+1/2 Test #1: coursework_allocators ............   Passed    0.04 sec
+    Start 2: coursework_benchmark
+2/2 Test #2: coursework_benchmark .............   Passed    0.15 sec
+
+100% tests passed, 0 tests failed out of 2
+
+Total Test time (real) =   0.19 sec
+
+Configuration: sanitize
+[ 50%] Built target allocators
+[ 62%] Building C object CMakeFiles/allocator_bench.dir/src/benchmark.c.o
+[ 87%] Built target allocator_tests
+[100%] Linking C executable allocator_bench
+[100%] Built target allocator_bench
+alignment=8 B  header=16 B  min_block=32 B  descriptor=536 B
+Best Fit  free=512 B  largest=512 B  alloc(300)=OK
+Buddy     free=512 B  largest=256 B  alloc(300)=NULL
+PASS: bounds, best fit, buddy, coalescing, data integrity, 180000 random operations
+Test project tmp/coursework/sanitize
+    Start 1: coursework_allocators
+1/2 Test #1: coursework_allocators ............   Passed    0.18 sec
+    Start 2: coursework_benchmark
+2/2 Test #2: coursework_benchmark .............   Passed    0.21 sec
+
+100% tests passed, 0 tests failed out of 2
+
+Total Test time (real) =   0.40 sec
+
+Full benchmark with ASan and UBSan passed.
+[ 66%] Built target allocators
+[100%] Built target allocator_tests
+[ 66%] Built target allocators
+[ 83%] Building C object coursework/CMakeFiles/allocator_bench.dir/src/benchmark.c.o
+[100%] Linking C executable allocator_bench
+[100%] Built target allocator_bench
+Test project tmp/coursework/root
+    Start 2: coursework_allocators
+1/2 Test #2: coursework_allocators ............   Passed    0.05 sec
+    Start 3: coursework_benchmark
+2/2 Test #3: coursework_benchmark .............   Passed    0.12 sec
+
+100% tests passed, 0 tests failed out of 2
+
+Total Test time (real) =   0.17 sec
